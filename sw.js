@@ -1,4 +1,4 @@
-const CACHE_NAME = 'p2-learning-hub-v23';
+const CACHE_NAME = 'p2-learning-hub-v24';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const ASSETS_TO_CACHE = [
   './sw.js',
   './questions.js',
   './question-generator.js',
+  './curriculum-generator.js',
   './bank-version.json',
   './question-pack.json',
   './enhancements.js',
