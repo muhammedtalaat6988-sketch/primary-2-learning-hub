@@ -1423,6 +1423,38 @@
       if (autoReadEnabled) speakText(q.question);
     }
 
+
+    // Give a thinking clue only. Never expose q.answer or q.explanation before the final attempt.
+    function buildLearningHint(q) {
+      const skill = String((q && q.skill) || '').toLowerCase();
+      const question = String((q && q.question) || '').toLowerCase();
+      if (skill.includes('expanded form') || question.includes('expanded form')) {
+        return 'فكّر في منازل العدد: مئات وعشرات وآحاد. ما قيمة كل رقم حسب مكانه؟';
+      }
+      if (skill.includes('place value') || question.includes('place value') || question.includes('hundreds place') || question.includes('tens place')) {
+        return 'انظر إلى مكان الرقم أولًا: هل هو في المئات أم العشرات أم الآحاد؟';
+      }
+      if (skill.includes('compar') || question.includes('compare') || question.includes('greatest') || question.includes('smallest')) {
+        return 'ابدأ بمقارنة أكبر منزلة، وإذا تساوت انتقل إلى المنزلة التالية.';
+      }
+      if (skill.includes('addition') || question.includes('+')) {
+        return 'اجمع بهدوء، ويمكنك تجميع العشرات أولًا ثم الآحاد.';
+      }
+      if (skill.includes('subtraction') || question.includes('−') || question.includes('subtract')) {
+        return 'اطرح منزلةً منزلة، وانتبه إذا احتجت إلى إعادة التجميع.';
+      }
+      if (skill.includes('grammar')) {
+        return 'اقرأ الجملة كاملة، وابحث عن الكلمة التي تؤدي الوظيفة المطلوبة.';
+      }
+      if (skill.includes('vocab') || skill.includes('word')) {
+        return 'فكّر في معنى الكلمة داخل الجملة، وليس شكلها فقط.';
+      }
+      if (skill.includes('discover') || skill.includes('science')) {
+        return 'تذكّر المعلومة التي تعلمتها، ثم استبعد الاختيارات غير المنطقية.';
+      }
+      return 'اقرأ السؤال مرة أخرى، وحدد المطلوب، ثم فكّر خطوة خطوة قبل الاختيار.';
+    }
+
     function submitAnswer(chosen, btnEl) {
       if (appState.isAnswered) return;
       const q = appState.questions[appState.currentIndex];
@@ -1494,7 +1526,7 @@
           appState.attempt = 2;
           document.getElementById('attempt-badge').classList.remove('hidden');
           document.getElementById('feedback-title').textContent = 'جرّب مرة كمان!';
-          document.getElementById('feedback-explanation').textContent = `تلميح: ${q.explanation}`;
+          document.getElementById('feedback-explanation').textContent = `💡 تلميح: ${buildLearningHint(q)}`;
           document.getElementById('try-again-btn').classList.remove('hidden');
           playTryAgainSound();
         } else {
