@@ -195,6 +195,18 @@
       background: #0F172A; color: #fff; padding: 10px 16px; border-radius: 14px;
       font-size: 13px; font-weight: 700; z-index: 60;
     }
+    .upgrade-panel{background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px}
+    .upgrade-title,.family-title,.skill-map-title{font-size:14px;font-weight:800;color:#1E293B}
+    .upgrade-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .upgrade-actions button{border:0;border-radius:12px;padding:12px 8px;font-weight:800;font-size:12px;color:#1E293B;background:#EEF2FF}
+    .upgrade-actions button:disabled{opacity:.55}
+    .upgrade-note{font-size:12px;color:#64748B}
+    .family-student{padding:9px;border:1px solid #E2E8F0;border-radius:12px;background:#F8FAFC;margin-top:6px;font-size:12px}
+    .skill-map-title{border-top:1px solid #E2E8F0;margin-top:10px;padding-top:10px}
+    .skill-row{padding:7px 0;border-bottom:1px solid #EEF2F7}
+    .skill-meta{display:flex;justify-content:space-between;gap:8px;font-size:12px}
+    .skill-track{height:7px;border-radius:99px;background:#E2E8F0;overflow:hidden;margin-top:5px}
+    .skill-fill{height:100%;border-radius:99px;background:#0D9488}
     .hidden { display: none !important; }
   </style>
 </head>
@@ -265,6 +277,16 @@
           <span id="resume-last-session-count" class="topic-pill resumable">متابعة</span>
         </button>
         <div id="dynamic-topics-container" class="topics-list"></div>
+        <section class="upgrade-panel">
+          <div class="upgrade-title">🚀 أدوات تطوير المستوى</div>
+          <div class="upgrade-actions">
+            <button type="button" onclick="startAdaptiveSession()">🎯 تدريب ذكي حسب مستواك</button>
+            <button id="daily-challenge-btn" type="button" onclick="startDailyChallenge()">🏅 تحدي اليوم (5 أسئلة)</button>
+          </div>
+          <div id="daily-challenge-status" class="upgrade-note">تحدٍ جديد كل يوم مع مكافأة إضافية.</div>
+          <div class="family-title">👨‍👩‍👧‍👦 ملخص ولي الأمر</div>
+          <div id="family-dashboard"></div>
+        </section>
 
         <div id="student-progress-panel" class="tracker-card">
           <div class="tracker-head">
@@ -285,7 +307,7 @@
               <div class="kpi-lbl">جلسات مكتملة</div>
             </div>
           </div>
-          <div id="subject-breakdown-list" class="subj-rows"></div>
+          <div id="subject-breakdown-list" class="subj-rows"></div><div class="skill-map-title">🧭 خريطة المهارات</div><div id="skill-map-list"></div>
         </div>
 
         <button id="review-mistakes-btn" type="button" onclick="playTap(); startMistakesReview()" class="mistakes-card">
@@ -1483,5 +1505,6 @@
     syncStudentUI();
     renderTopics();
   </script>
+  <script src="./enhancements.js"></script>
 </body>
 </html>
