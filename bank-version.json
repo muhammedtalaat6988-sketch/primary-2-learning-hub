@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "updatedAt": "2026-12-17",
-  "description": "Adds six Discover chapters, three Islamic Education units, six English units, nine Math chapters, and three Arabic units."
+  "description": "Curriculum packs are loaded on demand by subject and cached for offline study."
 }
