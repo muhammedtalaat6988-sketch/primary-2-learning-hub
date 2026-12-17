@@ -1,4 +1,4 @@
-const CACHE_NAME = 'p2-learning-hub-v12';
+const CACHE_NAME = 'p2-learning-hub-v13';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -56,6 +56,29 @@ self.addEventListener('fetch', (event) => {
             status: 503,
             headers: { 'Content-Type': 'application/json' }
           });
+        })
+    );
+    return;
+  }
+
+  // Always check the network first for the app shell so a cached old hint cannot linger.
+  const isAppShell = event.request.mode === 'navigate' ||
+    url.pathname.endsWith('/index.html') ||
+    url.pathname.endsWith('/');
+  if (isAppShell) {
+    event.respondWith(
+      fetch(event.request)
+        .then((networkResponse) => {
+          if (networkResponse && networkResponse.status === 200) {
+            const copy = networkResponse.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return networkResponse;
+        })
+        .catch(async () => {
+          return (await caches.match(event.request)) ||
+            (await caches.match('./index.html')) ||
+            new Response('App is offline', { status: 503 });
         })
     );
     return;
