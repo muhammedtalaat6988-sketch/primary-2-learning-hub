@@ -312,7 +312,7 @@
         <div style="display:flex; flex-direction:column; gap:10px;">
           <div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700; color:#475569;">
             <span id="question-counter">Question 1 of 8</span>
-            <span id="session-score-label" style="color:#4F46E5;">Score: 0</span>
+            <span id="session-score-label" style="color:#4F46E5;">النتيجة حتى الآن: 0 من 0</span>
           </div>
           <div class="progress-wrap"><div id="progress-bar" class="progress-fill" style="width:12%;"></div></div>
 
@@ -1243,6 +1243,15 @@
       renderQuestion();
     }
 
+    function updateSessionScoreLabel() {
+      const answered = Math.min(
+        appState.questions.length,
+        appState.currentIndex + (appState.isAnswered ? 1 : 0)
+      );
+      document.getElementById('session-score-label').textContent =
+        `النتيجة حتى الآن: ${appState.sessionScore} من ${answered}`;
+    }
+
     function renderQuestion() {
       const q = appState.questions[appState.currentIndex];
       if (!q) return;
@@ -1252,7 +1261,7 @@
       const total = appState.questions.length;
       const idx = appState.currentIndex;
       document.getElementById('question-counter').textContent = `Question ${idx + 1} of ${total}`;
-      document.getElementById('session-score-label').textContent = `${appState.studentName} • Score: ${appState.sessionScore}`;
+      updateSessionScoreLabel();
       document.getElementById('progress-bar').style.width = `${Math.round(((idx + 1) / total) * 100)}%`;
       document.getElementById('skill-tag').textContent = q.skill;
       document.getElementById('attempt-badge').classList.add('hidden');
@@ -1281,11 +1290,19 @@
       if (appState.mode === 'exam') {
         appState.isAnswered = true;
         document.querySelectorAll('.opt-btn').forEach((b) => (b.disabled = true));
+        const card = document.getElementById('feedback-card');
+        card.classList.remove('hidden', 'warn');
+        document.getElementById('try-again-btn').classList.add('hidden');
+        document.getElementById('next-question-btn').textContent =
+          appState.currentIndex + 1 < appState.questions.length ? 'السؤال التالي ➡️' : 'عرض النتيجة 🏆';
+
         if (isCorrect) {
           btnEl.classList.add('correct');
           appState.sessionScore += 1;
           appState.sessionStarsEarned += 1;
           recordAnswerStats(appState.currentTopic, true, 1);
+          document.getElementById('feedback-icon').textContent = '🎉';
+          document.getElementById('feedback-title').textContent = 'إجابة صحيحة! أحسنت ⭐';
           playCorrectSound();
         } else {
           btnEl.classList.add('wrong');
@@ -1295,10 +1312,13 @@
             updateMistakesUI();
           }
           recordAnswerStats(appState.currentTopic, false, 0);
+          document.getElementById('feedback-icon').textContent = '💡';
+          document.getElementById('feedback-title').textContent = `إجابة غير صحيحة. الإجابة الصحيحة: ${q.answer}`;
           playWrongFinalSound();
         }
+        document.getElementById('feedback-explanation').textContent = q.explanation || '';
+        updateSessionScoreLabel();
         persistCurrentSessionProgress();
-        nextQuestion();
         return;
       }
 
@@ -1346,6 +1366,7 @@
           playWrongFinalSound();
         }
       }
+      updateSessionScoreLabel();
       persistCurrentSessionProgress();
     }
 
