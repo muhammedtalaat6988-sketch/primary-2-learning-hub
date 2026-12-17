@@ -9904,5 +9904,1277 @@ window.EXPANDED_QUESTION_BANK = {
       "answer": "chair",
       "explanation": "Chair begins with the /tʃ/ sound. كلمة chair تبدأ بصوت ch."
     }
+  ],
+  "mathChapter1": [
+    {
+      "id": "mathChapter1-book-01",
+      "skill": "Graphs",
+      "question": "A picture graph shows 4 apples on Monday and 3 on Tuesday. How many apples in all?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "1"
+      ],
+      "answer": "7",
+      "explanation": "4 + 3 = 7 apples."
+    },
+    {
+      "id": "mathChapter1-book-02",
+      "skill": "Graphs",
+      "question": "Which chart uses pictures or symbols to show information?",
+      "options": [
+        "Picture graph",
+        "Clock",
+        "Ruler",
+        "Calendar"
+      ],
+      "answer": "Picture graph",
+      "explanation": "A picture graph uses pictures or symbols to represent data."
+    },
+    {
+      "id": "mathChapter1-book-03",
+      "skill": "Tables",
+      "question": "A table shows 5 boys and 4 girls. How many children are there?",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "1"
+      ],
+      "answer": "9",
+      "explanation": "5 + 4 = 9 children."
+    },
+    {
+      "id": "mathChapter1-book-04",
+      "skill": "Graphs",
+      "question": "Which day has the most stickers if Monday has 2, Tuesday 5, Wednesday 3?",
+      "options": [
+        "Tuesday",
+        "Monday",
+        "Wednesday",
+        "All equal"
+      ],
+      "answer": "Tuesday",
+      "explanation": "5 is greater than 2 and 3."
+    },
+    {
+      "id": "mathChapter1-book-05",
+      "skill": "Data",
+      "question": "If 6 children like apples and 2 like bananas, how many more like apples?",
+      "options": [
+        "4",
+        "8",
+        "3",
+        "2"
+      ],
+      "answer": "4",
+      "explanation": "6 − 2 = 4."
+    },
+    {
+      "id": "mathChapter1-book-06",
+      "skill": "Tables",
+      "question": "Why do we use a table?",
+      "options": [
+        "To organize information",
+        "To tell the time",
+        "To measure length",
+        "To draw a circle"
+      ],
+      "answer": "To organize information",
+      "explanation": "Tables help us arrange and read information clearly."
+    },
+    {
+      "id": "mathChapter1-book-07",
+      "skill": "Graphs",
+      "question": "A symbol stands for 2 books. Three symbols mean how many books?",
+      "options": [
+        "6",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": "6",
+      "explanation": "3 groups of 2 make 6 books."
+    },
+    {
+      "id": "mathChapter1-book-08",
+      "skill": "Comparing Data",
+      "question": "Which is fewer: 4 red balls or 7 blue balls?",
+      "options": [
+        "Red balls",
+        "Blue balls",
+        "They are equal",
+        "Cannot tell"
+      ],
+      "answer": "Red balls",
+      "explanation": "4 is less than 7."
+    }
+  ],
+  "mathChapter2": [
+    {
+      "id": "mathChapter2-book-01",
+      "skill": "Vertical Addition",
+      "question": "23 + 14 = ?",
+      "options": [
+        "37",
+        "36",
+        "47",
+        "27"
+      ],
+      "answer": "37",
+      "explanation": "Add ones: 3 + 4 = 7. Add tens: 2 + 1 = 3."
+    },
+    {
+      "id": "mathChapter2-book-02",
+      "skill": "Vertical Addition",
+      "question": "35 + 22 = ?",
+      "options": [
+        "57",
+        "56",
+        "67",
+        "47"
+      ],
+      "answer": "57",
+      "explanation": "5 + 2 = 7 ones, and 3 + 2 = 5 tens."
+    },
+    {
+      "id": "mathChapter2-book-03",
+      "skill": "Regrouping",
+      "question": "28 + 15 = ?",
+      "options": [
+        "43",
+        "33",
+        "42",
+        "53"
+      ],
+      "answer": "43",
+      "explanation": "8 + 5 = 13; write 3 ones and regroup 1 ten."
+    },
+    {
+      "id": "mathChapter2-book-04",
+      "skill": "Vertical Addition",
+      "question": "46 + 31 = ?",
+      "options": [
+        "77",
+        "76",
+        "67",
+        "87"
+      ],
+      "answer": "77",
+      "explanation": "6 + 1 = 7 ones; 4 tens + 3 tens = 7 tens."
+    },
+    {
+      "id": "mathChapter2-book-05",
+      "skill": "Addition",
+      "question": "52 + 27 = ?",
+      "options": [
+        "79",
+        "78",
+        "69",
+        "89"
+      ],
+      "answer": "79",
+      "explanation": "2 + 7 = 9 and 5 + 2 = 7."
+    },
+    {
+      "id": "mathChapter2-book-06",
+      "skill": "Word Problem",
+      "question": "Mona has 24 pencils and gets 13 more. How many pencils does she have?",
+      "options": [
+        "37",
+        "36",
+        "27",
+        "47"
+      ],
+      "answer": "37",
+      "explanation": "24 + 13 = 37 pencils."
+    },
+    {
+      "id": "mathChapter2-book-07",
+      "skill": "Addition",
+      "question": "Which number sentence equals 64?",
+      "options": [
+        "40 + 24",
+        "30 + 24",
+        "50 + 24",
+        "60 + 14"
+      ],
+      "answer": "40 + 24",
+      "explanation": "40 + 24 = 64."
+    },
+    {
+      "id": "mathChapter2-book-08",
+      "skill": "Regrouping",
+      "question": "39 + 24 = ?",
+      "options": [
+        "63",
+        "53",
+        "62",
+        "73"
+      ],
+      "answer": "63",
+      "explanation": "9 + 4 = 13, regroup one ten; 3 + 2 + 1 = 6 tens."
+    }
+  ],
+  "mathChapter3": [
+    {
+      "id": "mathChapter3-book-01",
+      "skill": "Vertical Subtraction",
+      "question": "46 − 12 = ?",
+      "options": [
+        "34",
+        "35",
+        "24",
+        "36"
+      ],
+      "answer": "34",
+      "explanation": "6 − 2 = 4 ones and 4 − 1 = 3 tens."
+    },
+    {
+      "id": "mathChapter3-book-02",
+      "skill": "Vertical Subtraction",
+      "question": "58 − 23 = ?",
+      "options": [
+        "35",
+        "34",
+        "45",
+        "25"
+      ],
+      "answer": "35",
+      "explanation": "8 − 3 = 5 and 5 − 2 = 3."
+    },
+    {
+      "id": "mathChapter3-book-03",
+      "skill": "Subtraction",
+      "question": "70 − 25 = ?",
+      "options": [
+        "45",
+        "55",
+        "44",
+        "35"
+      ],
+      "answer": "45",
+      "explanation": "70 − 20 = 50, then 50 − 5 = 45."
+    },
+    {
+      "id": "mathChapter3-book-04",
+      "skill": "Regrouping",
+      "question": "42 − 17 = ?",
+      "options": [
+        "25",
+        "35",
+        "24",
+        "26"
+      ],
+      "answer": "25",
+      "explanation": "Regroup one ten: 12 − 7 = 5, then 3 − 1 = 2."
+    },
+    {
+      "id": "mathChapter3-book-05",
+      "skill": "Subtraction",
+      "question": "Which number makes 63 − ___ = 20?",
+      "options": [
+        "43",
+        "33",
+        "53",
+        "23"
+      ],
+      "answer": "43",
+      "explanation": "63 − 43 = 20."
+    },
+    {
+      "id": "mathChapter3-book-06",
+      "skill": "Word Problem",
+      "question": "There are 35 birds. 12 fly away. How many remain?",
+      "options": [
+        "23",
+        "22",
+        "24",
+        "47"
+      ],
+      "answer": "23",
+      "explanation": "35 − 12 = 23 birds."
+    },
+    {
+      "id": "mathChapter3-book-07",
+      "skill": "Comparing",
+      "question": "Which is greater: 54 − 20 or 54 − 30?",
+      "options": [
+        "54 − 20",
+        "54 − 30",
+        "They are equal",
+        "Cannot tell"
+      ],
+      "answer": "54 − 20",
+      "explanation": "34 is greater than 24."
+    },
+    {
+      "id": "mathChapter3-book-08",
+      "skill": "Subtraction",
+      "question": "81 − 40 = ?",
+      "options": [
+        "41",
+        "51",
+        "31",
+        "40"
+      ],
+      "answer": "41",
+      "explanation": "Subtract 4 tens from 8 tens; 1 one remains."
+    }
+  ],
+  "mathChapter4": [
+    {
+      "id": "mathChapter4-book-01",
+      "skill": "Time",
+      "question": "How many minutes are in one hour?",
+      "options": [
+        "60",
+        "30",
+        "100",
+        "24"
+      ],
+      "answer": "60",
+      "explanation": "One hour has 60 minutes."
+    },
+    {
+      "id": "mathChapter4-book-02",
+      "skill": "Clock",
+      "question": "The minute hand points to 12 and the hour hand to 3. What time is it?",
+      "options": [
+        "3:00",
+        "12:03",
+        "6:00",
+        "3:30"
+      ],
+      "answer": "3:00",
+      "explanation": "When the minute hand is at 12, it is an exact hour."
+    },
+    {
+      "id": "mathChapter4-book-03",
+      "skill": "Clock",
+      "question": "The minute hand points to 6. How many minutes have passed after the hour?",
+      "options": [
+        "30",
+        "15",
+        "45",
+        "60"
+      ],
+      "answer": "30",
+      "explanation": "Each number on the clock represents 5 minutes; 6 × 5 = 30."
+    },
+    {
+      "id": "mathChapter4-book-04",
+      "skill": "Time",
+      "question": "Which activity usually takes less time?",
+      "options": [
+        "Brushing teeth",
+        "Sleeping all night",
+        "Going to school",
+        "Watching a long movie"
+      ],
+      "answer": "Brushing teeth",
+      "explanation": "Brushing teeth usually takes only a few minutes."
+    },
+    {
+      "id": "mathChapter4-book-05",
+      "skill": "Duration",
+      "question": "From 2:00 to 3:00 is how long?",
+      "options": [
+        "One hour",
+        "Two hours",
+        "30 minutes",
+        "15 minutes"
+      ],
+      "answer": "One hour",
+      "explanation": "3:00 is one hour after 2:00."
+    },
+    {
+      "id": "mathChapter4-book-06",
+      "skill": "Calendar",
+      "question": "How many days are in one week?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "10"
+      ],
+      "answer": "7",
+      "explanation": "A week has seven days."
+    },
+    {
+      "id": "mathChapter4-book-07",
+      "skill": "Time",
+      "question": "Which comes first in the day?",
+      "options": [
+        "Morning",
+        "Evening",
+        "Night",
+        "Midnight"
+      ],
+      "answer": "Morning",
+      "explanation": "Morning comes before afternoon, evening, and night."
+    },
+    {
+      "id": "mathChapter4-book-08",
+      "skill": "Duration",
+      "question": "A lesson starts at 9:00 and ends at 10:00. How long is it?",
+      "options": [
+        "1 hour",
+        "2 hours",
+        "30 minutes",
+        "10 minutes"
+      ],
+      "answer": "1 hour",
+      "explanation": "From 9:00 to 10:00 is one hour."
+    }
+  ],
+  "mathChapter5": [
+    {
+      "id": "mathChapter5-book-01",
+      "skill": "Length",
+      "question": "Which unit is best for measuring a pencil?",
+      "options": [
+        "Centimeter",
+        "Liter",
+        "Kilogram",
+        "Hour"
+      ],
+      "answer": "Centimeter",
+      "explanation": "A pencil is short, so centimeters are suitable."
+    },
+    {
+      "id": "mathChapter5-book-02",
+      "skill": "Length",
+      "question": "Which is longer: 1 meter or 50 centimeters?",
+      "options": [
+        "1 meter",
+        "50 centimeters",
+        "They are equal",
+        "Cannot compare"
+      ],
+      "answer": "1 meter",
+      "explanation": "1 meter equals 100 centimeters."
+    },
+    {
+      "id": "mathChapter5-book-03",
+      "skill": "Length",
+      "question": "How many centimeters are in 1 meter?",
+      "options": [
+        "100",
+        "10",
+        "50",
+        "1,000"
+      ],
+      "answer": "100",
+      "explanation": "1 meter = 100 centimeters."
+    },
+    {
+      "id": "mathChapter5-book-04",
+      "skill": "Measuring",
+      "question": "Which tool measures length?",
+      "options": [
+        "Ruler",
+        "Clock",
+        "Cup",
+        "Scale for temperature"
+      ],
+      "answer": "Ruler",
+      "explanation": "A ruler measures how long something is."
+    },
+    {
+      "id": "mathChapter5-book-05",
+      "skill": "Comparing Length",
+      "question": "A ribbon is 30 cm and another is 20 cm. Which is longer?",
+      "options": [
+        "30 cm ribbon",
+        "20 cm ribbon",
+        "They are equal",
+        "Neither"
+      ],
+      "answer": "30 cm ribbon",
+      "explanation": "30 is greater than 20."
+    },
+    {
+      "id": "mathChapter5-book-06",
+      "skill": "Estimating",
+      "question": "Would you measure a classroom with centimeters or meters?",
+      "options": [
+        "Meters",
+        "Milliliters",
+        "Minutes",
+        "Grams"
+      ],
+      "answer": "Meters",
+      "explanation": "A classroom is large, so meters are useful."
+    },
+    {
+      "id": "mathChapter5-book-07",
+      "skill": "Length",
+      "question": "Which is shorter: 15 cm or 25 cm?",
+      "options": [
+        "15 cm",
+        "25 cm",
+        "They are equal",
+        "Cannot tell"
+      ],
+      "answer": "15 cm",
+      "explanation": "15 is less than 25."
+    },
+    {
+      "id": "mathChapter5-book-08",
+      "skill": "Word Problem",
+      "question": "A stick is 40 cm long. Another is 10 cm long. How much longer is the first?",
+      "options": [
+        "30 cm",
+        "50 cm",
+        "20 cm",
+        "40 cm"
+      ],
+      "answer": "30 cm",
+      "explanation": "40 − 10 = 30 cm."
+    }
+  ],
+  "mathChapter6": [
+    {
+      "id": "mathChapter6-book-01",
+      "skill": "Numbers",
+      "question": "What number comes after 199?",
+      "options": [
+        "200",
+        "190",
+        "198",
+        "201"
+      ],
+      "answer": "200",
+      "explanation": "The number after 199 is 200."
+    },
+    {
+      "id": "mathChapter6-book-02",
+      "skill": "Place Value",
+      "question": "In 345, what is the value of 3?",
+      "options": [
+        "300",
+        "30",
+        "3",
+        "35"
+      ],
+      "answer": "300",
+      "explanation": "3 is in the hundreds place."
+    },
+    {
+      "id": "mathChapter6-book-03",
+      "skill": "Place Value",
+      "question": "How many tens are in 270?",
+      "options": [
+        "7 tens",
+        "2 tens",
+        "27 tens",
+        "0 tens"
+      ],
+      "answer": "7 tens",
+      "explanation": "270 has 2 hundreds, 7 tens, and 0 ones."
+    },
+    {
+      "id": "mathChapter6-book-04",
+      "skill": "Number Form",
+      "question": "400 + 20 + 6 = ?",
+      "options": [
+        "426",
+        "462",
+        "246",
+        "624"
+      ],
+      "answer": "426",
+      "explanation": "Expanded form gives 426."
+    },
+    {
+      "id": "mathChapter6-book-05",
+      "skill": "Comparing",
+      "question": "Which number is greatest?",
+      "options": [
+        "508",
+        "580",
+        "805",
+        "850"
+      ],
+      "answer": "850",
+      "explanation": "850 has 8 hundreds and is greater than the others."
+    },
+    {
+      "id": "mathChapter6-book-06",
+      "skill": "Ordering",
+      "question": "Which number is smallest?",
+      "options": [
+        "302",
+        "320",
+        "230",
+        "203"
+      ],
+      "answer": "203",
+      "explanation": "203 is the smallest number."
+    },
+    {
+      "id": "mathChapter6-book-07",
+      "skill": "Number Names",
+      "question": "Seven hundred twelve is written as:",
+      "options": [
+        "712",
+        "721",
+        "172",
+        "702"
+      ],
+      "answer": "712",
+      "explanation": "Seven hundred twelve = 712."
+    },
+    {
+      "id": "mathChapter6-book-08",
+      "skill": "Place Value",
+      "question": "What is the value of 6 in 168?",
+      "options": [
+        "60",
+        "6",
+        "600",
+        "16"
+      ],
+      "answer": "60",
+      "explanation": "6 is in the tens place, so its value is 60."
+    }
+  ],
+  "mathChapter7": [
+    {
+      "id": "mathChapter7-book-01",
+      "skill": "Capacity",
+      "question": "Which unit measures the amount of liquid in a bottle?",
+      "options": [
+        "Liter",
+        "Meter",
+        "Centimeter",
+        "Minute"
+      ],
+      "answer": "Liter",
+      "explanation": "Liters measure liquid capacity."
+    },
+    {
+      "id": "mathChapter7-book-02",
+      "skill": "Capacity",
+      "question": "Which holds more water?",
+      "options": [
+        "A bucket",
+        "A small cup",
+        "A spoon",
+        "A bottle cap"
+      ],
+      "answer": "A bucket",
+      "explanation": "A bucket usually has a larger capacity."
+    },
+    {
+      "id": "mathChapter7-book-03",
+      "skill": "Capacity",
+      "question": "Which is a smaller unit of capacity?",
+      "options": [
+        "Milliliter",
+        "Liter",
+        "Meter",
+        "Hour"
+      ],
+      "answer": "Milliliter",
+      "explanation": "Milliliters are used for small amounts of liquid."
+    },
+    {
+      "id": "mathChapter7-book-04",
+      "skill": "Comparing",
+      "question": "Which is more: 2 liters or 1 liter?",
+      "options": [
+        "2 liters",
+        "1 liter",
+        "They are equal",
+        "Cannot tell"
+      ],
+      "answer": "2 liters",
+      "explanation": "2 liters is more than 1 liter."
+    },
+    {
+      "id": "mathChapter7-book-05",
+      "skill": "Capacity",
+      "question": "What do we use to measure milk in a carton?",
+      "options": [
+        "Liter",
+        "Centimeter",
+        "Kilogram",
+        "Clock"
+      ],
+      "answer": "Liter",
+      "explanation": "Milk is a liquid, so we measure its capacity in liters."
+    },
+    {
+      "id": "mathChapter7-book-06",
+      "skill": "Capacity",
+      "question": "A bottle has 1 liter of water. Another has 500 ml. Which holds more?",
+      "options": [
+        "1 liter bottle",
+        "500 ml bottle",
+        "They are equal",
+        "Neither"
+      ],
+      "answer": "1 liter bottle",
+      "explanation": "1 liter equals 1,000 ml, which is more than 500 ml."
+    },
+    {
+      "id": "mathChapter7-book-07",
+      "skill": "Estimating",
+      "question": "Which container holds the least?",
+      "options": [
+        "Teaspoon",
+        "Jug",
+        "Bucket",
+        "Large bottle"
+      ],
+      "answer": "Teaspoon",
+      "explanation": "A teaspoon holds much less liquid than the other containers."
+    },
+    {
+      "id": "mathChapter7-book-08",
+      "skill": "Word Problem",
+      "question": "Two 1-liter bottles hold how much altogether?",
+      "options": [
+        "2 liters",
+        "1 liter",
+        "3 liters",
+        "10 liters"
+      ],
+      "answer": "2 liters",
+      "explanation": "1 + 1 = 2 liters."
+    }
+  ],
+  "mathChapter8": [
+    {
+      "id": "mathChapter8-book-01",
+      "skill": "Word Problems",
+      "question": "Sara has 125 beads and buys 34 more. How many beads does she have?",
+      "options": [
+        "159",
+        "149",
+        "169",
+        "151"
+      ],
+      "answer": "159",
+      "explanation": "125 + 34 = 159."
+    },
+    {
+      "id": "mathChapter8-book-02",
+      "skill": "Word Problems",
+      "question": "A shop has 86 apples and sells 25. How many remain?",
+      "options": [
+        "61",
+        "51",
+        "62",
+        "111"
+      ],
+      "answer": "61",
+      "explanation": "86 − 25 = 61."
+    },
+    {
+      "id": "mathChapter8-book-03",
+      "skill": "Addition",
+      "question": "204 + 35 = ?",
+      "options": [
+        "239",
+        "229",
+        "249",
+        "235"
+      ],
+      "answer": "239",
+      "explanation": "204 + 30 = 234, then +5 = 239."
+    },
+    {
+      "id": "mathChapter8-book-04",
+      "skill": "Subtraction",
+      "question": "153 − 42 = ?",
+      "options": [
+        "111",
+        "121",
+        "101",
+        "115"
+      ],
+      "answer": "111",
+      "explanation": "153 − 40 = 113, then −2 = 111."
+    },
+    {
+      "id": "mathChapter8-book-05",
+      "skill": "Choosing Operation",
+      "question": "A question asks how many there are altogether. Which operation is usually needed?",
+      "options": [
+        "Addition",
+        "Subtraction",
+        "Division",
+        "None"
+      ],
+      "answer": "Addition",
+      "explanation": "Altogether means combine amounts, so we add."
+    },
+    {
+      "id": "mathChapter8-book-06",
+      "skill": "Choosing Operation",
+      "question": "A question asks how many are left. Which operation is usually needed?",
+      "options": [
+        "Subtraction",
+        "Addition",
+        "Counting by tens only",
+        "None"
+      ],
+      "answer": "Subtraction",
+      "explanation": "Left means find the remaining amount, so we subtract."
+    },
+    {
+      "id": "mathChapter8-book-07",
+      "skill": "Word Problems",
+      "question": "There are 48 boys and 37 girls. How many children are there?",
+      "options": [
+        "85",
+        "75",
+        "84",
+        "95"
+      ],
+      "answer": "85",
+      "explanation": "48 + 37 = 85."
+    },
+    {
+      "id": "mathChapter8-book-08",
+      "skill": "Word Problems",
+      "question": "Omar had 100 stickers and gave away 28. How many are left?",
+      "options": [
+        "72",
+        "82",
+        "78",
+        "62"
+      ],
+      "answer": "72",
+      "explanation": "100 − 28 = 72."
+    }
+  ],
+  "mathChapter9": [
+    {
+      "id": "mathChapter9-book-01",
+      "skill": "Mental Math",
+      "question": "What is 30 + 40?",
+      "options": [
+        "70",
+        "60",
+        "80",
+        "34"
+      ],
+      "answer": "70",
+      "explanation": "Add the tens: 3 tens + 4 tens = 7 tens."
+    },
+    {
+      "id": "mathChapter9-book-02",
+      "skill": "Mental Math",
+      "question": "What is 65 + 10?",
+      "options": [
+        "75",
+        "66",
+        "85",
+        "55"
+      ],
+      "answer": "75",
+      "explanation": "Adding 10 increases the tens by one."
+    },
+    {
+      "id": "mathChapter9-book-03",
+      "skill": "Mental Math",
+      "question": "What is 90 − 20?",
+      "options": [
+        "70",
+        "80",
+        "60",
+        "72"
+      ],
+      "answer": "70",
+      "explanation": "Subtract 2 tens from 9 tens."
+    },
+    {
+      "id": "mathChapter9-book-04",
+      "skill": "Near Doubles",
+      "question": "6 + 7 = ?",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "11"
+      ],
+      "answer": "13",
+      "explanation": "6 + 6 = 12, then add 1 more."
+    },
+    {
+      "id": "mathChapter9-book-05",
+      "skill": "Make Ten",
+      "question": "8 + 5 = ?",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "8 needs 2 to make 10; 5 = 2 + 3, so 10 + 3 = 13."
+    },
+    {
+      "id": "mathChapter9-book-06",
+      "skill": "Mental Math",
+      "question": "What is 100 + 30?",
+      "options": [
+        "130",
+        "103",
+        "300",
+        "120"
+      ],
+      "answer": "130",
+      "explanation": "100 + 30 = 130."
+    },
+    {
+      "id": "mathChapter9-book-07",
+      "skill": "Skip Counting",
+      "question": "Count by 5s: 25, 30, 35, __.",
+      "options": [
+        "40",
+        "45",
+        "36",
+        "50"
+      ],
+      "answer": "40",
+      "explanation": "Add 5 to 35 to get 40."
+    },
+    {
+      "id": "mathChapter9-book-08",
+      "skill": "Mental Math",
+      "question": "What is 48 + 2?",
+      "options": [
+        "50",
+        "49",
+        "52",
+        "40"
+      ],
+      "answer": "50",
+      "explanation": "2 more than 48 makes 50."
+    }
+  ],
+  "arabicUnit1": [
+    {
+      "id": "arabicUnit1-book-01",
+      "skill": "المفرد والمثنى",
+      "question": "ما مثنى كلمة (كتاب)؟",
+      "options": [
+        "كتابان",
+        "كتب",
+        "كاتب",
+        "مكتبة"
+      ],
+      "answer": "كتابان",
+      "explanation": "المثنى يدل على اثنين، ومثنى كتاب: كتابان."
+    },
+    {
+      "id": "arabicUnit1-book-02",
+      "skill": "المفرد والمثنى",
+      "question": "اختر الكلمة المفردة:",
+      "options": [
+        "قلم",
+        "قلمان",
+        "أقلام",
+        "قلمين"
+      ],
+      "answer": "قلم",
+      "explanation": "قلم يدل على شيء واحد."
+    },
+    {
+      "id": "arabicUnit1-book-03",
+      "skill": "أسماء الإشارة",
+      "question": "أكمل: ____ تلميذ مجتهد.",
+      "options": [
+        "هذا",
+        "هذه",
+        "هؤلاء",
+        "تلك"
+      ],
+      "answer": "هذا",
+      "explanation": "نستخدم هذا للمفرد المذكر القريب."
+    },
+    {
+      "id": "arabicUnit1-book-04",
+      "skill": "أسماء الإشارة",
+      "question": "أكمل: ____ زهرة جميلة.",
+      "options": [
+        "هذه",
+        "هذا",
+        "هذان",
+        "هؤلاء"
+      ],
+      "answer": "هذه",
+      "explanation": "نستخدم هذه للمفرد المؤنث القريب."
+    },
+    {
+      "id": "arabicUnit1-book-05",
+      "skill": "الإملاء",
+      "question": "ما عدد المقاطع الصوتية في كلمة (كَتَبَ)؟",
+      "options": [
+        "ثلاثة",
+        "واحد",
+        "اثنان",
+        "أربعة"
+      ],
+      "answer": "ثلاثة",
+      "explanation": "كلمة كتبَ تتكون من ثلاثة مقاطع صوتية: كَ / تَ / بَ."
+    },
+    {
+      "id": "arabicUnit1-book-06",
+      "skill": "السلوك",
+      "question": "أي كلمة تسعد صديقك؟",
+      "options": [
+        "شكرًا",
+        "ابتعد",
+        "أنت سيئ",
+        "لا أريدك"
+      ],
+      "answer": "شكرًا",
+      "explanation": "الكلمات الطيبة مثل شكرًا تسعد الآخرين."
+    },
+    {
+      "id": "arabicUnit1-book-07",
+      "skill": "القراءة",
+      "question": "ما التصرف الذي يدل على الصداقة؟",
+      "options": [
+        "أساعد صديقي",
+        "أسخر منه",
+        "أمنع عنه اللعب",
+        "أكذب عليه"
+      ],
+      "answer": "أساعد صديقي",
+      "explanation": "مساعدة الأصدقاء واحترامهم من صفات الصديق الجيد."
+    },
+    {
+      "id": "arabicUnit1-book-08",
+      "skill": "التعبير",
+      "question": "عند وصف صورة، ماذا نذكر؟",
+      "options": [
+        "الأشخاص والأشياء وما يحدث",
+        "اسم الكاتب فقط",
+        "رقم الصفحة فقط",
+        "لون القلم فقط"
+      ],
+      "answer": "الأشخاص والأشياء وما يحدث",
+      "explanation": "وصف الصورة يشمل الأشخاص والأشياء والأحداث الظاهرة فيها."
+    }
+  ],
+  "arabicUnit2": [
+    {
+      "id": "arabicUnit2-book-01",
+      "skill": "عادات صحية",
+      "question": "أي عادة تحافظ على صحة الأسنان؟",
+      "options": [
+        "تنظيفها بالفرشاة",
+        "تناول الحلوى دائمًا",
+        "عدم غسلها",
+        "فتح الأشياء بها"
+      ],
+      "answer": "تنظيفها بالفرشاة",
+      "explanation": "تنظيف الأسنان يوميًا يحافظ على صحتها."
+    },
+    {
+      "id": "arabicUnit2-book-02",
+      "skill": "عادات صحية",
+      "question": "أي طعام يساعد على بناء جسم صحي؟",
+      "options": [
+        "الخضروات والفواكه",
+        "الحلوى فقط",
+        "المشروبات الغازية فقط",
+        "رقائق البطاطس فقط"
+      ],
+      "answer": "الخضروات والفواكه",
+      "explanation": "الغذاء الصحي المتنوع يساعد الجسم على النمو."
+    },
+    {
+      "id": "arabicUnit2-book-03",
+      "skill": "أسماء الإشارة",
+      "question": "أكمل: ____ منزل بعيد.",
+      "options": [
+        "ذلك",
+        "هذا",
+        "هذه",
+        "هؤلاء"
+      ],
+      "answer": "ذلك",
+      "explanation": "ذلك اسم إشارة للمفرد المذكر البعيد."
+    },
+    {
+      "id": "arabicUnit2-book-04",
+      "skill": "أسماء الإشارة",
+      "question": "أكمل: ____ شجرة بعيدة.",
+      "options": [
+        "تلك",
+        "هذا",
+        "ذلك",
+        "هذان"
+      ],
+      "answer": "تلك",
+      "explanation": "تلك اسم إشارة للمفرد المؤنث البعيد."
+    },
+    {
+      "id": "arabicUnit2-book-05",
+      "skill": "اللام الشمسية والقمرية",
+      "question": "أي كلمة تبدأ بلام شمسية؟",
+      "options": [
+        "الشمس",
+        "القمر",
+        "الكتاب",
+        "الباب"
+      ],
+      "answer": "الشمس",
+      "explanation": "في كلمة الشمس لا ننطق اللام، فهي لام شمسية."
+    },
+    {
+      "id": "arabicUnit2-book-06",
+      "skill": "اللام الشمسية والقمرية",
+      "question": "أي كلمة تبدأ بلام قمرية؟",
+      "options": [
+        "القمر",
+        "الشمس",
+        "السماء",
+        "الطريق"
+      ],
+      "answer": "القمر",
+      "explanation": "في كلمة القمر ننطق اللام، فهي لام قمرية."
+    },
+    {
+      "id": "arabicUnit2-book-07",
+      "skill": "ظرف الزمان والمكان",
+      "question": "في جملة (ألعب صباحًا)، كلمة صباحًا تدل على:",
+      "options": [
+        "الزمان",
+        "المكان",
+        "اللون",
+        "العدد"
+      ],
+      "answer": "الزمان",
+      "explanation": "صباحًا يحدد وقت اللعب."
+    },
+    {
+      "id": "arabicUnit2-book-08",
+      "skill": "ظرف الزمان والمكان",
+      "question": "في جملة (الكتاب فوق المكتب)، كلمة فوق تدل على:",
+      "options": [
+        "المكان",
+        "الزمان",
+        "الصفة",
+        "الفعل"
+      ],
+      "answer": "المكان",
+      "explanation": "فوق توضح مكان الكتاب."
+    }
+  ],
+  "arabicUnit3": [
+    {
+      "id": "arabicUnit3-book-01",
+      "skill": "أسلوب الأمر",
+      "question": "أي جملة بها أسلوب أمر؟",
+      "options": [
+        "احترم قواعد اللعب",
+        "لا تجرِ في الطريق",
+        "أنا أحب الرياضة",
+        "الكمبيوتر مفيد"
+      ],
+      "answer": "احترم قواعد اللعب",
+      "explanation": "احترم فعل أمر يطلب القيام بعمل."
+    },
+    {
+      "id": "arabicUnit3-book-02",
+      "skill": "أسلوب النهي",
+      "question": "أي جملة بها أسلوب نهي؟",
+      "options": [
+        "لا تهمل واجبك",
+        "اكتب اسمك",
+        "اقرأ القصة",
+        "الرياضة مفيدة"
+      ],
+      "answer": "لا تهمل واجبك",
+      "explanation": "لا تهمل أسلوب نهي يطلب عدم فعل شيء."
+    },
+    {
+      "id": "arabicUnit3-book-03",
+      "skill": "التكنولوجيا",
+      "question": "ما الاستخدام المفيد للكمبيوتر؟",
+      "options": [
+        "التعلم والبحث بإشراف الأسرة",
+        "إضاعة كل الوقت",
+        "إهمال الواجب",
+        "التحدث مع الغرباء"
+      ],
+      "answer": "التعلم والبحث بإشراف الأسرة",
+      "explanation": "نستخدم الكمبيوتر في التعلم بطريقة آمنة وتحت إشراف الأسرة."
+    },
+    {
+      "id": "arabicUnit3-book-04",
+      "skill": "الرياضة",
+      "question": "لماذا نمارس الرياضة؟",
+      "options": [
+        "للحفاظ على الصحة",
+        "لإيذاء الآخرين",
+        "لإهمال الطعام",
+        "للسهر طوال الليل"
+      ],
+      "answer": "للحفاظ على الصحة",
+      "explanation": "الرياضة تقوي الجسم وتحافظ على صحته."
+    },
+    {
+      "id": "arabicUnit3-book-05",
+      "skill": "الأسماء الموصولة",
+      "question": "أكمل: أحب اللاعب ____ يساعد فريقه.",
+      "options": [
+        "الذي",
+        "التي",
+        "هؤلاء",
+        "ذلك"
+      ],
+      "answer": "الذي",
+      "explanation": "الذي اسم موصول للمفرد المذكر."
+    },
+    {
+      "id": "arabicUnit3-book-06",
+      "skill": "الأسماء الموصولة",
+      "question": "أكمل: أحب الطالبة ____ تساعد زميلاتها.",
+      "options": [
+        "التي",
+        "الذي",
+        "هذا",
+        "هؤلاء"
+      ],
+      "answer": "التي",
+      "explanation": "التي اسم موصول للمفرد المؤنث."
+    },
+    {
+      "id": "arabicUnit3-book-07",
+      "skill": "التمييز الصوتي",
+      "question": "أي كلمتين لهما صوت متقارب في البداية؟",
+      "options": [
+        "سار – سمك",
+        "باب – قلم",
+        "نور – كتاب",
+        "بيت – شمس"
+      ],
+      "answer": "سار – سمك",
+      "explanation": "الكلمتان تبدأان بصوت السين."
+    },
+    {
+      "id": "arabicUnit3-book-08",
+      "skill": "السلوك الرياضي",
+      "question": "ماذا تفعل إذا خسر فريقك المباراة؟",
+      "options": [
+        "أهنئ الفريق الآخر وأحاول مرة أخرى",
+        "أغضب وأؤذي اللاعبين",
+        "أكسر الأدوات",
+        "أرفض اللعب دائمًا"
+      ],
+      "answer": "أهنئ الفريق الآخر وأحاول مرة أخرى",
+      "explanation": "الروح الرياضية تعني احترام الآخرين وتقبل الفوز والخسارة."
+    }
   ]
 };
