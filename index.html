@@ -1425,6 +1425,8 @@
       }
 
       const total = appState.questions.length;
+      // Guard against stale or corrupted session counters before displaying or syncing.
+      appState.sessionScore = Math.max(0, Math.min(total, Number(appState.sessionScore) || 0));
       const pct = total ? Math.round((appState.sessionScore / total) * 100) : 0;
       document.getElementById('summary-title').textContent = `أحسنت يا ${appState.studentName}!`;
       document.getElementById('summary-score').textContent = `${appState.sessionScore}/${total}`;
@@ -1435,7 +1437,9 @@
         studentName: appState.studentName,
         subject: TOPIC_TO_SUBJECT[appState.currentTopic] || appState.subject,
         topic: appState.currentTopic,
-        mode: appState.mode,
+        mode: appState.sessionKind && appState.sessionKind !== 'normal'
+          ? appState.sessionKind
+          : appState.mode,
         score: appState.sessionScore,
         total: total,
         accuracy: `${pct}%`,
