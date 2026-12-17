@@ -5460,7 +5460,7 @@ window.EXPANDED_QUESTION_BANK = {
     {
       "id": "av-new-003",
       "skill": "المضاد",
-      "question": "ما مضاد كلمة (نشيط)؟",
+      "question": "اختر عكس كلمة «نشيط»:",
       "options": [
         "كسول",
         "سريع",
