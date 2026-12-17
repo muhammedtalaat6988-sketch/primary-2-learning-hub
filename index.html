@@ -895,6 +895,66 @@
 
     const QUESTION_BANK = Object.assign({}, BASE_QUESTION_BANK, window.EXPANDED_QUESTION_BANK || {});
 
+    function normalizeSavedQuestionText(value) {
+      return String(value || '').normalize('NFKC').toLowerCase()
+        .replace(/\\(#\\s*\\d+\\)/g, '')
+        .replace(/\\[set\\s*\\d+\\]/gi, '')
+        .replace(/[؟?!.,:؛،ـ]/g, '')
+        .replace(/\\s+/g, ' ').trim();
+    }
+
+    function sanitizeSavedSessions() {
+      if (!appState || !appState.activeSessions) return;
+      let changed = false;
+
+      Object.entries(appState.activeSessions).forEach(([key, session]) => {
+        if (!session || !Array.isArray(session.questions)) {
+          delete appState.activeSessions[key];
+          changed = true;
+          return;
+        }
+
+        const oldIndex = Math.max(0, Number(session.currentIndex) || 0);
+        const seen = new Set();
+        const filtered = [];
+        let nextIndex = 0;
+
+        session.questions.forEach((question, index) => {
+          const normalized = normalizeSavedQuestionText(question && question.question) ||
+            String(question && question.id || '');
+          if (seen.has(normalized)) {
+            changed = true;
+            return;
+          }
+          seen.add(normalized);
+          if (index < oldIndex) nextIndex += 1;
+          filtered.push(question);
+        });
+
+        if (filtered.length !== session.questions.length) changed = true;
+        if (!filtered.length || nextIndex >= filtered.length) {
+          delete appState.activeSessions[key];
+          changed = true;
+          return;
+        }
+
+        if (session.currentIndex !== nextIndex) changed = true;
+        session.questions = filtered;
+        session.currentIndex = nextIndex;
+      });
+
+      const last = appState.lastSessionKey && appState.activeSessions[appState.lastSessionKey];
+      if (!last || !Array.isArray(last.questions) || last.currentIndex >= last.questions.length) {
+        appState.lastSessionKey = Object.keys(appState.activeSessions).reverse().find((key) => {
+          const session = appState.activeSessions[key];
+          return session && Array.isArray(session.questions) && session.currentIndex < session.questions.length;
+        }) || '';
+        changed = true;
+      }
+
+      if (changed) saveStudentProfile();
+    }
+
     function shuffleArray(arr) {
       const copy = [...arr];
       for (let i = copy.length - 1; i > 0; i--) {
@@ -1322,6 +1382,7 @@
     window.addEventListener('offline', updateSyncBadgeUI);
     window.addEventListener('beforeunload', persistCurrentSessionProgress);
 
+    sanitizeSavedSessions();
     updateAudioToggleUI();
     syncStudentUI();
     renderTopics();
