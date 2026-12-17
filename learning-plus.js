@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   function englishTopic() {
-    var key = String(window.appState && appState.currentTopic || '');
+    var key = String(typeof appState !== 'undefined' && appState.currentTopic || '');
     return /^englishUnit/.test(key);
   }
   function getEnglishText() {
