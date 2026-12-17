@@ -145,7 +145,10 @@
     return SESSION_KIND === 'normal' ? base : SESSION_KIND + ':' + base;
   };
   window.startTopicSession = function (topic, fresh) {
-    if (!window.__p2ResumeCustom) SESSION_KIND = 'normal';
+    if (!window.__p2ResumeCustom) {
+      SESSION_KIND = 'normal';
+      appState.sessionKind = 'normal';
+    }
     return originalStartTopicSession(topic, fresh);
   };
   window.resumeLastSession = function () {
@@ -153,6 +156,7 @@
     var parts = key.split(':');
     if (parts.length === 3 && (parts[0] === 'adaptive' || parts[0] === 'challenge')) {
       SESSION_KIND = parts[0];
+      appState.sessionKind = parts[0];
       appState.mode = parts[1] || 'practice';
       appState.currentTopic = parts[2];
       appState.subject = TOPIC_TO_SUBJECT[appState.currentTopic] || appState.subject;
@@ -169,6 +173,7 @@
       return;
     }
     SESSION_KIND = 'normal';
+    appState.sessionKind = 'normal';
     return originalResumeLastSession();
   };
   window.recordAnswerStats = function (topic, correct, stars) {
@@ -208,6 +213,7 @@
     var selected = chooseQuestions(topic, count);
     if (!selected.length) { showToast('لا توجد أسئلة متاحة في هذا الموضوع.'); return; }
     SESSION_KIND = kind;
+    appState.sessionKind = kind;
     appState.mode = 'practice';
     document.getElementById('mode-practice-btn').classList.add('active');
     document.getElementById('mode-exam-btn').classList.remove('active');
