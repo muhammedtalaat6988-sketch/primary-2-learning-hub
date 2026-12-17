@@ -1430,8 +1430,8 @@
       const skill = String((q && q.skill) || '').toLowerCase();
       const question = String((q && q.question) || '');
       const text = question.toLowerCase();
-      const nums = (question.match(/\\d+/g) || []).map(Number);
-      const isArabic = /[\\u0600-\\u06FF]/.test(question);
+      const nums = (question.match(/\d+/g) || []).map(Number);
+      const isArabic = /[\u0600-\u06FF]/.test(question);
       const say = (ar, en) => isArabic ? ar : en;
 
       if (/expanded form|الصيغة التحليلية|الصورة التحليلية/i.test(skill + ' ' + question)) {
@@ -1443,7 +1443,7 @@
       if (/compar|greatest|smallest|greater|less|أكبر|أصغر|قارن/i.test(skill + ' ' + question)) {
         return say('ابدأ من اليسار وقارن أكبر منزلة أولًا. لا تنتقل للمنزلة التالية إلا إذا تساوت.', 'Compare from the left, starting with the greatest place. Move right only when the digits are equal.');
       }
-      if (/addition|جمع|\\+/i.test(skill + ' ' + question)) {
+      if (/addition|جمع|\+/i.test(skill + ' ' + question)) {
         if (nums.length >= 2) {
           const a=nums[0], b=nums[1];
           const ones=(a%10)+(b%10), tens=(Math.floor(a/10)%10)+(Math.floor(b/10)%10);
