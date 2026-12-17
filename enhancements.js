@@ -1,0 +1,248 @@
+/* Primary 2 learning upgrades: skill map, adaptive practice, family view, daily challenge. */
+(function () {
+  'use strict';
+  var SESSION_KIND = 'normal';
+  var originalGetSessionKey = window.getSessionKey;
+  var originalStartTopicSession = window.startTopicSession;
+  var originalResumeLastSession = window.resumeLastSession;
+  var originalRecordAnswerStats = window.recordAnswerStats;
+  var originalRenderProgressBoard = window.renderProgressBoard;
+  var originalFinishSession = window.finishSession;
+
+  function todayKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function dateBefore(key) {
+    var p = String(key || '').split('-').map(Number);
+    if (p.length !== 3 || p.some(function (n) { return !n; })) return '';
+    var d = new Date(p[0], p[1] - 1, p[2]);
+    d.setDate(d.getDate() - 1);
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function esc(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+  function skillStorageKey(name) {
+    return 'p2hub_skill_stats_v1_' + encodeURIComponent(String(name || 'Student'));
+  }
+  function readSkillStats(name) {
+    try { return JSON.parse(localStorage.getItem(skillStorageKey(name)) || '{}') || {}; }
+    catch (e) { return {}; }
+  }
+  function writeSkillStats(data) {
+    localStorage.setItem(skillStorageKey(appState.studentName), JSON.stringify(data));
+  }
+  function dailyStorageKey(name) {
+    return 'p2hub_daily_challenge_v1_' + encodeURIComponent(String(name || 'Student'));
+  }
+  function readDaily(name) {
+    try { return JSON.parse(localStorage.getItem(dailyStorageKey(name)) || '{}') || {}; }
+    catch (e) { return {}; }
+  }
+  function writeDaily(data) {
+    localStorage.setItem(dailyStorageKey(appState.studentName), JSON.stringify(data));
+  }
+  function getSkillRows(name) {
+    var data = readSkillStats(name || appState.studentName);
+    return Object.keys(data).map(function (key) {
+      var v = data[key] || {};
+      var split = key.indexOf('::');
+      var topic = split >= 0 ? key.slice(0, split) : '';
+      var skill = split >= 0 ? key.slice(split + 2) : key;
+      var answered = Number(v.answered) || 0;
+      var correct = Number(v.correct) || 0;
+      return { key: key, topic: topic, skill: skill, answered: answered, correct: correct, accuracy: answered ? Math.round(correct * 100 / answered) : 0 };
+    }).filter(function (x) { return x.answered > 0; }).sort(function (a, b) { return a.accuracy - b.accuracy || b.answered - a.answered; });
+  }
+  function updatePanels() {
+    var skillEl = document.getElementById('skill-map-list');
+    if (skillEl) {
+      var rows = getSkillRows();
+      if (!rows.length) {
+        skillEl.innerHTML = '<div style="font-size:12px;color:#64748B">ابدأ التدريب لتظهر هنا المهارات التي أتقنتها والمهارات التي تحتاج إلى تقوية.</div>';
+      } else {
+        skillEl.innerHTML = rows.slice(0, 8).map(function (x) {
+          var color = x.accuracy < 60 ? '#EF4444' : (x.accuracy < 80 ? '#F59E0B' : '#0D9488');
+          return '<div class="skill-row"><div class="skill-meta"><strong>' + esc(x.skill) + '</strong><span>' + x.correct + '/' + x.answered + ' • ' + x.accuracy + '%</span></div><div class="skill-track"><div class="skill-fill" style="width:' + x.accuracy + '%;background:' + color + '"></div></div></div>';
+        }).join('');
+      }
+    }
+    var family = document.getElementById('family-dashboard');
+    if (family) {
+      var names = Array.from(new Set((appState.knownStudents || []).concat([appState.studentName]))).slice(0, 12);
+      family.innerHTML = names.map(function (name) {
+        var profile = name === appState.studentName ? { totalStars: appState.totalStars, stats: appState.stats } : loadStudentProfile(name);
+        var stats = profile.stats || {};
+        var answered = Number(stats.totalAnswered) || 0;
+        var correct = Number(stats.totalCorrect) || 0;
+        var accuracy = answered ? Math.round(correct * 100 / answered) : 0;
+        return '<div class="family-student"><strong>' + esc(name) + (name === appState.studentName ? ' • الحالي' : '') + '</strong><div style="color:#475569;margin-top:3px">الدقة ' + accuracy + '% • ' + (Number(stats.sessionsCompleted) || 0) + ' جلسة • ⭐ ' + (Number(profile.totalStars) || 0) + '</div></div>';
+      }).join('') + '<div style="font-size:10px;color:#94A3B8;margin-top:5px">يعرض الطلاب المحفوظين على هذا الجهاز فقط.</div>';
+    }
+    var dailyButton = document.getElementById('daily-challenge-btn');
+    var dailyStatus = document.getElementById('daily-challenge-status');
+    if (dailyButton && dailyStatus) {
+      var daily = readDaily(appState.studentName);
+      var done = daily.lastDate === todayKey();
+      dailyButton.disabled = done;
+      dailyStatus.textContent = done
+        ? 'تم إنجاز تحدي اليوم بنتيجة ' + (daily.lastScore || 0) + '/5 • السلسلة الحالية: ' + (daily.streak || 1) + ' يوم.'
+        : '5 أسئلة قصيرة • أكملها لتحصل على 3 نجوم إضافية.';
+    }
+  }
+  function recordSkill(topic, skill, correct) {
+    if (!skill || !topic || topic === 'mistakes') return;
+    var data = readSkillStats(appState.studentName);
+    var key = topic + '::' + skill;
+    if (!data[key]) data[key] = { answered: 0, correct: 0 };
+    data[key].answered += 1;
+    if (correct) data[key].correct += 1;
+    writeSkillStats(data);
+  }
+  function chooseQuestions(topic, count) {
+    var pool = (QUESTION_BANK[topic] || []).slice();
+    if (!pool.length) return [];
+    var stats = readSkillStats(appState.studentName);
+    var groups = {};
+    pool.forEach(function (q) {
+      var skill = q.skill || 'مهارات متنوعة';
+      if (!groups[skill]) groups[skill] = [];
+      groups[skill].push(q);
+    });
+    var names = Object.keys(groups);
+    var chosen = [];
+    var used = {};
+    while (chosen.length < Math.min(count, pool.length)) {
+      var weighted = names.map(function (skill) {
+        var rec = stats[topic + '::' + skill] || {};
+        var n = Number(rec.answered) || 0;
+        var acc = n ? (Number(rec.correct) || 0) / n : 0.5;
+        var available = groups[skill].some(function (q) { return !used[q.id]; });
+        return { skill: skill, weight: available ? (n ? 1 + (1 - acc) * 4 : 1.5) : 0 };
+      });
+      var total = weighted.reduce(function (sum, x) { return sum + x.weight; }, 0);
+      if (!total) break;
+      var pick = Math.random() * total;
+      var selected = weighted[0].skill;
+      for (var i = 0; i < weighted.length; i++) {
+        pick -= weighted[i].weight;
+        if (pick <= 0) { selected = weighted[i].skill; break; }
+      }
+      var availableQs = groups[selected].filter(function (q) { return !used[q.id]; });
+      var q = availableQs[Math.floor(Math.random() * availableQs.length)];
+      if (!q) break;
+      used[q.id] = true;
+      chosen.push(q);
+    }
+    return shuffleArray(chosen);
+  }
+
+  window.getSessionKey = function (topic, mode) {
+    var base = (mode || appState.mode) + ':' + topic;
+    return SESSION_KIND === 'normal' ? base : SESSION_KIND + ':' + base;
+  };
+  window.startTopicSession = function (topic, fresh) {
+    if (!window.__p2ResumeCustom) SESSION_KIND = 'normal';
+    return originalStartTopicSession(topic, fresh);
+  };
+  window.resumeLastSession = function () {
+    var key = appState.lastSessionKey || '';
+    var parts = key.split(':');
+    if (parts.length === 3 && (parts[0] === 'adaptive' || parts[0] === 'challenge')) {
+      SESSION_KIND = parts[0];
+      appState.mode = parts[1] || 'practice';
+      appState.currentTopic = parts[2];
+      appState.subject = TOPIC_TO_SUBJECT[appState.currentTopic] || appState.subject;
+      document.getElementById('mode-practice-btn').classList.toggle('active', appState.mode === 'practice');
+      document.getElementById('mode-exam-btn').classList.toggle('active', appState.mode === 'exam');
+      var buttons = { math: 'subj-math-btn', arabic: 'subj-arabic-btn', discover: 'subj-discover-btn', pastExams: 'subj-exams-btn' };
+      Object.keys(buttons).forEach(function (subj) {
+        var el = document.getElementById(buttons[subj]);
+        if (el) el.classList.toggle('active', subj === appState.subject);
+      });
+      window.__p2ResumeCustom = true;
+      try { originalStartTopicSession(appState.currentTopic, false); }
+      finally { window.__p2ResumeCustom = false; }
+      return;
+    }
+    SESSION_KIND = 'normal';
+    return originalResumeLastSession();
+  };
+  window.recordAnswerStats = function (topic, correct, stars) {
+    var q = appState.questions && appState.questions[appState.currentIndex];
+    originalRecordAnswerStats(topic, correct, stars);
+    if (q && q.skill) recordSkill(topic, q.skill, !!correct);
+  };
+  window.renderProgressBoard = function () {
+    originalRenderProgressBoard();
+    updatePanels();
+  };
+  window.finishSession = function () {
+    if (SESSION_KIND === 'challenge') {
+      var today = todayKey();
+      var daily = readDaily(appState.studentName);
+      if (daily.lastDate !== today) {
+        daily.streak = daily.lastDate === dateBefore(today) ? (Number(daily.streak) || 0) + 1 : 1;
+        daily.lastDate = today;
+        daily.completedCount = (Number(daily.completedCount) || 0) + 1;
+        daily.lastScore = appState.sessionScore;
+        writeDaily(daily);
+        appState.totalStars += 3;
+        updateStarsUI();
+        showToast('رائع! أنهيت تحدي اليوم وحصلت على 3 نجوم إضافية ⭐');
+      }
+    }
+    var result = originalFinishSession();
+    SESSION_KIND = 'normal';
+    updatePanels();
+    return result;
+  };
+
+  function startCustom(topic, kind, count) {
+    var selected = chooseQuestions(topic, count);
+    if (!selected.length) { showToast('لا توجد أسئلة متاحة في هذا الموضوع.'); return; }
+    SESSION_KIND = kind;
+    appState.mode = 'practice';
+    document.getElementById('mode-practice-btn').classList.add('active');
+    document.getElementById('mode-exam-btn').classList.remove('active');
+    appState.currentTopic = topic;
+    window.__p2ResumeCustom = true;
+    try { originalStartTopicSession(topic, true); }
+    finally { window.__p2ResumeCustom = false; }
+    appState.questions = selected;
+    appState.currentIndex = 0;
+    appState.sessionScore = 0;
+    appState.sessionStarsEarned = 0;
+    appState.examMistakes = [];
+    appState.isAnswered = false;
+    persistCurrentSessionProgress();
+    renderQuestion();
+  }
+  window.startAdaptiveSession = function () {
+    var topics = SUBJECT_TOPICS[appState.subject] || [];
+    if (!topics.length) { showToast('اختر مادة أولًا.'); return; }
+    var rows = getSkillRows();
+    var target = topics.map(function (t) {
+      var related = rows.filter(function (r) { return r.topic === t.key; });
+      var accuracy = related.length ? related.reduce(function (sum, r) { return sum + r.accuracy; }, 0) / related.length : 50;
+      return { key: t.key, accuracy: accuracy };
+    }).sort(function (a, b) { return a.accuracy - b.accuracy; })[0].key;
+    startCustom(target, 'adaptive', 10);
+    showToast('بدأ تدريب يركز على المهارات التي تحتاج إلى تقوية 🎯');
+  };
+  window.startDailyChallenge = function () {
+    var daily = readDaily(appState.studentName);
+    if (daily.lastDate === todayKey()) { showToast('أنهيت تحدي اليوم بالفعل. أحسنت!'); updatePanels(); return; }
+    var topics = SUBJECT_TOPICS[appState.subject] || [];
+    if (!topics.length) { showToast('اختر مادة أولًا.'); return; }
+    var target = topics[Math.floor(Math.random() * topics.length)].key;
+    startCustom(target, 'challenge', 5);
+    showToast('تحدي اليوم بدأ! أكمل 5 أسئلة لتحصل على 3 نجوم إضافية.');
+  };
+
+  document.addEventListener('DOMContentLoaded', updatePanels);
+  setTimeout(updatePanels, 0);
+})();
