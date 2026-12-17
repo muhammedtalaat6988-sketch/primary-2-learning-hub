@@ -1256,70 +1256,61 @@
       QUESTION_BANK[key] = [...(QUESTION_BANK[key] || []), ...items];
     });
 
-    const QUESTION_PACK_STORAGE_KEY = 'p2hub_question_pack_v1';
-    const QUESTION_BANK_VERSION_KEY = 'p2hub_question_bank_version_v1';
-    function appendSavedQuestionPack(pack) {
-      if (!pack || !pack.questions || typeof pack.questions !== 'object') return;
-      Object.entries(pack.questions).forEach(([key, items]) => {
-        if (!Array.isArray(items) || !QUESTION_BANK[key]) return;
-        const knownIds = new Set(QUESTION_BANK[key].map(q => q.id));
-        const valid = items.filter(q =>
-          q && typeof q.id === 'string' && q.id && typeof q.question === 'string' &&
-          Array.isArray(q.options) && q.options.length >= 2 &&
-          q.options.map(String).includes(String(q.answer)) && !knownIds.has(q.id)
-        );
-        QUESTION_BANK[key].push(...valid);
+    const CURRICULUM_PACK_VERSION = '1.5.0';
+    const CURRICULUM_PACK_FILES = {
+      discover: './packs/discover.json',
+      islamic: './packs/islamic.json',
+      english: './packs/english.json',
+      math: './packs/math.json',
+      arabic: './packs/arabic.json'
+    };
+    const CURRICULUM_PACK_TOPICS = {
+      discover: ['discoverDailyLife','discoverCare','discoverGrow','discoverNightSky','discoverHabitat','discoverMonuments'],
+      islamic: ['islamicTawakkul','islamicBlessings','islamicGratitude'],
+      english: ['englishUnit1','englishUnit2','englishUnit3','englishUnit4','englishUnit5','englishUnit6'],
+      math: ['mathChapter1','mathChapter2','mathChapter3','mathChapter4','mathChapter5','mathChapter6','mathChapter7','mathChapter8','mathChapter9'],
+      arabic: ['arabicUnit1','arabicUnit2','arabicUnit3']
+    };
+    const loadedCurriculumPacks = new Set();
+    let topicLoadToken = 0;
+
+    function applyCurriculumPack(subject, pack) {
+      if (!pack || String(pack.version) !== CURRICULUM_PACK_VERSION || !pack.questions) {
+        throw new Error('نسخة المحتوى غير متوافقة.');
+      }
+      (CURRICULUM_PACK_TOPICS[subject] || []).forEach((key) => {
+        const items = pack.questions[key];
+        if (!Array.isArray(items)) throw new Error('ملف المادة غير مكتمل.');
+        const seen = new Set();
+        const valid = items.filter((q) => {
+          if (!q || typeof q.id !== 'string' || !q.id || typeof q.question !== 'string' ||
+              !Array.isArray(q.options) || q.options.length < 2 ||
+              !q.options.map(String).includes(String(q.answer)) || seen.has(q.id)) return false;
+          seen.add(q.id);
+          return true;
+        });
+        if (valid.length !== items.length) throw new Error('تعذر التحقق من بعض الأسئلة.');
+        QUESTION_BANK[key] = valid;
       });
-    }
-    try {
-      const savedPack = JSON.parse(localStorage.getItem(QUESTION_PACK_STORAGE_KEY) || 'null');
-      appendSavedQuestionPack(savedPack);
-    } catch (_) {}
-
-    function compareBankVersions(a, b) {
-      const aa = String(a || '0').split('.').map(Number);
-      const bb = String(b || '0').split('.').map(Number);
-      for (let i = 0; i < Math.max(aa.length, bb.length); i++) {
-        const x = aa[i] || 0, y = bb[i] || 0;
-        if (x !== y) return x > y ? 1 : -1;
-      }
-      return 0;
+      loadedCurriculumPacks.add(subject);
     }
 
-    let bankUpdateCheckRunning = false;
-    async function checkQuestionBankUpdates() {
-      const quizView = document.getElementById('view-quiz');
-      if (!navigator.onLine || bankUpdateCheckRunning || (quizView && !quizView.classList.contains('hidden'))) return;
-      bankUpdateCheckRunning = true;
+    async function ensureCurriculumPack(subject) {
+      if (!CURRICULUM_PACK_FILES[subject] || loadedCurriculumPacks.has(subject)) return;
+      const storageKey = 'p2hub_curriculum_pack_v1_' + subject;
       try {
-        const metaResponse = await fetch('./bank-version.json?check=' + Date.now(), { cache: 'no-store' });
-        if (!metaResponse.ok) return;
-        const meta = await metaResponse.json();
-        const installedVersion = localStorage.getItem(QUESTION_BANK_VERSION_KEY) || '1.0.0';
-        if (!meta.version || compareBankVersions(meta.version, installedVersion) <= 0) return;
-
-        const packResponse = await fetch('./question-pack.json?version=' + encodeURIComponent(meta.version) + '&check=' + Date.now(), { cache: 'no-store' });
-        if (!packResponse.ok) return;
-        const pack = await packResponse.json();
-        if (String(pack.version) !== String(meta.version) || !pack.questions || typeof pack.questions !== 'object') return;
-
-        for (const items of Object.values(pack.questions)) {
-          if (!Array.isArray(items) || items.some(q =>
-            !q || typeof q.id !== 'string' || typeof q.question !== 'string' ||
-            !Array.isArray(q.options) || q.options.length < 2 ||
-            !q.options.map(String).includes(String(q.answer))
-          )) return;
+        const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
+        if (saved && String(saved.version) === CURRICULUM_PACK_VERSION) {
+          applyCurriculumPack(subject, saved);
+          return;
         }
+      } catch (_) {}
 
-        localStorage.setItem(QUESTION_PACK_STORAGE_KEY, JSON.stringify(pack));
-        localStorage.setItem(QUESTION_BANK_VERSION_KEY, String(meta.version));
-        showToast('تم تحديث بنك الأسئلة بنجاح ⭐');
-        setTimeout(() => location.reload(), 900);
-      } catch (_) {
-        // Keep the installed question bank available when the network is unavailable.
-      } finally {
-        bankUpdateCheckRunning = false;
-      }
+      const response = await fetch(CURRICULUM_PACK_FILES[subject], { cache: 'no-cache' });
+      if (!response.ok) throw new Error('تعذر تحميل محتوى المادة. تحقق من الاتصال ثم حاول مرة أخرى.');
+      const pack = await response.json();
+      applyCurriculumPack(subject, pack);
+      try { localStorage.setItem(storageKey, JSON.stringify(pack)); } catch (_) {}
     }
 
     function normalizeSavedQuestionText(value) {
@@ -1525,7 +1516,7 @@
       container.innerHTML = list.map((t) => {
         const saved = appState.activeSessions[getSessionKey(t.key, appState.mode)];
         const hasResume = saved && Array.isArray(saved.questions) && saved.currentIndex < saved.questions.length;
-        const questionCount = (QUESTION_BANK[t.key] || []).length;
+        const questionCount = (QUESTION_BANK[t.key] || []).length || t.countLabel || 0;
         return `
           <button type="button" onclick="playTap(); startTopicSession('${t.key}')" class="topic-card ${hasResume ? 'resumable' : ''}">
             <div class="topic-left">
@@ -1561,14 +1552,31 @@
       showView('view-home');
       syncStudentUI();
       renderTopics();
-      checkQuestionBankUpdates();
     }
 
-    function startTopicSession(topicKey, forceFresh = false) {
-      const pool = QUESTION_BANK[topicKey] || [];
+    async function startTopicSession(topicKey, forceFresh = false) {
+      const loadToken = ++topicLoadToken;
+      appState.currentTopic = topicKey;
+      const subject = TOPIC_TO_SUBJECT[topicKey] || appState.subject;
+      appState.subject = subject;
       const key = getSessionKey(topicKey, appState.mode);
       const saved = !forceFresh ? appState.activeSessions[key] : null;
-      appState.currentTopic = topicKey;
+
+      if (!(saved && Array.isArray(saved.questions) && saved.currentIndex < saved.questions.length)) {
+        try {
+          await ensureCurriculumPack(subject);
+        } catch (error) {
+          if (loadToken === topicLoadToken) showToast(error.message || 'تعذر تحميل الأسئلة. حاول مرة أخرى.');
+          return;
+        }
+      }
+      if (loadToken !== topicLoadToken) return;
+
+      const pool = QUESTION_BANK[topicKey] || [];
+      if (!pool.length && !(saved && Array.isArray(saved.questions))) {
+        showToast('لا توجد أسئلة متاحة لهذا الدرس حاليًا.');
+        return;
+      }
 
       if (saved && Array.isArray(saved.questions) && saved.currentIndex < saved.questions.length) {
         appState.questions = saved.questions;
@@ -1936,14 +1944,12 @@
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
         flushPendingQueue();
-        checkQuestionBankUpdates();
       });
     }
 
     window.addEventListener('online', () => {
       flushPendingQueue();
       updateSyncBadgeUI();
-      checkQuestionBankUpdates();
     });
     window.addEventListener('offline', updateSyncBadgeUI);
     window.addEventListener('beforeunload', persistCurrentSessionProgress);
