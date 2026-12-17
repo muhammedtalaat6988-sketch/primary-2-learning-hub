@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#4F46E5" />
+  <meta name="theme-color" content="#3157C8" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -208,6 +208,56 @@
     .skill-track{height:7px;border-radius:99px;background:#E2E8F0;overflow:hidden;margin-top:5px}
     .skill-fill{height:100%;border-radius:99px;background:#0D9488}
     .hidden { display: none !important; }
+  
+    /* Approved family dashboard refresh — presentation only; app logic unchanged. */
+    :root{--brand:#3157c8;--brand-dark:#233f9e;--ink:#17233d;--muted:#68758e;--surface:#fff;--line:#e7ebf3;--soft:#f4f6fb}
+    body{direction:rtl;background:#f3f5fa;color:var(--ink);padding:0;align-items:stretch}
+    .app-shell{max-width:620px;min-height:100dvh;max-height:none;border-radius:0;box-shadow:none;background:#f8f9fc}
+    .top-bar{background:linear-gradient(120deg,#233f9e 0%,#3157c8 60%,#4776df 100%);padding:17px 18px;box-shadow:0 5px 18px rgba(35,63,158,.16)}
+    .top-title{font-size:16px;letter-spacing:.1px}
+    .top-sub{font-size:11px;opacity:.9}
+    .stars-pill{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:7px 12px}
+    .main-area{padding:16px 14px 24px;gap:14px}
+    #view-home{gap:13px!important}
+    .hero-box{background:linear-gradient(145deg,#fff 0%,#f1f5ff 100%);border:1px solid #e2e9fb;border-radius:24px;padding:17px;gap:14px;box-shadow:0 8px 24px rgba(33,58,116,.055)}
+    .hero-box h2{color:#1d347d;letter-spacing:-.5px}
+    .badge-pill{background:#e8efff;color:#2949a8;padding:5px 10px}
+    .badge-amber{background:#fff4d8;color:#98630c}
+    .student-box{border:1px solid #e2e8f5;border-radius:19px;padding:13px;gap:10px;box-shadow:0 3px 12px rgba(20,40,90,.035)}
+    .student-top{font-size:13px;color:#263b78}
+    #known-students-chips{gap:7px!important}
+    #known-students-chips .chip-btn{border:1px solid #dce4f4;background:#f5f7fc;border-radius:999px;padding:8px 14px;font-size:12px;min-height:36px}
+    #known-students-chips .chip-btn.active-student{background:#3157c8;border-color:#3157c8;color:#fff;box-shadow:0 4px 10px rgba(49,87,200,.2)}
+    .text-input{border-color:#dce3f0;border-radius:13px;min-height:42px}
+    .save-btn{background:#3157c8;border-radius:13px;min-height:42px;padding:9px 16px}
+    .seg-4{border:1px solid #e4e9f3;border-radius:17px;gap:5px}
+    .seg-btn{border-radius:12px;min-height:42px}
+    .seg-btn.active{background:#3157c8;box-shadow:0 3px 9px rgba(49,87,200,.18)}
+    .seg-2{background:#e9edf6;border-radius:16px}
+    .seg-2 .seg-btn.active{background:#fff;color:#2949a8;box-shadow:0 2px 8px rgba(30,50,90,.08)}
+    .topic-card,.tracker-card,.upgrade-panel,.mistakes-card{border-radius:19px;box-shadow:0 3px 13px rgba(20,40,90,.035)}
+    .topic-card{border:1px solid #e4e9f2;padding:13px}
+    .topic-icon{background:#edf2ff;color:#3157c8;border-radius:15px}
+    .topic-title{font-size:14px}
+    .topic-pill{background:#edf2ff;color:#3157c8}
+    .upgrade-panel{border:1px solid #e2e8f3;padding:15px;gap:11px}
+    .upgrade-title,.family-title,.skill-map-title{font-size:14px;color:#263b78}
+    .upgrade-actions button{background:#edf2ff;color:#2949a8;border:1px solid #e1e8fb;border-radius:14px;min-height:58px;line-height:1.5}
+    .upgrade-actions button:nth-child(2){background:#fff5df;color:#8a5a08;border-color:#f5e6bf}
+    .family-student{background:#f8faff;border:1px solid #e4eaf5;border-radius:13px;padding:11px}
+    .tracker-card{background:#fff;border:1px solid #e3e9f3;padding:15px}
+    .tracker-title{color:#243a80}
+    .kpi-box{border:1px solid #e7ebf3;border-radius:15px;background:#f8faff;padding:10px 6px}
+    .kpi-val{color:#3157c8}
+    .subj-row{border-radius:12px}
+    .skill-track{background:#e9edf5}
+    .mistakes-card{border:1px solid #f3dfb4;background:#fffaf0}
+    .btn-indigo{background:#3157c8;border-radius:14px}
+    .btn-emerald{background:#0f9877;border-radius:14px}
+    .btn-secondary{border-radius:14px}
+    .q-card,.fb-card{border-radius:20px}
+    @media(min-width:621px){body{padding:20px 0}.app-shell{min-height:calc(100vh - 40px);max-height:calc(100vh - 40px);border-radius:26px;box-shadow:0 18px 50px rgba(20,35,70,.12)}}
+
   </style>
 </head>
 <body>
