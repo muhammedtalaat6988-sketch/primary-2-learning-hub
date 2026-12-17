@@ -85,7 +85,7 @@
         var accuracyLabel = answered < 5 ? 'نحتاج بيانات أكثر' : (accuracy >= 80 ? 'ممتاز' : (accuracy >= 60 ? 'يتقدم' : 'يحتاج تدريبًا'));
         var progressColor = answered < 5 ? '#94A3B8' : (accuracy >= 80 ? '#0D9488' : (accuracy >= 60 ? '#D97706' : '#DC2626'));
         return '<div class="family-student"><div class="family-student-head"><strong>' + esc(name) + (name === appState.studentName ? ' • الحالي' : '') + '</strong><span class="family-level" style="color:' + progressColor + '">' + accuracyLabel + '</span></div><div class="family-student-metrics"><span>🎯 الدقة <b>' + accuracy + '%</b></span><span>📝 إجابات <b>' + answered + '</b></span><span>📚 جلسات <b>' + (Number(stats.sessionsCompleted) || 0) + '</b></span><span>⭐ النجوم <b>' + (Number(profile.totalStars) || 0) + '</b></span></div><div class="family-progress-track"><div style="width:' + accuracy + '%;background:' + progressColor + '"></div></div></div>';
-      }).join('') + '<div style="font-size:10px;color:#94A3B8;margin-top:5px">ملخص محلي لهذا الجهاز؛ لا يقارن بين الأطفال ولا يرسل بيانات جديدة.</div>';
+      }).join('') + (function () { try { var last = JSON.parse(localStorage.getItem('p2hub_diagnostic_result_v1_' + encodeURIComponent(String(appState.studentName || 'Student'))) || 'null'); return last ? '<div class="diagnostic-result">🧭 آخر اختبار تحديد مستوى: ' + last.percent + '% • ' + last.score + '/' + last.total + ' • ' + esc(last.date) + '</div>' : ''; } catch (e) { return ''; } })() + '<div style="font-size:10px;color:#94A3B8;margin-top:5px">ملخص محلي لهذا الجهاز؛ لا يقارن بين الأطفال ولا يرسل بيانات جديدة.</div>';
     }
     var dailyButton = document.getElementById('daily-challenge-btn');
     var dailyStatus = document.getElementById('daily-challenge-status');
@@ -159,7 +159,7 @@
   window.resumeLastSession = function () {
     var key = appState.lastSessionKey || '';
     var parts = key.split(':');
-    if (parts.length === 3 && (parts[0] === 'adaptive' || parts[0] === 'challenge')) {
+    if (parts.length === 3 && (parts[0] === 'adaptive' || parts[0] === 'challenge' || parts[0] === 'diagnostic')) {
       SESSION_KIND = parts[0];
       appState.sessionKind = parts[0];
       appState.mode = parts[1] || 'practice';
@@ -210,6 +210,7 @@
 
   window.recordAnswerStats = function (topic, correct, stars) {
     var q = appState.questions && appState.questions[appState.currentIndex];
+    if (SESSION_KIND === 'diagnostic' && q && q._p2Topic) topic = q._p2Topic;
     originalRecordAnswerStats(topic, correct, stars);
     if (q && q.skill) {
       recordSkill(topic, q.skill, !!correct);
@@ -221,6 +222,11 @@
     updatePanels();
   };
   window.finishSession = function () {
+    if (SESSION_KIND === 'diagnostic') {
+      var resultKey = 'p2hub_diagnostic_result_v1_' + encodeURIComponent(String(appState.studentName || 'Student'));
+      var result = { subject: appState.subject, score: Number(appState.sessionScore) || 0, total: (appState.questions || []).length, percent: appState.questions.length ? Math.round((Number(appState.sessionScore) || 0) * 100 / appState.questions.length) : 0, date: todayKey() };
+      try { localStorage.setItem(resultKey, JSON.stringify(result)); } catch (e) {}
+    }
     if (SESSION_KIND === 'challenge') {
       var today = todayKey();
       var daily = readDaily(appState.studentName);
@@ -238,6 +244,9 @@
     var result = originalFinishSession();
     SESSION_KIND = 'normal';
     updatePanels();
+    if (typeof result !== 'undefined' && result && result.percent != null) {
+      showToast('نتيجة تحديد المستوى: ' + result.percent + '% • راجع المهارات التي تحتاج إلى تقوية.');
+    }
     return result;
   };
 
@@ -262,6 +271,34 @@
     persistCurrentSessionProgress();
     renderQuestion();
   }
+  window.startDiagnosticSession = function () {
+    var topics = SUBJECT_TOPICS[appState.subject] || [];
+    var pool = [];
+    topics.forEach(function (topic) {
+      (QUESTION_BANK[topic.key] || []).forEach(function (q) {
+        var copy = Object.assign({}, q, { _p2Topic: topic.key });
+        pool.push(copy);
+      });
+    });
+    if (pool.length < 4) { showToast('لا توجد أسئلة كافية لإجراء اختبار هذه المادة.'); return; }
+    var selected = shuffleArray(pool).slice(0, Math.min(10, pool.length));
+    SESSION_KIND = 'diagnostic';
+    appState.sessionKind = 'diagnostic';
+    appState.mode = 'practice';
+    appState.currentTopic = topics[0].key;
+    appState.questions = selected;
+    appState.currentIndex = 0;
+    appState.sessionScore = 0;
+    appState.sessionStarsEarned = 0;
+    appState.examMistakes = [];
+    appState.isAnswered = false;
+    document.getElementById('mode-practice-btn').classList.add('active');
+    document.getElementById('mode-exam-btn').classList.remove('active');
+    persistCurrentSessionProgress();
+    showView('view-quiz');
+    renderQuestion();
+    showToast('اختبار تحديد المستوى بدأ: أسئلة متنوعة من المادة المختارة.');
+  };
   window.startAdaptiveSession = function () {
     var topics = SUBJECT_TOPICS[appState.subject] || [];
     if (!topics.length) { showToast('اختر مادة أولًا.'); return; }
