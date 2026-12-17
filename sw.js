@@ -1,4 +1,4 @@
-const CACHE_NAME = 'p2-learning-hub-v15';
+const CACHE_NAME = 'p2-learning-hub-v16';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
