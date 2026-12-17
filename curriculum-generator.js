@@ -68,7 +68,44 @@
       default: return [];
     }
   }
+  function buildDiscover(topic) {
+    switch (topic) {
+      case 'discoverDailyLife': return [
+        make('discover1-think-1','Cooperation','thinking','A classmate has no crayons. What is the best way to cooperate? (زميلك ليس معه ألوان، ماذا تفعل؟)','Share your crayons',['Hide your crayons','Ignore the classmate','Take the classmate’s book'],'Sharing materials is an example of cooperation.'),
+        make('discover1-think-2','Problem Solving','thinking','Sara is taking too long to get ready. Which tool can help her manage her time? (ما الأداة التي تساعد سارة على تنظيم وقتها؟)','A timer',['A toy car','A storybook','A paintbrush'],'A timer helps us know how much time has passed.'),
+        make('discover1-challenge-1','Good Citizenship','challenge','Your teacher gives you a workbook that belongs to another student. What should you do? (استلمت كراسة تخص تلميذًا آخر، ماذا تفعل؟)','Tell the teacher honestly',['Keep it','Write your name in it','Give it to a friend'],'Honesty means telling the truth and returning what is not yours.')
+      ];
+      case 'discoverCare': return [
+        make('discover2-think-1','Bird Life Cycle','thinking','You see eggs in a nest. What is the next stage in a bird’s life cycle? (ماذا يأتي بعد البيض؟)','Baby birds hatch',['The bird becomes a fish','The nest turns into a tree','The eggs become stones'],'Baby birds hatch from eggs.'),
+        make('discover2-think-2','Healthy Choices','thinking','Nour exercises for 30 minutes and jumps rope for 5 more minutes. How long does she exercise? (كم دقيقة تتمرن؟)','35 minutes',['25 minutes','30 minutes','40 minutes'],'30 + 5 = 35 minutes.'),
+        make('discover2-challenge-1','Healthy Habits','challenge','A child wants to stay healthy. Which plan is best? (أي خطة تساعد الطفل على الصحة؟)','Exercise, eat balanced food, and sleep well',['Skip meals and stay up late','Eat sweets only','Avoid all movement'],'Exercise, balanced food, and enough sleep support good health.')
+      ];
+      case 'discoverGrow': return [
+        make('discover3-think-1','Jobs','thinking','A visitor asks for places to visit and restaurants in Cairo. Which worker can help? (من يساعد الزائر في الفندق؟)','A hotel concierge',['A farmer','A construction worker','A factory worker'],'A concierge helps hotel guests with information and suggestions.'),
+        make('discover3-think-2','Types of Jobs','thinking','A person grows crops and takes care of a garden. Which type of job is this? (ما نوع هذا العمل؟)','Agricultural job',['Industrial job','Commercial job','Tourism job'],'Agricultural jobs are connected with plants, animals, and farming.'),
+        make('discover3-challenge-1','STEM Jobs','challenge','A company needs someone to choose computer programs and fix computer problems. Which worker is most suitable? (من الأنسب للعمل؟)','An IT systems engineer',['A shop seller','A hotel cook','A gardener'],'An IT systems engineer works with computer systems and programs.')
+      ];
+      case 'discoverNightSky': return [
+        make('discover4-think-1','Patterns','thinking','Orion rises at 8:36 on Sunday and 8:32 on Monday. If the pattern continues, when will it rise on Tuesday? (ما الوقت المتوقع؟)','8:28 p.m.',['8:34 p.m.','8:32 p.m.','8:40 p.m.'],'The time becomes 4 minutes earlier each night.'),
+        make('discover4-think-2','Observation','thinking','Nour sees clouds that look like a cat. What is she doing? (ماذا تفعل نور؟)','Observing shapes in clouds',['Measuring the ocean','Counting planets','Watching a bird nest'],'She is observing and describing the shapes she sees.'),
+        make('discover4-challenge-1','Pattern Challenge','challenge','A star appears at 9:00, then 8:56, then 8:52. What is the next time? (أكمل النمط)','8:48',['8:50','8:54','9:04'],'The time gets 4 minutes earlier each time.')
+      ];
+      case 'discoverHabitat': return [
+        make('discover5-think-1','Habitats','thinking','A fish needs a place with water to live. Which habitat is suitable? (أين تعيش السمكة؟)','Ocean',['Desert','Dry city street','Mountain top'],'Fish live in water habitats such as oceans.'),
+        make('discover5-think-2','Egyptian Birds','thinking','Which Egyptian bird is also called the Farmer’s Friend? (ما الطائر المعروف بصديق الفلاح؟)','The egret',['The penguin','The ostrich','The parrot'],'The book identifies the egret as the Farmer’s Friend.'),
+        make('discover5-challenge-1','Environment Challenge','challenge','A bird lives near a city with trees and buildings. Which answer best describes its habitat? (ما وصف موطنه؟)','A city environment',['An ocean environment','An ice environment','A deep-sea environment'],'Habitats can include cities as well as forests, deserts, and oceans.')
+      ];
+      case 'discoverMonuments': return [
+        make('discover6-think-1','Forms of Water','thinking','An iceberg floats in the ocean. Which form of water is the iceberg? (ما حالة الماء في الجبل الجليدي؟)','Solid',['Liquid','Gas','Steam only'],'Ice is water in its solid form.'),
+        make('discover6-think-2','Fresh Water','thinking','The Nile is a source of which kind of water? (ما نوع مياه النيل؟)','Fresh water',['Salt water','Oil','Ice only'],'The book explains that the Nile River is fresh water.'),
+        make('discover6-challenge-1','Monuments','challenge','Why might people build a monument or statue? (لماذا يبني الناس نصبًا تذكاريًا؟)','To honor a person or remember a place',['To store drinking water','To grow crops','To measure the weather'],'Monuments can honor important people and places.')
+      ];
+      default: return [];
+    }
+  }
   window.buildCurriculumQuestions = function (subject, topic) {
-    return subject === 'math' ? buildMath(topic) : [];
+    if (subject === 'math') return buildMath(topic);
+    if (subject === 'discover') return buildDiscover(topic);
+    return [];
   };
 })();
