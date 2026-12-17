@@ -1,0 +1,74 @@
+/* Curriculum-aligned question extensions for Primary 2 Mathematics.
+   The original book questions remain the core pool. This file adds two
+   thinking questions and one challenge per chapter; all generation is local/offline. */
+(function () {
+  function make(id, skill, type, question, answer, wrong, explanation) {
+    const options = Array.from(new Set([String(answer), ...wrong.map(String)]));
+    let n = 1;
+    while (options.length < 4) {
+      const candidate = String(Number(answer) + n++);
+      if (!options.includes(candidate)) options.push(candidate);
+    }
+    return { id, skill, question, options: options.slice(0, 4), answer: String(answer),
+      explanation, questionType: type };
+  }
+  function numeric(id, skill, type, question, answer, explanation) {
+    const a = Number(answer);
+    const wrong = [a + 1, a - 1, a + 10].filter(x => x >= 0 && x !== a);
+    while (wrong.length < 3) wrong.push(a + wrong.length + 2);
+    return make(id, skill, type, question, answer, wrong, explanation);
+  }
+  function buildMath(topic) {
+    switch (topic) {
+      case 'mathChapter1': return [
+        make('math1-think-1','Reading Data','thinking','في جدول: قرأ عمر 6 قصص وقرأت دارين 4 قصص. كم قصة قرآها الاثنان معًا؟','10',['2','8','12'],'نجمع 6 + 4 = 10 قصص.'),
+        make('math1-think-2','Comparing Data','thinking','في الرسم: التفاح 7 والبرتقال 5. كم يزيد عدد التفاح عن البرتقال؟','2',['1','3','12'],'نطرح 7 − 5 = 2.'),
+        make('math1-challenge-1','Data Challenge','challenge','ثلاثة أيام: 3 و5 و4 كتب. إذا قرأنا كتابين إضافيين، فكم يصبح المجموع؟','14',['12','13','15'],'نجمع 3 + 5 + 4 + 2 = 14.')
+      ];
+      case 'mathChapter2': return [
+        numeric('math2-think-1','Addition','thinking','احسب: 38 + 27.','65','نجمع الآحاد 8 + 7 = 15، ثم العشرات مع إعادة التجميع؛ الناتج 65.'),
+        numeric('math2-think-2','Addition Word Problem','thinking','مع سلمى 26 ملصقًا، وأعطتها صديقتها 18 ملصقًا. كم أصبح معها؟','44','نجمع 26 + 18 = 44 ملصقًا.'),
+        numeric('math2-challenge-1','Addition Challenge','challenge','عدد مكوّن من 3 عشرات و8 آحاد، أضف إليه 27. ما الناتج؟','65','العدد هو 38، و38 + 27 = 65.')
+      ];
+      case 'mathChapter3': return [
+        numeric('math3-think-1','Subtraction','thinking','احسب: 72 − 38.','34','نطرح 38 من 72 مع إعادة التجميع؛ الناتج 34.'),
+        numeric('math3-think-2','Subtraction Word Problem','thinking','في المكتبة 63 كتابًا، استعار التلاميذ 27 كتابًا. كم كتابًا بقي؟','36','نحسب 63 − 27 = 36 كتابًا.'),
+        numeric('math3-challenge-1','Subtraction Challenge','challenge','ما العدد الذي إذا طرحناه من 80 يكون الناتج 46؟','34','80 − 46 = 34، إذن العدد هو 34.')
+      ];
+      case 'mathChapter4': return [
+        make('math4-think-1','Time','thinking','بدأت الحصة الساعة 9:00 وانتهت الساعة 9:30. كم دقيقة استغرقت؟','30 دقيقة',['15 دقيقة','45 دقيقة','60 دقيقة'],'من التاسعة إلى التاسعة والنصف 30 دقيقة.'),
+        make('math4-think-2','Calendar','thinking','اليوم الثلاثاء. ما اليوم الذي يأتي بعد يومين؟','الخميس',['الأربعاء','الجمعة','الأحد'],'بعد الثلاثاء الأربعاء، ثم الخميس.'),
+        make('math4-challenge-1','Time Challenge','challenge','بدأت رحلة الساعة 2:00 واستغرقت ساعة واحدة ونصف. متى انتهت؟','3:30',['3:00','4:00','2:30'],'بعد ساعة تصبح 3:00، وبعد نصف ساعة تصبح 3:30.')
+      ];
+      case 'mathChapter5': return [
+        make('math5-think-1','Length','thinking','شريط طوله 45 سم قُص منه 15 سم. كم سم بقي؟','30 سم',['25 سم','35 سم','60 سم'],'نطرح 45 − 15 = 30 سم.'),
+        make('math5-think-2','Comparing Length','thinking','قلم طوله 18 سم وآخر 25 سم. كم يزيد طول القلم الثاني؟','7 سم',['6 سم','8 سم','43 سم'],'نحسب 25 − 18 = 7 سم.'),
+        make('math5-challenge-1','Length Challenge','challenge','حبل طوله متر واحد. قُص منه 35 سم. كم سنتيمترًا بقي؟','65 سم',['55 سم','75 سم','135 سم'],'المتر 100 سم، و100 − 35 = 65 سم.')
+      ];
+      case 'mathChapter6': return [
+        numeric('math6-think-1','Place Value','thinking','ما العدد المكوّن من 5 مئات و3 عشرات و8 آحاد؟','538','500 + 30 + 8 = 538.'),
+        numeric('math6-think-2','Ordering','thinking','رتّب ذهنيًا: 407 و470 و417. ما العدد الأوسط؟','417','الترتيب من الأصغر: 407 ثم 417 ثم 470.'),
+        numeric('math6-challenge-1','Number Challenge','challenge','استخدم الأرقام 2 و5 و8 مرة واحدة لتكوين أكبر عدد من ثلاثة أرقام.','852','نضع أكبر رقم في المئات ثم العشرات ثم الآحاد: 852.')
+      ];
+      case 'mathChapter7': return [
+        make('math7-think-1','Capacity','thinking','زجاجة بها 1 لتر، أضفنا إليها 500 مل. كم تصبح السعة؟','1500 مل',['1000 مل','500 مل','2000 مل'],'اللتر 1000 مل، و1000 + 500 = 1500 مل.'),
+        make('math7-think-2','Comparing Capacity','thinking','أيّهما أكبر سعة: 750 مل أم 1 لتر؟','1 لتر',['750 مل','متساويان','لا يمكن المقارنة'],'اللتر يساوي 1000 مل، وهو أكبر من 750 مل.'),
+        make('math7-challenge-1','Capacity Challenge','challenge','لدينا زجاجتان سعة كل منهما 1 لتر ونصف زجاجة سعتها 500 مل. ما المجموع؟','2500 مل',['1500 مل','2000 مل','3000 مل'],'1000 + 1000 + 500 = 2500 مل.')
+      ];
+      case 'mathChapter8': return [
+        numeric('math8-think-1','Word Problems','thinking','في حديقة 48 زهرة حمراء و36 صفراء. كم زهرة في الحديقة؟','84','نجمع 48 + 36 = 84 زهرة.'),
+        numeric('math8-think-2','Choosing Operation','thinking','كان مع عمر 90 جنيهًا، اشترى لعبة بـ35 جنيهًا. كم تبقى؟','55','المتبقي يعني نطرح: 90 − 35 = 55.'),
+        numeric('math8-challenge-1','Multi-step Problem','challenge','مع دارين 25 جنيهًا، أعطاها والدها 20 جنيهًا، ثم اشترت شيئًا بـ18 جنيهًا. كم بقي معها؟','27','أولًا 25 + 20 = 45، ثم 45 − 18 = 27.')
+      ];
+      case 'mathChapter9': return [
+        numeric('math9-think-1','Mental Math','thinking','احسب ذهنيًا: 49 + 21.','70','49 + 1 = 50، ثم نضيف 20 فيكون الناتج 70.'),
+        numeric('math9-think-2','Near Doubles','thinking','إذا كان 7 + 7 = 14، فكم يساوي 7 + 8؟','15','7 + 8 يزيد واحدًا عن 7 + 7، إذن 15.'),
+        numeric('math9-challenge-1','Mental Math Challenge','challenge','أكمل النمط: 12، 17، 22، 27، __.','32','نضيف 5 كل مرة، فالعدد التالي 32.')
+      ];
+      default: return [];
+    }
+  }
+  window.buildCurriculumQuestions = function (subject, topic) {
+    return subject === 'math' ? buildMath(topic) : [];
+  };
+})();
