@@ -174,7 +174,10 @@
   window.recordAnswerStats = function (topic, correct, stars) {
     var q = appState.questions && appState.questions[appState.currentIndex];
     originalRecordAnswerStats(topic, correct, stars);
-    if (q && q.skill) recordSkill(topic, q.skill, !!correct);
+    if (q && q.skill) {
+      recordSkill(topic, q.skill, !!correct);
+      updatePanels();
+    }
   };
   window.renderProgressBoard = function () {
     originalRenderProgressBoard();
