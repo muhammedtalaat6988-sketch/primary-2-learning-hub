@@ -80,7 +80,7 @@
     // Skip counting and patterns.
     for (let i = 0; i < 80; i++) {
       const step = [2, 5, 10][i % 3];
-      const start = step * (3 + (i % 18));
+      const start = step * (3 + Math.floor(i / 3));
       const seq = [0, 1, 2, 3].map(k => start + step * k);
       const kind = i % 3;
       if (kind === 0) {
@@ -94,7 +94,7 @@
           seq[2], [seq[2] + step, seq[2] - step, seq[2] + 1],
           'The pattern increases by ' + step + '.');
       } else {
-        const groups = 2 + (i % 8), each = step;
+        const groups = 2 + Math.floor(i / 3), each = step;
         add('skipWords', 'Equal Groups',
           'There are ' + groups + ' bags with ' + each + ' marbles in each bag. How many marbles altogether?',
           groups * each, [groups + each, groups * each + each, Math.max(1, groups * each - each)],
