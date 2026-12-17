@@ -932,7 +932,8 @@
 
     let bankUpdateCheckRunning = false;
     async function checkQuestionBankUpdates() {
-      if (!navigator.onLine || bankUpdateCheckRunning) return;
+      const quizView = document.getElementById('view-quiz');
+      if (!navigator.onLine || bankUpdateCheckRunning || (quizView && !quizView.classList.contains('hidden'))) return;
       bankUpdateCheckRunning = true;
       try {
         const metaResponse = await fetch('./bank-version.json?check=' + Date.now(), { cache: 'no-store' });
@@ -1195,6 +1196,7 @@
       showView('view-home');
       syncStudentUI();
       renderTopics();
+      checkQuestionBankUpdates();
     }
 
     function startTopicSession(topicKey, forceFresh = false) {
