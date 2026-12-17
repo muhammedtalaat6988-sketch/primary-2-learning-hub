@@ -1257,7 +1257,7 @@
       QUESTION_BANK[key] = [...(QUESTION_BANK[key] || []), ...items];
     });
 
-    const CURRICULUM_PACK_VERSION = '1.5.0';
+    const CURRICULUM_PACK_VERSIONS = { discover: '1.6.0', islamic: '1.5.0', english: '1.5.0', math: '1.5.0', arabic: '1.5.0' };
     const CURRICULUM_PACK_FILES = {
       discover: './packs/discover.json',
       islamic: './packs/islamic.json',
@@ -1276,7 +1276,7 @@
     let topicLoadToken = 0;
 
     function applyCurriculumPack(subject, pack) {
-      if (!pack || String(pack.version) !== CURRICULUM_PACK_VERSION || !pack.questions) {
+      if (!pack || String(pack.version) !== CURRICULUM_PACK_VERSIONS[subject] || !pack.questions) {
         throw new Error('نسخة المحتوى غير متوافقة.');
       }
       (CURRICULUM_PACK_TOPICS[subject] || []).forEach((key) => {
@@ -1304,7 +1304,7 @@
       const storageKey = 'p2hub_curriculum_pack_v1_' + subject;
       try {
         const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
-        if (saved && String(saved.version) === CURRICULUM_PACK_VERSION) {
+        if (saved && String(saved.version) === CURRICULUM_PACK_VERSIONS[subject]) {
           applyCurriculumPack(subject, saved);
           return;
         }
