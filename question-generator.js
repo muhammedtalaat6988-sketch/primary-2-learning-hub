@@ -13,7 +13,12 @@
     const counters = {};
     function add(key, skill, question, answer, wrong, explanation) {
       const options = Array.from(new Set([String(answer), ...wrong.map(String)]));
-      while (options.length < 4) options.push(String(Number(options[options.length - 1]) + 7));
+      let filler = 1;
+      while (options.length < 4) {
+        const numericAnswer = Number(answer);
+        const candidate = Number.isFinite(numericAnswer) ? String(numericAnswer + filler++) : ['اختيار آخر', 'إجابة مختلفة', 'لا شيء مما سبق'][options.length - 1];
+        if (!options.includes(candidate)) options.push(candidate);
+      }
       const idNo = (counters[key] = (counters[key] || 0) + 1);
       (bank[key] ||= []).push({
         id: 'auto-' + key + '-' + idNo,
