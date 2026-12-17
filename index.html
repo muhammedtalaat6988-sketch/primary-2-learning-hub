@@ -1320,7 +1320,7 @@
 
         if (isCorrect) {
           btnEl.classList.add('correct');
-          appState.sessionScore += 1;
+          if (appState.sessionScore < appState.questions.length) appState.sessionScore += 1;
           appState.sessionStarsEarned += 1;
           recordAnswerStats(appState.currentTopic, true, 1);
           document.getElementById('feedback-icon').textContent = '🎉';
@@ -1351,7 +1351,7 @@
         appState.isAnswered = true;
         document.querySelectorAll('.opt-btn').forEach((b) => (b.disabled = true));
         btnEl.classList.add('correct');
-        appState.sessionScore += 1;
+        if (appState.sessionScore < appState.questions.length) appState.sessionScore += 1;
         appState.sessionStarsEarned += 1;
         appState.totalStars += 1;
         updateStarsUI();
