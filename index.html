@@ -254,6 +254,16 @@
           <button id="mode-exam-btn" type="button" onclick="playTap(); setMode('exam')" class="seg-btn">⏱️ Quick Exam</button>
         </div>
 
+        <button id="resume-last-session-btn" type="button" onclick="playTap(); resumeLastSession()" class="topic-card" style="display:none; width:100%; border:2px solid #4F46E5; background:#EEF2FF; text-align:right; cursor:pointer;">
+          <div class="topic-left">
+            <div class="topic-icon">▶️</div>
+            <div style="min-width:0;">
+              <div class="topic-title">استكمال من آخر سؤال</div>
+              <div id="resume-last-session-desc" class="topic-desc">ارجع للمكان الذي توقفت عنده</div>
+            </div>
+          </div>
+          <span id="resume-last-session-count" class="topic-pill resumable">متابعة</span>
+        </button>
         <div id="dynamic-topics-container" class="topics-list"></div>
 
         <div id="student-progress-panel" class="tracker-card">
@@ -513,6 +523,7 @@
             totalStars: Number(parsed.totalStars) || 0,
             savedMistakes: Array.isArray(parsed.savedMistakes) ? parsed.savedMistakes : [],
             activeSessions: parsed.activeSessions && typeof parsed.activeSessions === 'object' ? parsed.activeSessions : {},
+            lastSessionKey: typeof parsed.lastSessionKey === 'string' ? parsed.lastSessionKey : '',
             stats: {
               sessionsCompleted: Number(st.sessionsCompleted) || 0,
               totalAnswered: Number(st.totalAnswered) || 0,
@@ -522,7 +533,7 @@
           };
         }
       } catch (e) {}
-      return { totalStars: 0, savedMistakes: [], activeSessions: {}, stats: defaultStats() };
+      return { totalStars: 0, savedMistakes: [], activeSessions: {}, lastSessionKey: '', stats: defaultStats() };
     }
 
     function saveStudentProfile() {
@@ -530,6 +541,7 @@
         totalStars: appState.totalStars,
         savedMistakes: appState.savedMistakes,
         activeSessions: appState.activeSessions,
+        lastSessionKey: appState.lastSessionKey || '',
         stats: appState.stats
       }));
       if (!appState.knownStudents.includes(appState.studentName)) {
@@ -672,6 +684,7 @@
       totalStars: initialProfile.totalStars,
       savedMistakes: initialProfile.savedMistakes,
       activeSessions: initialProfile.activeSessions,
+      lastSessionKey: initialProfile.lastSessionKey || '',
       stats: initialProfile.stats
     };
 
@@ -693,6 +706,7 @@
       appState.totalStars = prof.totalStars;
       appState.savedMistakes = prof.savedMistakes;
       appState.activeSessions = prof.activeSessions;
+      appState.lastSessionKey = prof.lastSessionKey || '';
       appState.stats = prof.stats;
       syncStudentUI();
       renderTopics();
@@ -889,7 +903,9 @@
 
     function persistCurrentSessionProgress() {
       if (!appState.currentTopic || appState.currentTopic === 'mistakes') return;
-      appState.activeSessions[getSessionKey(appState.currentTopic, appState.mode)] = {
+      const sessionKey = getSessionKey(appState.currentTopic, appState.mode);
+      appState.lastSessionKey = sessionKey;
+      appState.activeSessions[sessionKey] = {
         questions: appState.questions,
         currentIndex: appState.currentIndex,
         sessionScore: appState.sessionScore,
@@ -903,6 +919,13 @@
       const k = getSessionKey(topicKey, mode);
       if (appState.activeSessions[k]) {
         delete appState.activeSessions[k];
+        if (appState.lastSessionKey === k) {
+          const remainingKey = Object.keys(appState.activeSessions).find((key) => {
+            const item = appState.activeSessions[key];
+            return item && Array.isArray(item.questions) && item.currentIndex < item.questions.length;
+          });
+          appState.lastSessionKey = remainingKey || '';
+        }
         saveStudentProfile();
       }
     }
@@ -961,6 +984,47 @@
       renderTopics();
     }
 
+    function renderLastSessionButton() {
+      const button = document.getElementById('resume-last-session-btn');
+      const desc = document.getElementById('resume-last-session-desc');
+      const count = document.getElementById('resume-last-session-count');
+      if (!button || !desc || !count) return;
+      const key = appState.lastSessionKey || '';
+      const saved = key ? appState.activeSessions[key] : null;
+      if (!saved || !Array.isArray(saved.questions) || saved.currentIndex >= saved.questions.length) {
+        button.style.display = 'none';
+        return;
+      }
+      const topicKey = key.split(':').slice(1).join(':');
+      const topic = Object.values(SUBJECT_TOPICS).flat().find((item) => item.key === topicKey);
+      desc.textContent = `${topic ? topic.title : topicKey} • الطالب: ${appState.studentName}`;
+      count.textContent = `سؤال ${saved.currentIndex + 1} من ${saved.questions.length}`;
+      button.style.display = 'flex';
+    }
+
+    function resumeLastSession() {
+      const key = appState.lastSessionKey || '';
+      const saved = key ? appState.activeSessions[key] : null;
+      if (!saved || !Array.isArray(saved.questions) || saved.currentIndex >= saved.questions.length) {
+        showToast('لا توجد جلسة محفوظة للاستكمال حاليًا.');
+        renderLastSessionButton();
+        return;
+      }
+      const parts = key.split(':');
+      appState.mode = parts[0] || 'practice';
+      appState.currentTopic = parts.slice(1).join(':');
+      appState.subject = TOPIC_TO_SUBJECT[appState.currentTopic] || appState.subject;
+      document.getElementById('mode-practice-btn').classList.toggle('active', appState.mode === 'practice');
+      document.getElementById('mode-exam-btn').classList.toggle('active', appState.mode === 'exam');
+      const subjectButtons = { math: 'subj-math-btn', arabic: 'subj-arabic-btn', discover: 'subj-discover-btn', pastExams: 'subj-exams-btn' };
+      Object.entries(subjectButtons).forEach(([subject, id]) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('active', subject === appState.subject);
+      });
+      renderTopics();
+      startTopicSession(appState.currentTopic);
+    }
+
     function renderTopics() {
       const container = document.getElementById('dynamic-topics-container');
       const list = SUBJECT_TOPICS[appState.subject] || [];
@@ -980,6 +1044,7 @@
           </button>
         `;
       }).join('');
+      renderLastSessionButton();
     }
 
     function showView(viewId) {
@@ -1009,7 +1074,7 @@
         appState.sessionStarsEarned = saved.sessionStarsEarned || 0;
         appState.examMistakes = Array.isArray(saved.examMistakes) ? saved.examMistakes : [];
       } else {
-        appState.questions = forceFresh ? shuffleArray(pool) : [...pool];
+        appState.questions = shuffleArray(pool);
         appState.currentIndex = 0;
         appState.sessionScore = 0;
         appState.sessionStarsEarned = 0;
