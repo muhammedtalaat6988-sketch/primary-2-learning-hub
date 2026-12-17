@@ -159,7 +159,7 @@
   window.resumeLastSession = function () {
     var key = appState.lastSessionKey || '';
     var parts = key.split(':');
-    if (parts.length === 3 && (parts[0] === 'adaptive' || parts[0] === 'challenge' || parts[0] === 'diagnostic')) {
+    if (parts.length === 3 && (parts[0] === 'adaptive' || parts[0] === 'challenge' || parts[0] === 'diagnostic' || parts[0].indexOf('level-') === 0)) {
       SESSION_KIND = parts[0];
       appState.sessionKind = parts[0];
       appState.mode = parts[1] || 'practice';
@@ -271,6 +271,64 @@
     persistCurrentSessionProgress();
     renderQuestion();
   }
+  // Difficulty is estimated from question structure; original question text and answers remain untouched.
+  function estimateQuestionLevel(q) {
+    var declared = String((q && q.difficulty) || '').toLowerCase();
+    if (/^(easy|beginner|foundation|سهل|تمهيدي)$/.test(declared)) return 1;
+    if (/^(medium|intermediate|core|متوسط)$/.test(declared)) return 2;
+    if (/^(hard|challenge|advanced|صعب|تحدي)$/.test(declared)) return 3;
+    var text = String((q && q.question) || '');
+    var normalized = text.toLowerCase();
+    var score = 1;
+    var challengeTerms = /(how many .* altogether|how many .* remain|word problem|story problem|altogether|remain|receives|given away|got off|pattern|sequence|رتب الكلمات|لماذا|حتى لا|مسألة|باقي|المجموع|معًا|معا|نمط|تسلسل)/i;
+    var mediumTerms = /(expanded form|compare|difference between|sum of|calculate|complete the calculation|___|اختر الناتج|قارن|القيمة المكانية|الصيغة التحليلية|أكمل العملية)/i;
+    if (challengeTerms.test(normalized)) score = 3;
+    else if (mediumTerms.test(normalized) || /[+−×÷]/.test(text)) score = 2;
+    var wordCount = text.trim().split(/\s+/).filter(Boolean).length;
+    if (wordCount >= 17 && score < 3) score++;
+    return Math.max(1, Math.min(3, score));
+  }
+  window.startLevelSession = function (level) {
+    var topics = SUBJECT_TOPICS[appState.subject] || [];
+    var pool = [];
+    topics.forEach(function (topic) {
+      (QUESTION_BANK[topic.key] || []).forEach(function (q) {
+        pool.push(Object.assign({}, q, { _p2Topic: topic.key, _p2EstimatedLevel: estimateQuestionLevel(q) }));
+      });
+    });
+    if (!pool.length) { showToast('لا توجد أسئلة متاحة للمادة المختارة.'); return; }
+    var target = level === 'foundation' ? 1 : (level === 'core' ? 2 : 3);
+    var selectedPool = pool.filter(function (q) { return q._p2EstimatedLevel === target; });
+    var desired = Math.min(10, pool.length);
+    if (selectedPool.length < Math.min(5, desired)) {
+      selectedPool = pool.slice().sort(function (a, b) {
+        return Math.abs(a._p2EstimatedLevel - target) - Math.abs(b._p2EstimatedLevel - target);
+      }).slice(0, desired);
+      showToast('عدد الأسئلة المصنفة لهذا المستوى محدود؛ أضفنا أسئلة قريبة في الصعوبة.');
+    }
+    var selected = shuffleArray(selectedPool).slice(0, desired);
+    var kind = 'level-' + (level === 'foundation' || level === 'core' || level === 'challenge' ? level : 'core');
+    var label = target === 1 ? 'التمهيدي' : (target === 2 ? 'المتوسط' : 'التحدي');
+    SESSION_KIND = kind;
+    appState.sessionKind = kind;
+    appState.mode = 'practice';
+    appState.currentTopic = selected[0]._p2Topic || topics[0].key;
+    document.getElementById('mode-practice-btn').classList.add('active');
+    document.getElementById('mode-exam-btn').classList.remove('active');
+    window.__p2ResumeCustom = true;
+    try { originalStartTopicSession(appState.currentTopic, true); }
+    finally { window.__p2ResumeCustom = false; }
+    appState.questions = selected;
+    appState.currentIndex = 0;
+    appState.sessionScore = 0;
+    appState.sessionStarsEarned = 0;
+    appState.examMistakes = [];
+    appState.isAnswered = false;
+    persistCurrentSessionProgress();
+    renderQuestion();
+    showToast('بدأ التدريب بالمستوى ' + label + ' • 10 أسئلة كحد أقصى.');
+  };
+
   window.startDiagnosticSession = function () {
     var topics = SUBJECT_TOPICS[appState.subject] || [];
     var pool = [];
