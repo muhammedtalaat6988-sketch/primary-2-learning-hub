@@ -429,14 +429,33 @@
       }
     }
 
-    function sendPayloadNow(payload) {
-      return fetch(GOOGLE_SCRIPT_URL, {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(payload)
-      });
+  const sentAttemptIds = new Set();
+
+async function sendPayloadNow(payload) {
+  const id = payload && payload.attemptId ? String(payload.attemptId) : '';
+
+  if (id && sentAttemptIds.has(id)) {
+    return { skipped: true };
+  }
+  if (id) {
+    sentAttemptIds.add(id);
+  }
+
+  try {
+    const res = await fetch(GOOGLE_SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    });
+    return res;
+  } catch (err) {
+    if (id) {
+      sentAttemptIds.delete(id);
     }
+    throw err;
+  }
+}
 
     function syncResultToGoogleSheet(payload) {
       if (!GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_URL === 'ضع_رابط_الويب_اب_هنا') {
