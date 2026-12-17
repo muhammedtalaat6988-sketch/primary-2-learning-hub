@@ -1564,7 +1564,7 @@
 
       if (!(saved && Array.isArray(saved.questions) && saved.currentIndex < saved.questions.length)) {
         try {
-          await ensureCurriculumPack(subject);
+          if ((CURRICULUM_PACK_TOPICS[subject] || []).includes(topicKey)) await ensureCurriculumPack(subject);
         } catch (error) {
           if (loadToken === topicLoadToken) showToast(error.message || 'تعذر تحميل الأسئلة. حاول مرة أخرى.');
           return;
