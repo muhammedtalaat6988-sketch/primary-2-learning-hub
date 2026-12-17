@@ -4939,7 +4939,7 @@ window.EXPANDED_QUESTION_BANK = {
     {
       "id": "sw-gen-119",
       "skill": "Skip Counting",
-      "question": "40, 50, ___, 70, 80",
+      "question": "What number comes just before 70 when counting by tens from 40?",
       "options": [
         "62",
         "70",
