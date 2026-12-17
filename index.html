@@ -207,6 +207,50 @@
     .skill-meta{display:flex;justify-content:space-between;gap:8px;font-size:12px}
     .skill-track{height:7px;border-radius:99px;background:#E2E8F0;overflow:hidden;margin-top:5px}
     .skill-fill{height:100%;border-radius:99px;background:#0D9488}
+    /* Clear, child-friendly feedback and hint presentation v15 */
+    .feedback-explanation{
+      display:block;
+      width:100%;
+      margin-top:9px;
+      padding:12px 14px;
+      border-radius:15px;
+      background:#f4f7ff;
+      border:1px solid #dce6ff;
+      color:#263b68;
+      font-size:15px;
+      font-weight:650;
+      line-height:1.85;
+      text-align:start;
+      overflow-wrap:anywhere;
+      white-space:normal;
+      unicode-bidi:plaintext;
+    }
+    #feedback-card.warn .feedback-explanation.learning-hint{
+      background:linear-gradient(135deg,#fff8e5,#fffdf5);
+      border:2px solid #f3d27b;
+      color:#68480d;
+      box-shadow:0 3px 0 rgba(226,180,65,.14);
+    }
+    #feedback-card.warn .feedback-explanation.learning-hint::before{
+      content:"💡 تلميح يساعدك تفكر";
+      display:block;
+      margin-bottom:5px;
+      color:#9a670b;
+      font-size:12px;
+      font-weight:850;
+    }
+    .fb-card{min-width:0;scroll-margin:14px}
+    .fb-card > div{min-width:0}
+    .fb-card button{min-height:42px;white-space:normal}
+    @media(max-width:420px){
+      .fb-card{padding:12px;gap:12px}
+      .fb-card > div:last-child{align-items:stretch!important}
+      .fb-card > div:last-child > button{width:100%;text-align:center}
+      .fb-card > div:last-child > div{width:100%;display:grid!important;grid-template-columns:1fr 1fr;gap:7px!important}
+      .fb-card > div:last-child > div button{width:100%;padding:10px 7px;font-size:12px}
+      .feedback-explanation{font-size:15px;padding:11px 12px;line-height:1.8}
+    }
+
     .hidden { display: none !important; }
   
     /* Approved family dashboard refresh — presentation only; app logic unchanged. */
@@ -476,7 +520,7 @@
             <span id="feedback-icon" style="font-size:22px;">🎉</span>
             <div>
               <div id="feedback-title" style="font-size:16px; font-weight:800;">Title</div>
-              <div id="feedback-explanation" style="font-size:13px; margin-top:3px;">Explanation</div>
+              <div id="feedback-explanation" class="feedback-explanation" dir="auto">Explanation</div>
             </div>
           </div>
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
@@ -1557,6 +1601,7 @@
 
       const card = document.getElementById('feedback-card');
       card.classList.remove('hidden', 'warn');
+      document.getElementById('feedback-explanation').classList.remove('learning-hint');
 
       if (isCorrect) {
         appState.isAnswered = true;
@@ -1586,7 +1631,13 @@
           appState.attempt = 2;
           document.getElementById('attempt-badge').classList.remove('hidden');
           document.getElementById('feedback-title').textContent = 'جرّب مرة كمان!';
-          document.getElementById('feedback-explanation').textContent = `💡 تلميح: ${buildLearningHint(q)}`;
+          const hintBox = document.getElementById('feedback-explanation');
+          hintBox.classList.add('learning-hint');
+          hintBox.textContent = buildLearningHint(q);
+          requestAnimationFrame(() => {
+            const feedbackCard = document.getElementById('feedback-card');
+            if (feedbackCard) feedbackCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          });
           document.getElementById('try-again-btn').classList.remove('hidden');
           playTryAgainSound();
         } else {
