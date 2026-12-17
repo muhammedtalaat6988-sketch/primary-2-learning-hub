@@ -371,6 +371,93 @@
     }
     @media(min-width:621px){.app-shell{max-width:680px;border-radius:28px}.main-area{padding:20px 22px 30px}.hero-box{padding:22px}.seg-4 .seg-btn{min-height:68px}}
 
+
+    /* Comfortable learning screen polish v16 */
+    #view-question .q-card,.q-card{
+      padding:clamp(14px,4vw,20px);
+      gap:14px;
+      background:linear-gradient(150deg,#ffffff 0%,#f5f8ff 100%);
+      border:2px solid #e4eaff;
+      border-radius:24px;
+      box-shadow:0 5px 0 #edf1fb;
+    }
+    .q-top{align-items:center;flex-wrap:wrap}
+    .q-text{
+      font-size:clamp(21px,5.4vw,27px);
+      line-height:1.75;
+      letter-spacing:0;
+      overflow-wrap:anywhere;
+      text-align:center;
+      padding:5px 2px;
+    }
+    .options-list{gap:10px}
+    .opt-btn{
+      min-height:60px;
+      padding:14px 16px;
+      border-radius:18px;
+      font-size:clamp(16px,4vw,19px);
+      line-height:1.5;
+      box-shadow:0 3px 0 #edf0f6;
+      transition:transform .12s ease,box-shadow .12s ease;
+    }
+    .opt-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #edf0f6}
+    .fb-card{
+      padding:16px;
+      gap:14px;
+      border-radius:22px;
+      box-shadow:0 5px 0 rgba(20,50,90,.06);
+    }
+    .fb-card > div:first-child{gap:12px!important;align-items:flex-start!important}
+    #feedback-icon{
+      flex:0 0 42px;
+      width:42px;height:42px;
+      display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.8);
+      border-radius:15px;
+      font-size:24px!important;
+    }
+    #feedback-title{font-size:17px!important;line-height:1.5;color:inherit}
+    .feedback-explanation{
+      margin-top:8px;
+      font-size:16px;
+      line-height:1.9;
+      padding:13px 15px;
+      border-radius:17px;
+    }
+    #feedback-card.warn .feedback-explanation.learning-hint{
+      position:relative;
+      padding-top:14px;
+      background:linear-gradient(145deg,#fff9e9,#fffdf7);
+      border:2px solid #f1d58e;
+      color:#654a17;
+    }
+    #feedback-card.warn .feedback-explanation.learning-hint::before{
+      content:"💡 فكر وجرب بنفسك";
+      font-size:13px;
+      margin-bottom:8px;
+      color:#94620b;
+    }
+    .fb-card .chip-btn,.fb-card .save-btn{
+      min-height:46px;
+      padding:11px 14px;
+      border-radius:14px;
+      font-size:13px;
+      font-weight:800;
+    }
+    @media(max-width:420px){
+      .q-card{padding:13px;border-radius:20px}
+      .q-text{font-size:22px;line-height:1.8}
+      .opt-btn{min-height:58px;padding:12px;font-size:17px}
+      .fb-card{padding:13px}
+      .fb-card > div:first-child{gap:9px!important}
+      #feedback-icon{flex-basis:36px;width:36px;height:36px}
+      .feedback-explanation{font-size:15px;line-height:1.85;padding:11px 12px}
+      .fb-card > div:last-child > div button{min-height:48px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .opt-btn{transition:none}
+    }
+
   </style>
 </head>
 <body>
@@ -505,8 +592,8 @@
             <div class="q-top">
               <span id="skill-tag" class="q-skill">Skill</span>
               <div style="display:flex; align-items:center; gap:6px;">
-                <span id="attempt-badge" class="hidden" style="background:#FEF3C7; color:#92400E; font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px;">2nd Try</span>
-                <button type="button" onclick="speakCurrentQuestion()" class="chip-btn">🔊 Listen</button>
+                <span id="attempt-badge" class="hidden" style="background:#FEF3C7; color:#92400E; font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px;">المحاولة الثانية</span>
+                <button type="button" onclick="speakCurrentQuestion()" class="chip-btn">🔊 اسمع السؤال</button>
               </div>
             </div>
             <h2 id="question-text" class="q-text">Loading...</h2>
@@ -524,10 +611,10 @@
             </div>
           </div>
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
-            <button type="button" onclick="speakCurrentFeedback()" class="chip-btn">🔊 Hear Explanation</button>
+            <button type="button" onclick="speakCurrentFeedback()" class="chip-btn">🔊 اسمع التلميح / الشرح</button>
             <div style="display:flex; gap:8px;">
-              <button id="try-again-btn" type="button" onclick="playTap(); retryCurrentQuestion()" class="hidden save-btn" style="background:#D97706;">🔄 Try Again</button>
-              <button id="next-question-btn" type="button" onclick="playTap(); nextQuestion()" class="save-btn">Next ➡️</button>
+              <button id="try-again-btn" type="button" onclick="playTap(); retryCurrentQuestion()" class="hidden save-btn" style="background:#D97706;">🔄 حاول مرة أخرى</button>
+              <button id="next-question-btn" type="button" onclick="playTap(); nextQuestion()" class="save-btn">التالي ➡️</button>
             </div>
           </div>
         </div>
