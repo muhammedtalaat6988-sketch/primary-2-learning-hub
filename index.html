@@ -523,7 +523,12 @@
             totalStars: Number(parsed.totalStars) || 0,
             savedMistakes: Array.isArray(parsed.savedMistakes) ? parsed.savedMistakes : [],
             activeSessions: parsed.activeSessions && typeof parsed.activeSessions === 'object' ? parsed.activeSessions : {},
-            lastSessionKey: typeof parsed.lastSessionKey === 'string' ? parsed.lastSessionKey : '',
+            lastSessionKey: typeof parsed.lastSessionKey === 'string' && parsed.lastSessionKey
+              ? parsed.lastSessionKey
+              : Object.keys(parsed.activeSessions || {}).reverse().find((key) => {
+                  const session = parsed.activeSessions[key];
+                  return session && Array.isArray(session.questions) && session.currentIndex < session.questions.length;
+                }) || '',
             stats: {
               sessionsCompleted: Number(st.sessionsCompleted) || 0,
               totalAnswered: Number(st.totalAnswered) || 0,
