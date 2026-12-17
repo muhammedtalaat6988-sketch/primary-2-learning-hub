@@ -710,6 +710,7 @@
 
   <script src="./questions.js"></script>
   <script src="./question-generator.js"></script>
+  <script src="./curriculum-generator.js"></script>
   <script>
     const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxr8qEi24LNpadxYFGuoEoHyvYR1Llkz4R_lQzeiBm9X9bHh1whqoott7kBtLmdUljm6A/exec';
 
@@ -1281,15 +1282,18 @@
       (CURRICULUM_PACK_TOPICS[subject] || []).forEach((key) => {
         const items = pack.questions[key];
         if (!Array.isArray(items)) throw new Error('ملف المادة غير مكتمل.');
+        const generated = window.buildCurriculumQuestions
+          ? window.buildCurriculumQuestions(subject, key) : [];
+        const combined = [...items, ...(Array.isArray(generated) ? generated : [])];
         const seen = new Set();
-        const valid = items.filter((q) => {
+        const valid = combined.filter((q) => {
           if (!q || typeof q.id !== 'string' || !q.id || typeof q.question !== 'string' ||
               !Array.isArray(q.options) || q.options.length < 2 ||
               !q.options.map(String).includes(String(q.answer)) || seen.has(q.id)) return false;
           seen.add(q.id);
           return true;
         });
-        if (valid.length !== items.length) throw new Error('تعذر التحقق من بعض الأسئلة.');
+        if (valid.length !== combined.length) throw new Error('تعذر التحقق من بعض الأسئلة.');
         QUESTION_BANK[key] = valid;
       });
       loadedCurriculumPacks.add(subject);
