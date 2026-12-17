@@ -103,9 +103,87 @@
       default: return [];
     }
   }
+  function buildIslamic(topic) {
+    switch (topic) {
+      case 'islamicTawakkul': return [
+        make('islamic1-think-1','العقيدة','thinking','إذا دعا المسلم الله بصوت منخفض، فهل يسمعه الله تعالى؟','نعم، الله السميع يسمعه',['لا يسمعه إلا بصوت عالٍ','يسمعه في المسجد فقط','يسمعه في النهار فقط'],'الله تعالى السميع يسمع جميع الأصوات والدعاء.'),
+        make('islamic1-think-2','التوكل','thinking','استعد عمر للامتحان وذاكر جيدًا، ثم دعا الله أن يوفقه. ما الخلق الذي يطبقه؟','التوكل على الله مع الأخذ بالأسباب',['ترك العمل','الاعتماد على الحظ','إهمال المذاكرة'],'التوكل يكون ببذل الجهد والاستعانة بالله.'),
+        make('islamic1-challenge-1','العبادات','challenge','سمع أحمد الأذان. أي عبارة تصف وظيفة الأذان كما تعلم؟','نداء للصلاة وإعلام بدخول وقتها',['إعلان انتهاء الصلاة','بديل عن الصلاة','دعاء بعد الطعام'],'الأذان نداء للصلاة، ويبدأ بقول الله أكبر.')
+      ];
+      case 'islamicBlessings': return [
+        make('islamic2-think-1','العقيدة','thinking','فعلت مريم خيرًا ولم يرها أحد من الناس. هل الله تعالى يراها؟','نعم، الله البصير يرى كل شيء',['لا، لأن الناس لم يروها','يراها في النهار فقط','يراها داخل المسجد فقط'],'الله تعالى البصير لا يخفى عليه شيء.'),
+        make('islamic2-think-2','العبادات','thinking','انتهى الأذان وبدأ الناس يستعدون للوقوف للصلاة. ما الذي يعلن بدء الصلاة؟','الإقامة',['الوضوء','التسبيح بعد الصلاة','خطبة الجمعة'],'الإقامة إعلان الاستعداد لبدء الصلاة.'),
+        make('islamic2-challenge-1','السيرة','challenge','تعلمت أن الدعوة السرية استمرت ثلاث سنوات. ماذا جاءت بعدها؟','الدعوة الجهرية',['الهجرة إلى الحبشة مباشرة','غزوة بدر','بناء المسجد النبوي'],'بعد مرحلة الدعوة السرية جاءت مرحلة إعلان الدعوة.')
+      ];
+      case 'islamicGratitude': return [
+        make('islamic3-think-1','القيم','thinking','ساعدت سارة صديقتها وقت الشدة. أي تصرف يدل على الشكر وحسن الخلق؟','أساند صديقتي وأساعدها',['أتركها وحدها','أسخر منها','أمنع الآخرين من مساعدتها'],'مساندة الصديق ومساعدته من القيم الطيبة.'),
+        make('islamic3-think-2','العقيدة','thinking','سمع خالد أن الله تعالى هو الشكور. ماذا يتعلم من هذا الاسم؟','أن الله يجزي العمل الصالح ويثيب عليه',['أن العمل الصالح لا قيمة له','أن الشكر يكون بالكلام فقط','أن الثواب للمال فقط'],'الله تعالى يجزي العمل الصالح ويثيب عليه.'),
+        make('islamic3-challenge-1','الشخصيات','challenge','أي نبي أنزل الله عليه الزبور؟','داود عليه السلام',['موسى عليه السلام','عيسى عليه السلام','إبراهيم عليه السلام'],'الزبور هو الكتاب الذي أنزله الله على نبيه داود عليه السلام.')
+      ];
+      default: return [];
+    }
+  }
+  function buildEnglish(topic) {
+    switch (topic) {
+      case 'englishUnit1': return [
+        make('english1-think-1','Greetings','thinking','You meet your teacher at 8 in the morning. What do you say?','Good morning!',['Good night!','Goodbye!','See you tomorrow!'],'We use Good morning in the morning.'),
+        make('english1-think-2','Classroom Objects','thinking','You make a pencil mistake. Which two actions can help you correct your work?','Use an eraser and write again',['Use a chair and a bag','Use a ruler and a clock','Close the book and leave'],'An eraser removes pencil marks.'),
+        make('english1-challenge-1','Phonics','challenge','Which word has the short “a” sound like cat?','bag',['bike','bed','sun'],'Bag has the short a sound.')
+      ];
+      case 'englishUnit2': return [
+        make('english2-think-1','Shapes','thinking','A sign has 3 straight sides. Which shape is it?','Triangle',['Circle','Square','Rectangle'],'A triangle has three sides.'),
+        make('english2-think-2','Numbers','thinking','There are 3 groups of ten pencils. How many pencils are there?','30',['13','20','33'],'Three tens make 30.'),
+        make('english2-challenge-1','Phonics','challenge','Which word has the long “a” sound as in cake?','name',['cat','map','bag'],'Name has the long a sound.')
+      ];
+      case 'englishUnit3': return [
+        make('english3-think-1','Classroom Instructions','thinking','Your teacher says “Raise your hand.” What should you do?','Put your hand up',['Open your bag','Stand outside','Close your book'],'Raise your hand means put your hand up.'),
+        make('english3-think-2','Routines','thinking','Your desk is messy after class. Which action shows responsibility?','Clean your desk',['Leave rubbish on it','Hide your books','Make it messier'],'Cleaning your desk is a responsible classroom action.'),
+        make('english3-challenge-1','Actions','challenge','Choose the correct sentence:','I read a book.',['I reads a book.','I reading a book.','I am read a book.'],'We say “I read” with the subject I.')
+      ];
+      case 'englishUnit4': return [
+        make('english4-think-1','Family','thinking','Your mother’s mother is your ____.','Grandmother',['Aunt','Sister','Cousin'],'Your mother’s mother is your grandmother.'),
+        make('english4-think-2','Kindness','thinking','Your brother needs help carrying his books. What is a kind action?','Help him politely',['Laugh at him','Walk away','Hide his books'],'Helping family members is kind.'),
+        make('english4-challenge-1','Digraph','challenge','Which word begins with the “th” sound?','thin',['ship','chair','nose'],'Thin begins with the th digraph.')
+      ];
+      case 'englishUnit5': return [
+        make('english5-think-1','Prepositions','thinking','The book is not on the table; it is inside the bag. Where is the book?','In the bag',['On the bag','Under the chair','Behind the door'],'The preposition in means inside.'),
+        make('english5-think-2','Daily Routines','thinking','What should you do every day to keep your teeth clean?','Brush my teeth',['Wash my shoes','Draw my teeth','Close my eyes'],'We brush our teeth every day.'),
+        make('english5-challenge-1','Phonics','challenge','Which word begins with the “sh” sound?','shop',['chair','thin','cake'],'Shop begins with sh.')
+      ];
+      case 'englishUnit6': return [
+        make('english6-think-1','Rooms','thinking','You want to cook dinner. Which room do you use?','Kitchen',['Bedroom','Bathroom','Living room'],'We cook food in the kitchen.'),
+        make('english6-think-2','Sentence Building','thinking','Complete the sentence: There ____ two bedrooms in my house.','are',['is','am','be'],'We use are with the plural noun bedrooms.'),
+        make('english6-challenge-1','Rooms','challenge','Where can your family sit together and watch TV?','Living room',['Kitchen','Bathroom','Bedroom'],'The living room is used for sitting together.')
+      ];
+      default: return [];
+    }
+  }
+  function buildArabic(topic) {
+    switch (topic) {
+      case 'arabicUnit1': return [
+        make('arabic1-think-1','المفرد والمثنى','thinking','لدى سلمى كتاب واحد، ثم اشترت كتابًا آخر. ما الكلمة المناسبة للعدد؟','كتابان',['كتاب','كتب','كاتب'],'عندما يصبح العدد اثنين نستخدم المثنى: كتابان.'),
+        make('arabic1-think-2','أسماء الإشارة','thinking','أمامك زهرة قريبة. أكمل: ____ زهرة جميلة.','هذه',['هذا','ذلك','هؤلاء'],'نستخدم هذه للمفرد المؤنث القريب.'),
+        make('arabic1-challenge-1','التعبير','challenge','تصف صورة فيها طفل يقرأ تحت شجرة. ما الوصف الأفضل؟','طفل يقرأ كتابًا تحت شجرة',['كتاب جميل فقط','الشجرة وحدها','الصورة كبيرة'],'الوصف الجيد يذكر الأشخاص والأشياء وما يحدث.')
+      ];
+      case 'arabicUnit2': return [
+        make('arabic2-think-1','اللام الشمسية والقمرية','thinking','ذهب عمر في الصباح ورأى الشمس. أي كلمة تبدأ بلام شمسية؟','الشمس',['القمر','الكتاب','الباب'],'الشمس من أمثلة اللام الشمسية.'),
+        make('arabic2-think-2','ظرف الزمان والمكان','thinking','في جملة «ألعب مساءً في الحديقة»، أي كلمة تدل على المكان؟','الحديقة',['مساءً','ألعب','في'],'الحديقة تحدد مكان اللعب.'),
+        make('arabic2-challenge-1','عادات صحية','challenge','اختَر الترتيب الأفضل قبل تناول الفاكهة.','أغسلها ثم أتناولها',['أضعها على الأرض ثم آكلها','أتركها متسخة','ألمسها بيد غير نظيفة'],'غسل الفاكهة يساعد على إزالة الأتربة والأوساخ.')
+      ];
+      case 'arabicUnit3': return [
+        make('arabic3-think-1','أسلوب الأمر والنهي','thinking','رأيت طفلًا يركض في مكان خطر. أي جملة تنصحه؟','لا تجرِ في المكان الخطر',['أنت تركض بسرعة','الركض جميل','هل تحب اللعب؟'],'لا تجرِ أسلوب نهي يطلب التوقف عن الفعل.'),
+        make('arabic3-think-2','الأسماء الموصولة','thinking','أكمل: أحب المعلمة ____ تساعد التلاميذ.','التي',['الذي','اللذان','هذا'],'نستخدم التي مع المفرد المؤنث.'),
+        make('arabic3-challenge-1','السلوك الرياضي','challenge','انتهت المباراة وخسر فريقك. ما التصرف الرياضي الصحيح؟','أهنئ الفريق الآخر وأتدرب للمرة القادمة',['أغضب وأسيء للفريق الآخر','أرفض اللعب دائمًا','أكسر أدوات الملعب'],'الروح الرياضية تعني احترام المنافس وتقبل النتيجة.')
+      ];
+      default: return [];
+    }
+  }
   window.buildCurriculumQuestions = function (subject, topic) {
     if (subject === 'math') return buildMath(topic);
     if (subject === 'discover') return buildDiscover(topic);
+    if (subject === 'islamic') return buildIslamic(topic);
+    if (subject === 'english') return buildEnglish(topic);
+    if (subject === 'arabic') return buildArabic(topic);
     return [];
   };
 })();
