@@ -8314,5 +8314,641 @@ window.EXPANDED_QUESTION_BANK = {
       "answer": "ما أجمل السماء!",
       "explanation": "ما أجمل أسلوب تعجب."
     }
+  ],
+  "discoverDailyLife": [
+    {
+      "id": "discoverDailyLife-book-01",
+      "skill": "Family Roles",
+      "question": "Who takes care of Samir while Nour’s parents work? (من يعتني بسمير أثناء عمل والدي نور؟)",
+      "options": [
+        "Grandma and Grandpa",
+        "Sara and Nour",
+        "The teacher",
+        "The neighbors"
+      ],
+      "answer": "Grandma and Grandpa",
+      "explanation": "Grandma and Grandpa take care of Samir. الجدة والجد يعتنيان بسمير."
+    },
+    {
+      "id": "discoverDailyLife-book-02",
+      "skill": "Helping at Home",
+      "question": "Who goes to the market and cooks dinner? (من تذهب إلى السوق وتعد العشاء؟)",
+      "options": [
+        "Grandma",
+        "Nour",
+        "Sara",
+        "The aunt"
+      ],
+      "answer": "Grandma",
+      "explanation": "Grandma buys food and cooks dinner. الجدة تشتري الطعام وتعد العشاء."
+    },
+    {
+      "id": "discoverDailyLife-book-03",
+      "skill": "Problem Solving",
+      "question": "What helps Sara get ready faster in the morning? (ما الذي يساعد سارة على الاستعداد أسرع؟)",
+      "options": [
+        "A timer",
+        "A new bag",
+        "A bicycle",
+        "A toy"
+      ],
+      "answer": "A timer",
+      "explanation": "Nour’s mother tells them to set a timer. الأم تقترح استخدام مؤقت."
+    },
+    {
+      "id": "discoverDailyLife-book-04",
+      "skill": "Safety",
+      "question": "What does Nour do when the road is busy? (ماذا تفعل نور عندما يكون الطريق مزدحمًا؟)",
+      "options": [
+        "She holds her sister’s hand",
+        "She runs alone",
+        "She closes her eyes",
+        "She plays in the road"
+      ],
+      "answer": "She holds her sister’s hand",
+      "explanation": "Holding her sister’s hand helps keep her safe. تمسك بيد أختها لتحافظ على سلامتها."
+    },
+    {
+      "id": "discoverDailyLife-book-05",
+      "skill": "Cooperation",
+      "question": "Which action shows cooperation at school? (أي تصرف يدل على التعاون في المدرسة؟)",
+      "options": [
+        "Sharing materials",
+        "Ignoring a partner",
+        "Taking every tool",
+        "Refusing to listen"
+      ],
+      "answer": "Sharing materials",
+      "explanation": "Sharing materials and respecting ideas show cooperation. مشاركة الأدوات واحترام الأفكار تعاون."
+    },
+    {
+      "id": "discoverDailyLife-book-06",
+      "skill": "Good Citizenship",
+      "question": "Nour makes room for a classmate at lunch. What does this show? (ماذا يدل إفساح نور مكانًا لزميلتها؟)",
+      "options": [
+        "Kindness and respect",
+        "Dishonesty",
+        "Carelessness",
+        "Anger"
+      ],
+      "answer": "Kindness and respect",
+      "explanation": "She welcomes her classmate and treats her kindly. رحبت بزميلتها وعاملتها بلطف."
+    },
+    {
+      "id": "discoverDailyLife-book-07",
+      "skill": "Honesty",
+      "question": "The teacher gives Nour the wrong workbook. What does Nour do? (ماذا تفعل نور عندما تأخذ كتابًا ليس كتابها؟)",
+      "options": [
+        "She tells the teacher",
+        "She keeps it",
+        "She writes in it",
+        "She hides it"
+      ],
+      "answer": "She tells the teacher",
+      "explanation": "Nour tells the truth and returns the wrong book. نور تقول الحقيقة وتخبر المعلمة."
+    },
+    {
+      "id": "discoverDailyLife-book-08",
+      "skill": "Daily Routine",
+      "question": "What does Nour do first after she gets home? (ماذا تفعل نور أولًا بعد عودتها للمنزل؟)",
+      "options": [
+        "She does her homework",
+        "She watches TV",
+        "She goes shopping",
+        "She goes to bed"
+      ],
+      "answer": "She does her homework",
+      "explanation": "Nour does her homework first, then chooses an activity. تحل واجبها أولًا ثم تختار نشاطًا."
+    }
+  ],
+  "discoverCare": [
+    {
+      "id": "discoverCare-book-01",
+      "skill": "Life Stages",
+      "question": "What is the first stage in a person’s life? (ما أول مرحلة في حياة الإنسان؟)",
+      "options": [
+        "Baby",
+        "Adult",
+        "Grandparent",
+        "Worker"
+      ],
+      "answer": "Baby",
+      "explanation": "A person begins life as a baby. يبدأ الإنسان حياته طفلًا رضيعًا."
+    },
+    {
+      "id": "discoverCare-book-02",
+      "skill": "Bird Life Cycle",
+      "question": "What comes out of a bird’s eggs? (ماذا يخرج من بيض الطيور؟)",
+      "options": [
+        "Baby birds",
+        "Fish",
+        "Leaves",
+        "Butterflies"
+      ],
+      "answer": "Baby birds",
+      "explanation": "Baby birds hatch from eggs. تفقس صغار الطيور من البيض."
+    },
+    {
+      "id": "discoverCare-book-03",
+      "skill": "Caring for Birds",
+      "question": "How does the mother bird feed her babies? (كيف تطعم الأم صغارها؟)",
+      "options": [
+        "With her beak",
+        "With her wings",
+        "With her feet",
+        "With her tail"
+      ],
+      "answer": "With her beak",
+      "explanation": "The mother bird uses her beak to feed the babies. تستخدم الأم منقارها لإطعام الصغار."
+    },
+    {
+      "id": "discoverCare-book-04",
+      "skill": "Bird Body",
+      "question": "Which body part helps a bird fly? (أي جزء يساعد الطائر على الطيران؟)",
+      "options": [
+        "Wings",
+        "Claws",
+        "Eyes",
+        "Legs"
+      ],
+      "answer": "Wings",
+      "explanation": "Birds use their wings to fly. تستخدم الطيور أجنحتها للطيران."
+    },
+    {
+      "id": "discoverCare-book-05",
+      "skill": "Healthy Food",
+      "question": "Milk, yogurt, and cheese help build strong _____. (اللبن والزبادي والجبن تساعد على بناء عظام قوية.)",
+      "options": [
+        "Bones",
+        "Wings",
+        "Leaves",
+        "Clouds"
+      ],
+      "answer": "Bones",
+      "explanation": "Dairy foods help build strong bones. منتجات الألبان تساعد على بناء عظام قوية."
+    },
+    {
+      "id": "discoverCare-book-06",
+      "skill": "Healthy Food",
+      "question": "Which food group helps build strong muscles? (أي مجموعة غذائية تساعد على بناء عضلات قوية؟)",
+      "options": [
+        "Meat, fish, eggs and beans",
+        "Candy and soda",
+        "Only fruit juice",
+        "Chips"
+      ],
+      "answer": "Meat, fish, eggs and beans",
+      "explanation": "Protein foods help build strong muscles. الأطعمة الغنية بالبروتين تساعد على بناء العضلات."
+    },
+    {
+      "id": "discoverCare-book-07",
+      "skill": "Healthy Choices",
+      "question": "How much exercise does Nour’s mother remind her to do? (كم دقيقة من الرياضة تذكّر الأم نور بممارستها؟)",
+      "options": [
+        "At least 30 minutes",
+        "5 minutes",
+        "2 hours",
+        "No exercise"
+      ],
+      "answer": "At least 30 minutes",
+      "explanation": "Nour is reminded to exercise for at least 30 minutes. تتذكر نور أن تمارس الرياضة 30 دقيقة على الأقل."
+    },
+    {
+      "id": "discoverCare-book-08",
+      "skill": "Healthy Habits",
+      "question": "Why is enough sleep important? (لماذا النوم الكافي مهم؟)",
+      "options": [
+        "It helps the brain and body stay healthy",
+        "It replaces food",
+        "It makes us never exercise",
+        "It cleans vegetables"
+      ],
+      "answer": "It helps the brain and body stay healthy",
+      "explanation": "Enough sleep supports a healthy brain and body. النوم الكافي يحافظ على صحة العقل والجسم."
+    }
+  ],
+  "discoverGrow": [
+    {
+      "id": "discoverGrow-book-01",
+      "skill": "Jobs",
+      "question": "What does Nour’s father do? (ما وظيفة والد نور؟)",
+      "options": [
+        "Construction worker",
+        "Concierge",
+        "Shop seller",
+        "Bird keeper"
+      ],
+      "answer": "Construction worker",
+      "explanation": "He helps build new buildings. يساعد في بناء مبانٍ جديدة."
+    },
+    {
+      "id": "discoverGrow-book-02",
+      "skill": "Safety at Work",
+      "question": "Why does Nour’s father wear a hard hat? (لماذا يرتدي والد نور خوذة؟)",
+      "options": [
+        "To protect his head",
+        "To carry food",
+        "To hear music",
+        "To count money"
+      ],
+      "answer": "To protect his head",
+      "explanation": "A hard hat protects a construction worker’s head. الخوذة تحمي رأس عامل البناء."
+    },
+    {
+      "id": "discoverGrow-book-03",
+      "skill": "Tourism Jobs",
+      "question": "What does a hotel concierge help guests do? (بماذا يساعد موظف الاستقبال السياحي نزلاء الفندق؟)",
+      "options": [
+        "Find places to eat and visit",
+        "Build roads",
+        "Grow crops",
+        "Repair computers"
+      ],
+      "answer": "Find places to eat and visit",
+      "explanation": "A concierge gives visitors information and suggestions. موظف الاستقبال يقدم معلومات واقتراحات للزوار."
+    },
+    {
+      "id": "discoverGrow-book-04",
+      "skill": "Agricultural Jobs",
+      "question": "Which activity belongs to agricultural work? (أي نشاط يرتبط بالعمل الزراعي؟)",
+      "options": [
+        "Taking care of animals",
+        "Installing software",
+        "Selling clothes",
+        "Planning hotel trips"
+      ],
+      "answer": "Taking care of animals",
+      "explanation": "Agricultural work can include caring for animals and gardens. العمل الزراعي يشمل رعاية الحيوانات والحدائق."
+    },
+    {
+      "id": "discoverGrow-book-05",
+      "skill": "Industrial Jobs",
+      "question": "Which activity is an industrial job? (أي نشاط يرتبط بالعمل الصناعي؟)",
+      "options": [
+        "Building things with tools",
+        "Giving hotel advice",
+        "Selling in a shop",
+        "Planning a tour"
+      ],
+      "answer": "Building things with tools",
+      "explanation": "Industrial jobs include making, fixing, and building things. العمل الصناعي يشمل التصنيع والإصلاح والبناء."
+    },
+    {
+      "id": "discoverGrow-book-06",
+      "skill": "Commercial Jobs",
+      "question": "What does Nour’s aunt do at her store? (ماذا تفعل عمة نور في متجرها؟)",
+      "options": [
+        "She sells clothes",
+        "She builds houses",
+        "She teaches birds",
+        "She plans weather reports"
+      ],
+      "answer": "She sells clothes",
+      "explanation": "She helps customers choose clothes and counts money. تساعد الزبائن في اختيار الملابس وتعد النقود."
+    },
+    {
+      "id": "discoverGrow-book-07",
+      "skill": "STEM Jobs",
+      "question": "Which activity belongs to STEM jobs? (أي نشاط يرتبط بوظائف العلوم والتكنولوجيا والهندسة والرياضيات؟)",
+      "options": [
+        "Designing experiments",
+        "Cooking dinner",
+        "Selling clothes",
+        "Growing a garden"
+      ],
+      "answer": "Designing experiments",
+      "explanation": "STEM jobs can involve experiments, computers, and solving problems. تشمل هذه الوظائف التجارب والحاسوب وحل المشكلات."
+    },
+    {
+      "id": "discoverGrow-book-08",
+      "skill": "Technology Jobs",
+      "question": "What does Nour’s uncle do as an IT systems engineer? (ماذا يفعل خال نور مهندس نظم المعلومات؟)",
+      "options": [
+        "Installs and manages computer programs",
+        "Builds bridges",
+        "Feeds baby birds",
+        "Sells fruit"
+      ],
+      "answer": "Installs and manages computer programs",
+      "explanation": "He chooses, installs, and manages useful computer programs. يختار برامج الحاسوب ويثبتها ويديرها."
+    }
+  ],
+  "discoverNightSky": [
+    {
+      "id": "discoverNightSky-book-01",
+      "skill": "Sky Observation",
+      "question": "What do Nour and Hossam hear crossing the sky? (ماذا يسمع نور وحسام يعبر السماء؟)",
+      "options": [
+        "A plane",
+        "A train",
+        "A boat",
+        "A bus"
+      ],
+      "answer": "A plane",
+      "explanation": "They hear a plane crossing the sky. يسمعان طائرة تعبر السماء."
+    },
+    {
+      "id": "discoverNightSky-book-02",
+      "skill": "Clouds",
+      "question": "What does Nour think one cloud looks like? (بماذا تشبه نور إحدى السحب؟)",
+      "options": [
+        "Her cat",
+        "A bicycle",
+        "A tree",
+        "A book"
+      ],
+      "answer": "Her cat",
+      "explanation": "Nour says the cloud looks like her cat. تقول نور إن السحابة تشبه قطتها."
+    },
+    {
+      "id": "discoverNightSky-book-03",
+      "skill": "Night Sky",
+      "question": "What does Nour see at night? (ماذا ترى نور في الليل؟)",
+      "options": [
+        "The moon and stars",
+        "The sun and rainbow",
+        "Only birds",
+        "Only buildings"
+      ],
+      "answer": "The moon and stars",
+      "explanation": "Nour says she saw the moon and stars last night. رأت نور القمر والنجوم في الليلة السابقة."
+    },
+    {
+      "id": "discoverNightSky-book-04",
+      "skill": "Constellations",
+      "question": "What is Orion in Hamid’s story? (ما هو أوريون في قصة حامد؟)",
+      "options": [
+        "A constellation",
+        "A planet",
+        "A cloud",
+        "A river"
+      ],
+      "answer": "A constellation",
+      "explanation": "Orion is Hamid’s favorite constellation. أوريون هي المجموعة النجمية المفضلة لدى حامد."
+    },
+    {
+      "id": "discoverNightSky-book-05",
+      "skill": "Patterns",
+      "question": "Orion rises at 8:36 on Sunday and 8:32 on Monday. How does the time change? (كيف يتغير وقت الظهور؟)",
+      "options": [
+        "It becomes 4 minutes earlier",
+        "It becomes 4 minutes later",
+        "It stays the same",
+        "It changes by one hour"
+      ],
+      "answer": "It becomes 4 minutes earlier",
+      "explanation": "The time gets 4 minutes earlier each night. يتقدم وقت الظهور أربع دقائق كل ليلة."
+    },
+    {
+      "id": "discoverNightSky-book-06",
+      "skill": "Patterns",
+      "question": "If Orion rises at 8:28 on Tuesday, when does it rise on Wednesday? (متى يظهر يوم الأربعاء؟)",
+      "options": [
+        "8:24 p.m.",
+        "8:32 p.m.",
+        "8:28 p.m.",
+        "8:40 p.m."
+      ],
+      "answer": "8:24 p.m.",
+      "explanation": "Subtract 4 minutes: 8:28 becomes 8:24. نطرح أربع دقائق فيصبح الوقت 8:24."
+    },
+    {
+      "id": "discoverNightSky-book-07",
+      "skill": "Patterns",
+      "question": "As the week passes, Orion’s rise time gets _____. (مع مرور الأسبوع يصبح وقت ظهور أوريون...)",
+      "options": [
+        "Earlier",
+        "Later",
+        "Longer",
+        "Unchanged"
+      ],
+      "answer": "Earlier",
+      "explanation": "The recorded time becomes earlier each night. الوقت المسجل يصبح أبكر كل ليلة."
+    },
+    {
+      "id": "discoverNightSky-book-08",
+      "skill": "Observation",
+      "question": "Why does Hamid record the time he sees Orion? (لماذا يسجل حامد وقت ظهور أوريون؟)",
+      "options": [
+        "To observe a pattern",
+        "To cook dinner",
+        "To count birds",
+        "To measure rain"
+      ],
+      "answer": "To observe a pattern",
+      "explanation": "Recording observations helps Hamid notice a pattern. تسجيل الملاحظات يساعد حامد على اكتشاف النمط."
+    }
+  ],
+  "discoverHabitat": [
+    {
+      "id": "discoverHabitat-book-01",
+      "skill": "Habitats",
+      "question": "What is a habitat? (ما الموطن البيئي؟)",
+      "options": [
+        "The place where a living thing lives",
+        "A kind of toy",
+        "A school subject",
+        "A type of cloud"
+      ],
+      "answer": "The place where a living thing lives",
+      "explanation": "A habitat is the natural home of a living thing. الموطن البيئي هو المكان الذي يعيش فيه الكائن الحي."
+    },
+    {
+      "id": "discoverHabitat-book-02",
+      "skill": "Environments",
+      "question": "Which habitat has lots of trees? (أي موطن به أشجار كثيرة؟)",
+      "options": [
+        "Forest",
+        "Desert",
+        "Ocean",
+        "City"
+      ],
+      "answer": "Forest",
+      "explanation": "Forests have many trees. الغابات بها أشجار كثيرة."
+    },
+    {
+      "id": "discoverHabitat-book-03",
+      "skill": "Environments",
+      "question": "Which habitat is covered mainly by salt water? (أي موطن تغطيه المياه المالحة؟)",
+      "options": [
+        "Ocean",
+        "Desert",
+        "Forest",
+        "City"
+      ],
+      "answer": "Ocean",
+      "explanation": "The ocean is a large salt-water habitat. المحيط موطن مائي واسع مياهه مالحة."
+    },
+    {
+      "id": "discoverHabitat-book-04",
+      "skill": "Environments",
+      "question": "Which environment is usually very dry? (أي بيئة تكون جافة عادة؟)",
+      "options": [
+        "Desert",
+        "Ocean",
+        "Forest",
+        "River"
+      ],
+      "answer": "Desert",
+      "explanation": "Deserts receive very little rain. الصحاري قليلة الأمطار."
+    },
+    {
+      "id": "discoverHabitat-book-05",
+      "skill": "Egyptian Birds",
+      "question": "Which bird is also called the Farmer’s Friend? (أي طائر يسمى صديق الفلاح؟)",
+      "options": [
+        "The egret",
+        "The dove",
+        "The eagle",
+        "The penguin"
+      ],
+      "answer": "The egret",
+      "explanation": "The book says the egret is called the Farmer’s Friend. يذكر الكتاب أن البلشون يسمى صديق الفلاح."
+    },
+    {
+      "id": "discoverHabitat-book-06",
+      "skill": "Egyptian Birds",
+      "question": "What is different about male and female Egyptian geese? (ما الاختلاف المذكور بين ذكر وأنثى الإوز المصري؟)",
+      "options": [
+        "Their voices",
+        "Their habitat",
+        "Their food color",
+        "Their wings"
+      ],
+      "answer": "Their voices",
+      "explanation": "The book says their voices are different. يذكر الكتاب أن صوت الذكر والأنثى مختلف."
+    },
+    {
+      "id": "discoverHabitat-book-07",
+      "skill": "Egyptian Birds",
+      "question": "Which bird is common in many parts of Egypt? (أي طائر شائع في مناطق كثيرة من مصر؟)",
+      "options": [
+        "The dove",
+        "The penguin",
+        "The ostrich",
+        "The flamingo"
+      ],
+      "answer": "The dove",
+      "explanation": "The dove is common in many parts of Egypt. الحمامة شائعة في مناطق كثيرة من مصر."
+    },
+    {
+      "id": "discoverHabitat-book-08",
+      "skill": "Habitats",
+      "question": "Where might a fish live? (أين يمكن أن تعيش السمكة؟)",
+      "options": [
+        "Ocean or other water habitat",
+        "Desert sand",
+        "A tall building",
+        "A dry road"
+      ],
+      "answer": "Ocean or other water habitat",
+      "explanation": "Fish live in water habitats. تعيش الأسماك في البيئات المائية."
+    }
+  ],
+  "discoverMonuments": [
+    {
+      "id": "discoverMonuments-book-01",
+      "skill": "Planet Earth",
+      "question": "Which things can we see on Earth from space? (ما الأشياء التي نراها على الأرض من الفضاء؟)",
+      "options": [
+        "Land, water, ice and clouds",
+        "Only buildings",
+        "Only sand",
+        "Only trees"
+      ],
+      "answer": "Land, water, ice and clouds",
+      "explanation": "The lesson identifies land, water, ice, and clouds. يوضح الدرس اليابسة والماء والجليد والسحب."
+    },
+    {
+      "id": "discoverMonuments-book-02",
+      "skill": "Forms of Water",
+      "question": "What is an iceberg? (ما الجبل الجليدي؟)",
+      "options": [
+        "A large piece of ice floating in the ocean",
+        "A hot rock",
+        "A river bank",
+        "A cloud of dust"
+      ],
+      "answer": "A large piece of ice floating in the ocean",
+      "explanation": "An iceberg is a very large piece of ice floating in the ocean. الجبل الجليدي كتلة كبيرة من الجليد تطفو في المحيط."
+    },
+    {
+      "id": "discoverMonuments-book-03",
+      "skill": "Forms of Water",
+      "question": "Which form of water is ice? (ما حالة الماء في صورة الثلج؟)",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Steam only"
+      ],
+      "answer": "Solid",
+      "explanation": "Ice is water in its solid form. الجليد هو الماء في الحالة الصلبة."
+    },
+    {
+      "id": "discoverMonuments-book-04",
+      "skill": "Forms of Water",
+      "question": "Water vapor is which form of water? (بخار الماء أي حالة؟)",
+      "options": [
+        "Gas",
+        "Solid",
+        "Liquid",
+        "Stone"
+      ],
+      "answer": "Gas",
+      "explanation": "Water vapor is the gas form of water. بخار الماء هو الحالة الغازية للماء."
+    },
+    {
+      "id": "discoverMonuments-book-05",
+      "skill": "Fresh Water",
+      "question": "Which river flows through Egypt? (أي نهر يمر في مصر؟)",
+      "options": [
+        "The Nile River",
+        "The Amazon",
+        "The Thames",
+        "The Danube"
+      ],
+      "answer": "The Nile River",
+      "explanation": "The blue line on the map is the Nile River. الخط الأزرق على الخريطة هو نهر النيل."
+    },
+    {
+      "id": "discoverMonuments-book-06",
+      "skill": "Fresh Water",
+      "question": "What kind of water is in the Nile River? (ما نوع المياه في نهر النيل؟)",
+      "options": [
+        "Fresh water",
+        "Salt water",
+        "Oil",
+        "Milk"
+      ],
+      "answer": "Fresh water",
+      "explanation": "The lesson says the Nile River is fresh water. يوضح الدرس أن مياه نهر النيل عذبة."
+    },
+    {
+      "id": "discoverMonuments-book-07",
+      "skill": "Monuments",
+      "question": "What is a monument? (ما المقصود بالأثر أو النصب التذكاري؟)",
+      "options": [
+        "Something made to honor a person or place",
+        "A kind of food",
+        "A weather tool",
+        "A school bag"
+      ],
+      "answer": "Something made to honor a person or place",
+      "explanation": "Monuments can honor people and places. الآثار والنصب التذكارية قد تخلد أشخاصًا وأماكن."
+    },
+    {
+      "id": "discoverMonuments-book-08",
+      "skill": "Egyptian Monuments",
+      "question": "Which famous monuments are mentioned in the lesson? (ما الآثار المصرية المذكورة في الدرس؟)",
+      "options": [
+        "The pyramids",
+        "Modern buses",
+        "Airplanes",
+        "Shopping malls"
+      ],
+      "answer": "The pyramids",
+      "explanation": "Nour mentions the pyramids of Giza and Saqqara. تذكر نور أهرامات الجيزة وسقارة."
+    }
   ]
 };
