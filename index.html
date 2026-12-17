@@ -404,6 +404,7 @@
   </div>
 
   <script src="./questions.js"></script>
+  <script src="./question-generator.js"></script>
   <script>
     const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxr8qEi24LNpadxYFGuoEoHyvYR1Llkz4R_lQzeiBm9X9bHh1whqoott7kBtLmdUljm6A/exec';
 
@@ -894,6 +895,75 @@
     };
 
     const QUESTION_BANK = Object.assign({}, BASE_QUESTION_BANK, window.EXPANDED_QUESTION_BANK || {});
+    const GENERATED_QUESTION_BANK = window.buildGeneratedQuestionBank ? window.buildGeneratedQuestionBank() : {};
+    Object.entries(GENERATED_QUESTION_BANK).forEach(([key, items]) => {
+      QUESTION_BANK[key] = [...(QUESTION_BANK[key] || []), ...items];
+    });
+
+    const QUESTION_PACK_STORAGE_KEY = 'p2hub_question_pack_v1';
+    const QUESTION_BANK_VERSION_KEY = 'p2hub_question_bank_version_v1';
+    function appendSavedQuestionPack(pack) {
+      if (!pack || !pack.questions || typeof pack.questions !== 'object') return;
+      Object.entries(pack.questions).forEach(([key, items]) => {
+        if (!Array.isArray(items) || !QUESTION_BANK[key]) return;
+        const knownIds = new Set(QUESTION_BANK[key].map(q => q.id));
+        const valid = items.filter(q =>
+          q && typeof q.id === 'string' && q.id && typeof q.question === 'string' &&
+          Array.isArray(q.options) && q.options.length >= 2 &&
+          q.options.map(String).includes(String(q.answer)) && !knownIds.has(q.id)
+        );
+        QUESTION_BANK[key].push(...valid);
+      });
+    }
+    try {
+      const savedPack = JSON.parse(localStorage.getItem(QUESTION_PACK_STORAGE_KEY) || 'null');
+      appendSavedQuestionPack(savedPack);
+    } catch (_) {}
+
+    function compareBankVersions(a, b) {
+      const aa = String(a || '0').split('.').map(Number);
+      const bb = String(b || '0').split('.').map(Number);
+      for (let i = 0; i < Math.max(aa.length, bb.length); i++) {
+        const x = aa[i] || 0, y = bb[i] || 0;
+        if (x !== y) return x > y ? 1 : -1;
+      }
+      return 0;
+    }
+
+    let bankUpdateCheckRunning = false;
+    async function checkQuestionBankUpdates() {
+      if (!navigator.onLine || bankUpdateCheckRunning) return;
+      bankUpdateCheckRunning = true;
+      try {
+        const metaResponse = await fetch('./bank-version.json?check=' + Date.now(), { cache: 'no-store' });
+        if (!metaResponse.ok) return;
+        const meta = await metaResponse.json();
+        const installedVersion = localStorage.getItem(QUESTION_BANK_VERSION_KEY) || '1.0.0';
+        if (!meta.version || compareBankVersions(meta.version, installedVersion) <= 0) return;
+
+        const packResponse = await fetch('./question-pack.json?version=' + encodeURIComponent(meta.version) + '&check=' + Date.now(), { cache: 'no-store' });
+        if (!packResponse.ok) return;
+        const pack = await packResponse.json();
+        if (String(pack.version) !== String(meta.version) || !pack.questions || typeof pack.questions !== 'object') return;
+
+        for (const items of Object.values(pack.questions)) {
+          if (!Array.isArray(items) || items.some(q =>
+            !q || typeof q.id !== 'string' || typeof q.question !== 'string' ||
+            !Array.isArray(q.options) || q.options.length < 2 ||
+            !q.options.map(String).includes(String(q.answer))
+          )) return;
+        }
+
+        localStorage.setItem(QUESTION_PACK_STORAGE_KEY, JSON.stringify(pack));
+        localStorage.setItem(QUESTION_BANK_VERSION_KEY, String(meta.version));
+        showToast('تم تحديث بنك الأسئلة بنجاح ⭐');
+        setTimeout(() => location.reload(), 900);
+      } catch (_) {
+        // Keep the installed question bank available when the network is unavailable.
+      } finally {
+        bankUpdateCheckRunning = false;
+      }
+    }
 
     function normalizeSavedQuestionText(value) {
       return String(value || '').normalize('NFKC').toLowerCase()
@@ -1373,12 +1443,14 @@
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
         flushPendingQueue();
+        checkQuestionBankUpdates();
       });
     }
 
     window.addEventListener('online', () => {
       flushPendingQueue();
       updateSyncBadgeUI();
+      checkQuestionBankUpdates();
     });
     window.addEventListener('offline', updateSyncBadgeUI);
     window.addEventListener('beforeunload', persistCurrentSessionProgress);
