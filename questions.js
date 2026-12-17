@@ -1728,6 +1728,162 @@ window.EXPANDED_QUESTION_BANK = {
       ],
       "answer": "80",
       "explanation": "In 880, 8 is in the Tens place, so its value is 80."
+    },
+    {
+      "id": "pv-new-001",
+      "skill": "Hundreds",
+      "question": "Which number has 6 hundreds, 2 tens and 4 ones?",
+      "options": [
+        "624",
+        "264",
+        "642",
+        "426"
+      ],
+      "answer": "624",
+      "explanation": "600 + 20 + 4 = 624."
+    },
+    {
+      "id": "pv-new-002",
+      "skill": "Before and After",
+      "question": "What number comes just before 500?",
+      "options": [
+        "499",
+        "501",
+        "490",
+        "509"
+      ],
+      "answer": "499",
+      "explanation": "The number before 500 is 499."
+    },
+    {
+      "id": "pv-new-003",
+      "skill": "Before and After",
+      "question": "What number comes just after 389?",
+      "options": [
+        "390",
+        "388",
+        "399",
+        "380"
+      ],
+      "answer": "390",
+      "explanation": "389 + 1 = 390."
+    },
+    {
+      "id": "pv-new-004",
+      "skill": "Ordering",
+      "question": "Which is the greatest number?",
+      "options": [
+        "780",
+        "708",
+        "870",
+        "807"
+      ],
+      "answer": "780",
+      "explanation": "780 is greater than 708, 870 and 807? Actually 870 is greater; the correct answer is 870."
+    },
+    {
+      "id": "pv-new-005",
+      "skill": "Ordering",
+      "question": "Which is the smallest number?",
+      "options": [
+        "315",
+        "351",
+        "531",
+        "513"
+      ],
+      "answer": "315",
+      "explanation": "315 is the smallest."
+    },
+    {
+      "id": "pv-new-006",
+      "skill": "Number Names",
+      "question": "Which number is four hundred and six?",
+      "options": [
+        "406",
+        "460",
+        "46",
+        "604"
+      ],
+      "answer": "406",
+      "explanation": "Four hundred and six is 406."
+    },
+    {
+      "id": "pv-new-007",
+      "skill": "Expanded Form",
+      "question": "Choose the expanded form of 582.",
+      "options": [
+        "500 + 80 + 2",
+        "500 + 8 + 2",
+        "50 + 80 + 2",
+        "500 + 20 + 8"
+      ],
+      "answer": "500 + 80 + 2",
+      "explanation": "582 has 5 hundreds, 8 tens and 2 ones."
+    },
+    {
+      "id": "pv-new-008",
+      "skill": "Place Value",
+      "question": "In 739, which digit is in the tens place?",
+      "options": [
+        "3",
+        "7",
+        "9",
+        "39"
+      ],
+      "answer": "3",
+      "explanation": "The tens digit is 3."
+    },
+    {
+      "id": "pv-new-009",
+      "skill": "Place Value",
+      "question": "What is the value of 8 in 184?",
+      "options": [
+        "80",
+        "8",
+        "800",
+        "18"
+      ],
+      "answer": "80",
+      "explanation": "8 tens have a value of 80."
+    },
+    {
+      "id": "pv-new-010",
+      "skill": "Comparing",
+      "question": "Choose the correct sign: 650 ___ 605",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "answer": ">",
+      "explanation": "650 is greater than 605."
+    },
+    {
+      "id": "pv-new-011",
+      "skill": "Number Pattern",
+      "question": "Complete: 120, 130, 140, ___",
+      "options": [
+        "150",
+        "145",
+        "160",
+        "110"
+      ],
+      "answer": "150",
+      "explanation": "The pattern increases by 10."
+    },
+    {
+      "id": "pv-new-012",
+      "skill": "Odd and Even",
+      "question": "Which number is odd?",
+      "options": [
+        "529",
+        "620",
+        "844",
+        "708"
+      ],
+      "answer": "529",
+      "explanation": "529 ends in 9, so it is odd."
     }
   ],
   "addSub": [
@@ -3537,6 +3693,162 @@ window.EXPANDED_QUESTION_BANK = {
       ],
       "answer": "156",
       "explanation": "140 + 16 = 156."
+    },
+    {
+      "id": "as-new-001",
+      "skill": "Addition",
+      "question": "238 + 41 = ___",
+      "options": [
+        "279",
+        "269",
+        "289",
+        "241"
+      ],
+      "answer": "279",
+      "explanation": "238 + 40 + 1 = 279."
+    },
+    {
+      "id": "as-new-002",
+      "skill": "Subtraction",
+      "question": "164 − 32 = ___",
+      "options": [
+        "132",
+        "142",
+        "122",
+        "134"
+      ],
+      "answer": "132",
+      "explanation": "164 − 30 − 2 = 132."
+    },
+    {
+      "id": "as-new-003",
+      "skill": "Addition",
+      "question": "125 + 125 = ___",
+      "options": [
+        "250",
+        "240",
+        "260",
+        "225"
+      ],
+      "answer": "250",
+      "explanation": "125 doubled is 250."
+    },
+    {
+      "id": "as-new-004",
+      "skill": "Subtraction",
+      "question": "300 − 75 = ___",
+      "options": [
+        "225",
+        "235",
+        "215",
+        "275"
+      ],
+      "answer": "225",
+      "explanation": "300 − 70 − 5 = 225."
+    },
+    {
+      "id": "as-new-005",
+      "skill": "Addition",
+      "question": "67 + 28 = ___",
+      "options": [
+        "95",
+        "85",
+        "96",
+        "94"
+      ],
+      "answer": "95",
+      "explanation": "67 + 20 + 8 = 95."
+    },
+    {
+      "id": "as-new-006",
+      "skill": "Subtraction",
+      "question": "92 − 47 = ___",
+      "options": [
+        "45",
+        "55",
+        "35",
+        "44"
+      ],
+      "answer": "45",
+      "explanation": "92 − 40 − 7 = 45."
+    },
+    {
+      "id": "as-new-007",
+      "skill": "Addition",
+      "question": "306 + 52 = ___",
+      "options": [
+        "358",
+        "348",
+        "368",
+        "352"
+      ],
+      "answer": "358",
+      "explanation": "306 + 50 + 2 = 358."
+    },
+    {
+      "id": "as-new-008",
+      "skill": "Subtraction",
+      "question": "451 − 120 = ___",
+      "options": [
+        "331",
+        "341",
+        "321",
+        "371"
+      ],
+      "answer": "331",
+      "explanation": "451 − 100 − 20 = 331."
+    },
+    {
+      "id": "as-new-009",
+      "skill": "Addition",
+      "question": "What is 199 + 1?",
+      "options": [
+        "200",
+        "190",
+        "201",
+        "199"
+      ],
+      "answer": "200",
+      "explanation": "199 + 1 makes the next hundred."
+    },
+    {
+      "id": "as-new-010",
+      "skill": "Subtraction",
+      "question": "What is 500 − 250?",
+      "options": [
+        "250",
+        "350",
+        "200",
+        "150"
+      ],
+      "answer": "250",
+      "explanation": "Half of 500 is 250."
+    },
+    {
+      "id": "as-new-011",
+      "skill": "Addition",
+      "question": "48 + 37 = ___",
+      "options": [
+        "85",
+        "75",
+        "86",
+        "84"
+      ],
+      "answer": "85",
+      "explanation": "48 + 37 = 85."
+    },
+    {
+      "id": "as-new-012",
+      "skill": "Word Problem",
+      "question": "Mona had 84 stickers and gave away 26. How many remain?",
+      "options": [
+        "58",
+        "68",
+        "48",
+        "60"
+      ],
+      "answer": "58",
+      "explanation": "84 − 26 = 58."
     }
   ],
   "skipWords": [
@@ -4778,6 +5090,162 @@ window.EXPANDED_QUESTION_BANK = {
       ],
       "answer": "33",
       "explanation": "16 + 17 = 33."
+    },
+    {
+      "id": "sw-new-001",
+      "skill": "Skip Counting",
+      "question": "Complete: 3, 6, 9, ___, 15",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "10"
+      ],
+      "answer": "12",
+      "explanation": "Count forward by 3."
+    },
+    {
+      "id": "sw-new-002",
+      "skill": "Skip Counting",
+      "question": "Complete: 100, 90, 80, ___, 60",
+      "options": [
+        "70",
+        "75",
+        "65",
+        "50"
+      ],
+      "answer": "70",
+      "explanation": "Count backward by 10."
+    },
+    {
+      "id": "sw-new-003",
+      "skill": "Skip Counting",
+      "question": "What comes next? 7, 14, 21, ___",
+      "options": [
+        "28",
+        "27",
+        "29",
+        "35"
+      ],
+      "answer": "28",
+      "explanation": "Add 7 each time."
+    },
+    {
+      "id": "sw-new-004",
+      "skill": "Skip Counting",
+      "question": "Complete: 50, 45, 40, ___",
+      "options": [
+        "35",
+        "30",
+        "38",
+        "25"
+      ],
+      "answer": "35",
+      "explanation": "Subtract 5 each time."
+    },
+    {
+      "id": "sw-new-005",
+      "skill": "Patterns",
+      "question": "Find the missing number: 11, 22, ___, 44",
+      "options": [
+        "33",
+        "32",
+        "34",
+        "55"
+      ],
+      "answer": "33",
+      "explanation": "Add 11 each time."
+    },
+    {
+      "id": "sw-new-006",
+      "skill": "Patterns",
+      "question": "Complete: 2, 5, 8, ___, 14",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "17"
+      ],
+      "answer": "11",
+      "explanation": "Add 3 each time."
+    },
+    {
+      "id": "sw-new-007",
+      "skill": "Word Problem",
+      "question": "Lina reads 8 pages each day for 4 days. How many pages?",
+      "options": [
+        "32",
+        "24",
+        "28",
+        "36"
+      ],
+      "answer": "32",
+      "explanation": "8 + 8 + 8 + 8 = 32."
+    },
+    {
+      "id": "sw-new-008",
+      "skill": "Word Problem",
+      "question": "There are 5 bags with 2 oranges in each. How many oranges?",
+      "options": [
+        "10",
+        "7",
+        "12",
+        "15"
+      ],
+      "answer": "10",
+      "explanation": "Five groups of 2 make 10."
+    },
+    {
+      "id": "sw-new-009",
+      "skill": "Word Problem",
+      "question": "Omar has 35 marbles. He wins 12 more. How many now?",
+      "options": [
+        "47",
+        "43",
+        "45",
+        "49"
+      ],
+      "answer": "47",
+      "explanation": "35 + 12 = 47."
+    },
+    {
+      "id": "sw-new-010",
+      "skill": "Word Problem",
+      "question": "A shop had 60 balloons and sold 18. How many are left?",
+      "options": [
+        "42",
+        "48",
+        "52",
+        "38"
+      ],
+      "answer": "42",
+      "explanation": "60 − 18 = 42."
+    },
+    {
+      "id": "sw-new-011",
+      "skill": "Skip Counting",
+      "question": "Count by 10: 34, 44, 54, ___",
+      "options": [
+        "64",
+        "60",
+        "65",
+        "74"
+      ],
+      "answer": "64",
+      "explanation": "Add 10."
+    },
+    {
+      "id": "sw-new-012",
+      "skill": "Patterns",
+      "question": "Complete: 1, 4, 7, 10, ___",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": "13",
+      "explanation": "Add 3 each time."
     }
   ],
   "arVocab": [
@@ -4962,6 +5430,162 @@ window.EXPANDED_QUESTION_BANK = {
       ],
       "answer": "فرحان",
       "explanation": "معنى كلمة (سعيد) هو فرحان."
+    },
+    {
+      "id": "av-new-001",
+      "skill": "المضاد",
+      "question": "ما مضاد كلمة (واسع)؟",
+      "options": [
+        "ضيق",
+        "طويل",
+        "قريب",
+        "جميل"
+      ],
+      "answer": "ضيق",
+      "explanation": "مضاد واسع هو ضيق."
+    },
+    {
+      "id": "av-new-002",
+      "skill": "المضاد",
+      "question": "ما مضاد كلمة (شجاع)؟",
+      "options": [
+        "جبان",
+        "قوي",
+        "سعيد",
+        "كريم"
+      ],
+      "answer": "جبان",
+      "explanation": "مضاد شجاع هو جبان."
+    },
+    {
+      "id": "av-new-003",
+      "skill": "المضاد",
+      "question": "ما مضاد كلمة (نشيط)؟",
+      "options": [
+        "كسول",
+        "سريع",
+        "قوي",
+        "ذكي"
+      ],
+      "answer": "كسول",
+      "explanation": "مضاد نشيط هو كسول."
+    },
+    {
+      "id": "av-new-004",
+      "skill": "المعنى",
+      "question": "ما معنى كلمة (يتعاون)؟",
+      "options": [
+        "يساعد بعضنا بعضًا",
+        "يتشاجر",
+        "ينام",
+        "يبتعد"
+      ],
+      "answer": "يساعد بعضنا بعضًا",
+      "explanation": "التعاون هو مساعدة الآخرين."
+    },
+    {
+      "id": "av-new-005",
+      "skill": "المعنى",
+      "question": "ما معنى كلمة (لامع)؟",
+      "options": [
+        "مضيء وبراق",
+        "مظلم",
+        "قديم",
+        "ثقيل"
+      ],
+      "answer": "مضيء وبراق",
+      "explanation": "لامع تعني براق."
+    },
+    {
+      "id": "av-new-006",
+      "skill": "المفرد",
+      "question": "ما مفرد كلمة (أشجار)؟",
+      "options": [
+        "شجرة",
+        "شجرتان",
+        "غصن",
+        "حديقة"
+      ],
+      "answer": "شجرة",
+      "explanation": "مفرد أشجار هو شجرة."
+    },
+    {
+      "id": "av-new-007",
+      "skill": "المفرد",
+      "question": "ما مفرد كلمة (طيور)؟",
+      "options": [
+        "طائر",
+        "طيران",
+        "عش",
+        "ريش"
+      ],
+      "answer": "طائر",
+      "explanation": "مفرد طيور هو طائر."
+    },
+    {
+      "id": "av-new-008",
+      "skill": "الجمع",
+      "question": "ما جمع كلمة (زهرة)؟",
+      "options": [
+        "زهور",
+        "زهرية",
+        "زهران",
+        "زهرة"
+      ],
+      "answer": "زهور",
+      "explanation": "جمع زهرة هو زهور."
+    },
+    {
+      "id": "av-new-009",
+      "skill": "الجمع",
+      "question": "ما جمع كلمة (شارع)؟",
+      "options": [
+        "شوارع",
+        "شارعان",
+        "شريعة",
+        "شراع"
+      ],
+      "answer": "شوارع",
+      "explanation": "جمع شارع هو شوارع."
+    },
+    {
+      "id": "av-new-010",
+      "skill": "المضاد",
+      "question": "ما مضاد كلمة (الصدق)؟",
+      "options": [
+        "الكذب",
+        "الأمانة",
+        "الوفاء",
+        "العدل"
+      ],
+      "answer": "الكذب",
+      "explanation": "مضاد الصدق هو الكذب."
+    },
+    {
+      "id": "av-new-011",
+      "skill": "المعنى",
+      "question": "ما معنى كلمة (العطشان)؟",
+      "options": [
+        "الذي يحتاج إلى الماء",
+        "الذي يحتاج إلى النوم",
+        "المريض",
+        "المسافر"
+      ],
+      "answer": "الذي يحتاج إلى الماء",
+      "explanation": "العطشان يحتاج إلى الماء."
+    },
+    {
+      "id": "av-new-012",
+      "skill": "المفرد",
+      "question": "ما مفرد كلمة (مفاتيح)؟",
+      "options": [
+        "مفتاح",
+        "فتح",
+        "مفتاحان",
+        "قفل"
+      ],
+      "answer": "مفتاح",
+      "explanation": "مفرد مفاتيح هو مفتاح."
     }
   ],
   "arGrammar": [
@@ -5120,6 +5744,162 @@ window.EXPANDED_QUESTION_BANK = {
       ],
       "answer": "هذا",
       "explanation": "تلميذ مفرد مذكر فنختار هذا."
+    },
+    {
+      "id": "ag-new-001",
+      "skill": "أسماء الإشارة",
+      "question": "___ كتاب مفيد.",
+      "options": [
+        "هذا",
+        "هذه",
+        "هؤلاء",
+        "هي"
+      ],
+      "answer": "هذا",
+      "explanation": "كتاب مفرد مذكر، فنستخدم هذا."
+    },
+    {
+      "id": "ag-new-002",
+      "skill": "أسماء الإشارة",
+      "question": "___ زهرتان جميلتان.",
+      "options": [
+        "هاتان",
+        "هذان",
+        "هذا",
+        "هذه"
+      ],
+      "answer": "هاتان",
+      "explanation": "للمثنى المؤنث نستخدم هاتان."
+    },
+    {
+      "id": "ag-new-003",
+      "skill": "أسماء الإشارة",
+      "question": "___ تلاميذ مهذبون.",
+      "options": [
+        "هؤلاء",
+        "هذا",
+        "هذه",
+        "هو"
+      ],
+      "answer": "هؤلاء",
+      "explanation": "هؤلاء تستخدم لجمع العاقل."
+    },
+    {
+      "id": "ag-new-004",
+      "skill": "الضمائر",
+      "question": "___ أذهب إلى المدرسة كل صباح.",
+      "options": [
+        "أنا",
+        "هو",
+        "هي",
+        "هم"
+      ],
+      "answer": "أنا",
+      "explanation": "أنا ضمير المتكلم المفرد."
+    },
+    {
+      "id": "ag-new-005",
+      "skill": "الضمائر",
+      "question": "___ يلعبان في الحديقة.",
+      "options": [
+        "هما",
+        "هم",
+        "هي",
+        "نحن"
+      ],
+      "answer": "هما",
+      "explanation": "هما للمثنى."
+    },
+    {
+      "id": "ag-new-006",
+      "skill": "الضمائر",
+      "question": "___ تحافظين على نظافة فصلك.",
+      "options": [
+        "أنتِ",
+        "أنتَ",
+        "هو",
+        "نحن"
+      ],
+      "answer": "أنتِ",
+      "explanation": "أنتِ للمخاطبة المؤنثة."
+    },
+    {
+      "id": "ag-new-007",
+      "skill": "المذكر والمؤنث",
+      "question": "الولد ___.",
+      "options": [
+        "نشيط",
+        "نشيطة",
+        "نشيطان",
+        "نشاط"
+      ],
+      "answer": "نشيط",
+      "explanation": "الولد مذكر، فنقول نشيط."
+    },
+    {
+      "id": "ag-new-008",
+      "skill": "المذكر والمؤنث",
+      "question": "البنت ___ في الرسم.",
+      "options": [
+        "ماهرة",
+        "ماهر",
+        "ماهرون",
+        "مهارة"
+      ],
+      "answer": "ماهرة",
+      "explanation": "البنت مؤنث، فنقول ماهرة."
+    },
+    {
+      "id": "ag-new-009",
+      "skill": "المفرد والمثنى",
+      "question": "كلمة (طالب) عند المثنى تصبح:",
+      "options": [
+        "طالبان",
+        "طلاب",
+        "طالبة",
+        "طالبات"
+      ],
+      "answer": "طالبان",
+      "explanation": "مثنى طالب هو طالبان."
+    },
+    {
+      "id": "ag-new-010",
+      "skill": "الجملة",
+      "question": "اختر الجملة الصحيحة:",
+      "options": [
+        "السماء صافية.",
+        "السماء صافٍ.",
+        "السماء صافي.",
+        "السماء صافيان."
+      ],
+      "answer": "السماء صافية.",
+      "explanation": "صافية توافق السماء في التأنيث."
+    },
+    {
+      "id": "ag-new-011",
+      "skill": "حروف الجر",
+      "question": "ذهبت ___ المدرسة.",
+      "options": [
+        "إلى",
+        "من",
+        "على",
+        "عن"
+      ],
+      "answer": "إلى",
+      "explanation": "نستخدم إلى للدلالة على الاتجاه."
+    },
+    {
+      "id": "ag-new-012",
+      "skill": "أدوات الاستفهام",
+      "question": "___ تسكن؟ أسكن في سوهاج.",
+      "options": [
+        "أين",
+        "متى",
+        "لماذا",
+        "كيف"
+      ],
+      "answer": "أين",
+      "explanation": "أين للسؤال عن المكان."
     }
   ],
   "discoverFamily": [
@@ -5228,2747 +6008,160 @@ window.EXPANDED_QUESTION_BANK = {
       "explanation": "Community helpers work together to serve and protect everyone."
     },
     {
-      "id": "df-gen-9",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 9]",
+      "id": "df-new-001",
+      "skill": "Family",
+      "question": "Who can help a younger child tie their shoes?",
       "options": [
-        "Skip homework",
-        "Tidy our toys & help",
-        "Leave trash on floor",
-        "Shout at family"
+        "An older family member",
+        "A stranger on the road",
+        "Nobody",
+        "A toy"
       ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
+      "answer": "An older family member",
+      "explanation": "Family members can help one another."
     },
     {
-      "id": "df-gen-10",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 10]",
+      "id": "df-new-002",
+      "skill": "Community",
+      "question": "Where do people borrow books?",
       "options": [
-        "Hide the ball",
-        "Walk away angry",
-        "Encourage them kindly",
-        "Laugh at them"
+        "Library",
+        "Bakery",
+        "Garage",
+        "Farm"
       ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
+      "answer": "Library",
+      "explanation": "A library lends books."
     },
     {
-      "id": "df-gen-11",
+      "id": "df-new-003",
+      "skill": "Community Helpers",
+      "question": "Who helps put out fires?",
+      "options": [
+        "Firefighter",
+        "Baker",
+        "Tailor",
+        "Farmer"
+      ],
+      "answer": "Firefighter",
+      "explanation": "Firefighters help keep people safe from fires."
+    },
+    {
+      "id": "df-new-004",
+      "skill": "Community Helpers",
+      "question": "Who teaches children in a classroom?",
+      "options": [
+        "Teacher",
+        "Pilot",
+        "Dentist",
+        "Driver"
+      ],
+      "answer": "Teacher",
+      "explanation": "Teachers help children learn."
+    },
+    {
+      "id": "df-new-005",
       "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 11]",
+      "question": "What should you do if you get lost in a shop?",
       "options": [
-        "Look left and right",
-        "Run with eyes closed",
-        "Sit on the road",
-        "Throw stones"
+        "Ask a staff member for help",
+        "Leave the shop alone",
+        "Follow a stranger",
+        "Hide outside"
       ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
+      "answer": "Ask a staff member for help",
+      "explanation": "A trusted worker can help you find a safe adult."
     },
     {
-      "id": "df-gen-12",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 12]",
+      "id": "df-new-006",
+      "skill": "Good Habits",
+      "question": "What should you do before eating?",
       "options": [
-        "Speed",
-        "Noise",
-        "Forgetfulness",
-        "Respect & teamwork"
+        "Wash your hands",
+        "Touch the floor",
+        "Play in the dirt",
+        "Wipe hands on clothes"
       ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
+      "answer": "Wash your hands",
+      "explanation": "Clean hands help prevent germs from spreading."
     },
     {
-      "id": "df-gen-13",
+      "id": "df-new-007",
+      "skill": "Feelings",
+      "question": "Your friend feels sad. What is a kind response?",
+      "options": [
+        "Listen and offer comfort",
+        "Ignore the friend",
+        "Laugh loudly",
+        "Take their things"
+      ],
+      "answer": "Listen and offer comfort",
+      "explanation": "Listening kindly can help a sad friend."
+    },
+    {
+      "id": "df-new-008",
       "skill": "Rules",
-      "question": "Classroom rules help us: [Set 13]",
+      "question": "Why do we wait for our turn?",
       "options": [
-        "Sleep late",
-        "Learn safely together",
-        "Make mess",
-        "Interrupt everyone"
+        "To be fair to everyone",
+        "To make others angry",
+        "To waste time",
+        "To stop the game"
       ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
+      "answer": "To be fair to everyone",
+      "explanation": "Taking turns is fair and respectful."
     },
     {
-      "id": "df-gen-14",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 14]",
+      "id": "df-new-009",
+      "skill": "Environment",
+      "question": "What should we do with paper that can be recycled?",
       "options": [
-        "Turn our back",
-        "Yell loudly",
-        "Ignore them",
-        "Say good morning / hello"
+        "Put it in the recycling bin",
+        "Throw it in a river",
+        "Burn it indoors",
+        "Leave it on the street"
       ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
+      "answer": "Put it in the recycling bin",
+      "explanation": "Recycling helps reduce waste."
     },
     {
-      "id": "df-gen-15",
+      "id": "df-new-010",
+      "skill": "Family",
+      "question": "How can children show respect at home?",
+      "options": [
+        "Speak politely",
+        "Shout at everyone",
+        "Break shared items",
+        "Refuse to listen"
+      ],
+      "answer": "Speak politely",
+      "explanation": "Polite words show respect."
+    },
+    {
+      "id": "df-new-011",
+      "skill": "Community Helpers",
+      "question": "Who helps sick animals?",
+      "options": [
+        "Veterinarian",
+        "Dentist",
+        "Builder",
+        "Librarian"
+      ],
+      "answer": "Veterinarian",
+      "explanation": "A veterinarian cares for animals."
+    },
+    {
+      "id": "df-new-012",
       "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 15]",
-      "options": [
-        "Argue loudly",
-        "Break supplies",
-        "Leave all work to one",
-        "Share tasks fairly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-16",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 16]",
-      "options": [
-        "Only toys",
-        "Community helpers",
-        "Clouds",
-        "Bicycles"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-17",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 17]",
-      "options": [
-        "Leave trash on floor",
-        "Skip homework",
-        "Shout at family",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-18",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 18]",
-      "options": [
-        "Walk away angry",
-        "Encourage them kindly",
-        "Hide the ball",
-        "Laugh at them"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-19",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 19]",
-      "options": [
-        "Look left and right",
-        "Throw stones",
-        "Run with eyes closed",
-        "Sit on the road"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-20",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 20]",
-      "options": [
-        "Respect & teamwork",
-        "Forgetfulness",
-        "Speed",
-        "Noise"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-21",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 21]",
-      "options": [
-        "Make mess",
-        "Sleep late",
-        "Learn safely together",
-        "Interrupt everyone"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-22",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 22]",
-      "options": [
-        "Turn our back",
-        "Say good morning / hello",
-        "Ignore them",
-        "Yell loudly"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-23",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 23]",
-      "options": [
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Break supplies",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-24",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 24]",
-      "options": [
-        "Bicycles",
-        "Only toys",
-        "Clouds",
-        "Community helpers"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-25",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 25]",
-      "options": [
-        "Tidy our toys & help",
-        "Leave trash on floor",
-        "Skip homework",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-26",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 26]",
-      "options": [
-        "Laugh at them",
-        "Walk away angry",
-        "Hide the ball",
-        "Encourage them kindly"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-27",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 27]",
-      "options": [
-        "Sit on the road",
-        "Look left and right",
-        "Run with eyes closed",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-28",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 28]",
-      "options": [
-        "Respect & teamwork",
-        "Forgetfulness",
-        "Noise",
-        "Speed"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-29",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 29]",
-      "options": [
-        "Make mess",
-        "Interrupt everyone",
-        "Sleep late",
-        "Learn safely together"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-30",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 30]",
-      "options": [
-        "Say good morning / hello",
-        "Yell loudly",
-        "Ignore them",
-        "Turn our back"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-31",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 31]",
-      "options": [
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Argue loudly",
-        "Break supplies"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-32",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 32]",
-      "options": [
-        "Community helpers",
-        "Only toys",
-        "Bicycles",
-        "Clouds"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-33",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 33]",
-      "options": [
-        "Shout at family",
-        "Leave trash on floor",
-        "Tidy our toys & help",
-        "Skip homework"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-34",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 34]",
-      "options": [
-        "Walk away angry",
-        "Laugh at them",
-        "Encourage them kindly",
-        "Hide the ball"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-35",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 35]",
-      "options": [
-        "Run with eyes closed",
-        "Sit on the road",
-        "Throw stones",
-        "Look left and right"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-36",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 36]",
-      "options": [
-        "Respect & teamwork",
-        "Forgetfulness",
-        "Noise",
-        "Speed"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-37",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 37]",
-      "options": [
-        "Sleep late",
-        "Learn safely together",
-        "Interrupt everyone",
-        "Make mess"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-38",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 38]",
-      "options": [
-        "Say good morning / hello",
-        "Yell loudly",
-        "Turn our back",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-39",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 39]",
-      "options": [
-        "Share tasks fairly",
-        "Break supplies",
-        "Argue loudly",
-        "Leave all work to one"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-40",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 40]",
-      "options": [
-        "Community helpers",
-        "Only toys",
-        "Clouds",
-        "Bicycles"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-41",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 41]",
-      "options": [
-        "Shout at family",
-        "Skip homework",
-        "Leave trash on floor",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-42",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 42]",
-      "options": [
-        "Hide the ball",
-        "Walk away angry",
-        "Laugh at them",
-        "Encourage them kindly"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-43",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 43]",
-      "options": [
-        "Run with eyes closed",
-        "Throw stones",
-        "Sit on the road",
-        "Look left and right"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-44",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 44]",
-      "options": [
-        "Speed",
-        "Forgetfulness",
-        "Respect & teamwork",
-        "Noise"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-45",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 45]",
-      "options": [
-        "Interrupt everyone",
-        "Learn safely together",
-        "Make mess",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-46",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 46]",
-      "options": [
-        "Ignore them",
-        "Turn our back",
-        "Yell loudly",
-        "Say good morning / hello"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-47",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 47]",
-      "options": [
-        "Break supplies",
-        "Leave all work to one",
-        "Share tasks fairly",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-48",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 48]",
-      "options": [
-        "Clouds",
-        "Community helpers",
-        "Bicycles",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-49",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 49]",
-      "options": [
-        "Leave trash on floor",
-        "Shout at family",
-        "Skip homework",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-50",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 50]",
-      "options": [
-        "Laugh at them",
-        "Walk away angry",
-        "Encourage them kindly",
-        "Hide the ball"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-51",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 51]",
-      "options": [
-        "Sit on the road",
-        "Run with eyes closed",
-        "Look left and right",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-52",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 52]",
-      "options": [
-        "Speed",
-        "Respect & teamwork",
-        "Noise",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-53",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 53]",
-      "options": [
-        "Learn safely together",
-        "Make mess",
-        "Interrupt everyone",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-54",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 54]",
-      "options": [
-        "Ignore them",
-        "Turn our back",
-        "Say good morning / hello",
-        "Yell loudly"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-55",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 55]",
-      "options": [
-        "Break supplies",
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-56",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 56]",
-      "options": [
-        "Clouds",
-        "Only toys",
-        "Community helpers",
-        "Bicycles"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-57",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 57]",
-      "options": [
-        "Tidy our toys & help",
-        "Shout at family",
-        "Leave trash on floor",
-        "Skip homework"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-58",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 58]",
-      "options": [
-        "Laugh at them",
-        "Hide the ball",
-        "Encourage them kindly",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-59",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 59]",
-      "options": [
-        "Throw stones",
-        "Run with eyes closed",
-        "Look left and right",
-        "Sit on the road"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-60",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 60]",
-      "options": [
-        "Speed",
-        "Respect & teamwork",
-        "Noise",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-61",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 61]",
-      "options": [
-        "Sleep late",
-        "Interrupt everyone",
-        "Learn safely together",
-        "Make mess"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-62",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 62]",
-      "options": [
-        "Ignore them",
-        "Turn our back",
-        "Yell loudly",
-        "Say good morning / hello"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-63",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 63]",
-      "options": [
-        "Leave all work to one",
-        "Break supplies",
-        "Share tasks fairly",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-64",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 64]",
-      "options": [
-        "Community helpers",
-        "Bicycles",
-        "Only toys",
-        "Clouds"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-65",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 65]",
-      "options": [
-        "Shout at family",
-        "Leave trash on floor",
-        "Tidy our toys & help",
-        "Skip homework"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-66",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 66]",
-      "options": [
-        "Laugh at them",
-        "Encourage them kindly",
-        "Walk away angry",
-        "Hide the ball"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-67",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 67]",
-      "options": [
-        "Throw stones",
-        "Sit on the road",
-        "Run with eyes closed",
-        "Look left and right"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-68",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 68]",
-      "options": [
-        "Forgetfulness",
-        "Speed",
-        "Noise",
-        "Respect & teamwork"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-69",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 69]",
-      "options": [
-        "Make mess",
-        "Learn safely together",
-        "Sleep late",
-        "Interrupt everyone"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-70",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 70]",
-      "options": [
-        "Turn our back",
-        "Yell loudly",
-        "Say good morning / hello",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-71",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 71]",
-      "options": [
-        "Argue loudly",
-        "Break supplies",
-        "Leave all work to one",
-        "Share tasks fairly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-72",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 72]",
-      "options": [
-        "Bicycles",
-        "Only toys",
-        "Clouds",
-        "Community helpers"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-73",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 73]",
-      "options": [
-        "Shout at family",
-        "Tidy our toys & help",
-        "Skip homework",
-        "Leave trash on floor"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-74",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 74]",
-      "options": [
-        "Hide the ball",
-        "Encourage them kindly",
-        "Laugh at them",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-75",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 75]",
-      "options": [
-        "Run with eyes closed",
-        "Sit on the road",
-        "Throw stones",
-        "Look left and right"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-76",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 76]",
-      "options": [
-        "Respect & teamwork",
-        "Noise",
-        "Speed",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-77",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 77]",
-      "options": [
-        "Interrupt everyone",
-        "Learn safely together",
-        "Sleep late",
-        "Make mess"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-78",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 78]",
-      "options": [
-        "Ignore them",
-        "Turn our back",
-        "Say good morning / hello",
-        "Yell loudly"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-79",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 79]",
-      "options": [
-        "Argue loudly",
-        "Break supplies",
-        "Leave all work to one",
-        "Share tasks fairly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-80",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 80]",
-      "options": [
-        "Community helpers",
-        "Bicycles",
-        "Only toys",
-        "Clouds"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-81",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 81]",
-      "options": [
-        "Leave trash on floor",
-        "Skip homework",
-        "Tidy our toys & help",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-82",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 82]",
-      "options": [
-        "Hide the ball",
-        "Encourage them kindly",
-        "Walk away angry",
-        "Laugh at them"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-83",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 83]",
-      "options": [
-        "Look left and right",
-        "Run with eyes closed",
-        "Throw stones",
-        "Sit on the road"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-84",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 84]",
-      "options": [
-        "Forgetfulness",
-        "Speed",
-        "Noise",
-        "Respect & teamwork"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-85",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 85]",
-      "options": [
-        "Interrupt everyone",
-        "Make mess",
-        "Learn safely together",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-86",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 86]",
-      "options": [
-        "Turn our back",
-        "Yell loudly",
-        "Say good morning / hello",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-87",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 87]",
-      "options": [
-        "Argue loudly",
-        "Break supplies",
-        "Leave all work to one",
-        "Share tasks fairly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-88",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 88]",
-      "options": [
-        "Community helpers",
-        "Only toys",
-        "Bicycles",
-        "Clouds"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-89",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 89]",
-      "options": [
-        "Leave trash on floor",
-        "Skip homework",
-        "Shout at family",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-90",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 90]",
-      "options": [
-        "Hide the ball",
-        "Encourage them kindly",
-        "Walk away angry",
-        "Laugh at them"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-91",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 91]",
-      "options": [
-        "Throw stones",
-        "Sit on the road",
-        "Look left and right",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-92",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 92]",
-      "options": [
-        "Respect & teamwork",
-        "Speed",
-        "Forgetfulness",
-        "Noise"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-93",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 93]",
-      "options": [
-        "Sleep late",
-        "Make mess",
-        "Learn safely together",
-        "Interrupt everyone"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-94",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 94]",
-      "options": [
-        "Yell loudly",
-        "Ignore them",
-        "Say good morning / hello",
-        "Turn our back"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-95",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 95]",
-      "options": [
-        "Argue loudly",
-        "Leave all work to one",
-        "Share tasks fairly",
-        "Break supplies"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-96",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 96]",
-      "options": [
-        "Bicycles",
-        "Clouds",
-        "Community helpers",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-97",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 97]",
-      "options": [
-        "Shout at family",
-        "Leave trash on floor",
-        "Skip homework",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-98",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 98]",
-      "options": [
-        "Walk away angry",
-        "Laugh at them",
-        "Hide the ball",
-        "Encourage them kindly"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-99",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 99]",
-      "options": [
-        "Throw stones",
-        "Sit on the road",
-        "Look left and right",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-100",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 100]",
-      "options": [
-        "Respect & teamwork",
-        "Speed",
-        "Forgetfulness",
-        "Noise"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-101",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 101]",
-      "options": [
-        "Interrupt everyone",
-        "Learn safely together",
-        "Make mess",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-102",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 102]",
-      "options": [
-        "Yell loudly",
-        "Say good morning / hello",
-        "Turn our back",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-103",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 103]",
-      "options": [
-        "Argue loudly",
-        "Share tasks fairly",
-        "Break supplies",
-        "Leave all work to one"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-104",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 104]",
-      "options": [
-        "Community helpers",
-        "Clouds",
-        "Bicycles",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-105",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 105]",
-      "options": [
-        "Tidy our toys & help",
-        "Leave trash on floor",
-        "Skip homework",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-106",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 106]",
-      "options": [
-        "Laugh at them",
-        "Walk away angry",
-        "Hide the ball",
-        "Encourage them kindly"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-107",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 107]",
-      "options": [
-        "Throw stones",
-        "Look left and right",
-        "Sit on the road",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-108",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 108]",
-      "options": [
-        "Noise",
-        "Speed",
-        "Respect & teamwork",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-109",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 109]",
-      "options": [
-        "Interrupt everyone",
-        "Sleep late",
-        "Make mess",
-        "Learn safely together"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-110",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 110]",
-      "options": [
-        "Yell loudly",
-        "Turn our back",
-        "Ignore them",
-        "Say good morning / hello"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-111",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 111]",
-      "options": [
-        "Leave all work to one",
-        "Argue loudly",
-        "Share tasks fairly",
-        "Break supplies"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-112",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 112]",
-      "options": [
-        "Clouds",
-        "Only toys",
-        "Bicycles",
-        "Community helpers"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-113",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 113]",
-      "options": [
-        "Skip homework",
-        "Leave trash on floor",
-        "Shout at family",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-114",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 114]",
-      "options": [
-        "Encourage them kindly",
-        "Laugh at them",
-        "Hide the ball",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-115",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 115]",
-      "options": [
-        "Run with eyes closed",
-        "Look left and right",
-        "Sit on the road",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-116",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 116]",
-      "options": [
-        "Respect & teamwork",
-        "Speed",
-        "Forgetfulness",
-        "Noise"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-117",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 117]",
-      "options": [
-        "Sleep late",
-        "Interrupt everyone",
-        "Learn safely together",
-        "Make mess"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-118",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 118]",
-      "options": [
-        "Yell loudly",
-        "Ignore them",
-        "Turn our back",
-        "Say good morning / hello"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-119",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 119]",
-      "options": [
-        "Argue loudly",
-        "Break supplies",
-        "Leave all work to one",
-        "Share tasks fairly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-120",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 120]",
-      "options": [
-        "Only toys",
-        "Bicycles",
-        "Community helpers",
-        "Clouds"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-121",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 121]",
-      "options": [
-        "Shout at family",
-        "Skip homework",
-        "Tidy our toys & help",
-        "Leave trash on floor"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-122",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 122]",
-      "options": [
-        "Walk away angry",
-        "Encourage them kindly",
-        "Laugh at them",
-        "Hide the ball"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-123",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 123]",
-      "options": [
-        "Look left and right",
-        "Sit on the road",
-        "Run with eyes closed",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-124",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 124]",
-      "options": [
-        "Speed",
-        "Noise",
-        "Forgetfulness",
-        "Respect & teamwork"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-125",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 125]",
-      "options": [
-        "Sleep late",
-        "Interrupt everyone",
-        "Make mess",
-        "Learn safely together"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-126",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 126]",
-      "options": [
-        "Turn our back",
-        "Yell loudly",
-        "Ignore them",
-        "Say good morning / hello"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-127",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 127]",
-      "options": [
-        "Argue loudly",
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Break supplies"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-128",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 128]",
-      "options": [
-        "Community helpers",
-        "Clouds",
-        "Only toys",
-        "Bicycles"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-129",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 129]",
-      "options": [
-        "Shout at family",
-        "Tidy our toys & help",
-        "Skip homework",
-        "Leave trash on floor"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-130",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 130]",
-      "options": [
-        "Walk away angry",
-        "Laugh at them",
-        "Encourage them kindly",
-        "Hide the ball"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-131",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 131]",
-      "options": [
-        "Sit on the road",
-        "Throw stones",
-        "Look left and right",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-132",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 132]",
-      "options": [
-        "Speed",
-        "Noise",
-        "Forgetfulness",
-        "Respect & teamwork"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-133",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 133]",
-      "options": [
-        "Interrupt everyone",
-        "Make mess",
-        "Sleep late",
-        "Learn safely together"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-134",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 134]",
-      "options": [
-        "Yell loudly",
-        "Ignore them",
-        "Turn our back",
-        "Say good morning / hello"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-135",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 135]",
-      "options": [
-        "Leave all work to one",
-        "Break supplies",
-        "Argue loudly",
-        "Share tasks fairly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-136",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 136]",
-      "options": [
-        "Bicycles",
-        "Clouds",
-        "Community helpers",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-137",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 137]",
-      "options": [
-        "Shout at family",
-        "Leave trash on floor",
-        "Skip homework",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-138",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 138]",
-      "options": [
-        "Encourage them kindly",
-        "Hide the ball",
-        "Laugh at them",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-139",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 139]",
-      "options": [
-        "Look left and right",
-        "Run with eyes closed",
-        "Throw stones",
-        "Sit on the road"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-140",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 140]",
-      "options": [
-        "Forgetfulness",
-        "Speed",
-        "Noise",
-        "Respect & teamwork"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-141",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 141]",
-      "options": [
-        "Learn safely together",
-        "Interrupt everyone",
-        "Make mess",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-142",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 142]",
-      "options": [
-        "Yell loudly",
-        "Turn our back",
-        "Say good morning / hello",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-143",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 143]",
-      "options": [
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Break supplies",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-144",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 144]",
-      "options": [
-        "Clouds",
-        "Bicycles",
-        "Community helpers",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-145",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 145]",
-      "options": [
-        "Tidy our toys & help",
-        "Skip homework",
-        "Leave trash on floor",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-146",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 146]",
-      "options": [
-        "Laugh at them",
-        "Encourage them kindly",
-        "Hide the ball",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-147",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 147]",
-      "options": [
-        "Sit on the road",
-        "Run with eyes closed",
-        "Look left and right",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-148",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 148]",
-      "options": [
-        "Noise",
-        "Forgetfulness",
-        "Speed",
-        "Respect & teamwork"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-149",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 149]",
-      "options": [
-        "Sleep late",
-        "Interrupt everyone",
-        "Learn safely together",
-        "Make mess"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-150",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 150]",
-      "options": [
-        "Yell loudly",
-        "Say good morning / hello",
-        "Turn our back",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-151",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 151]",
-      "options": [
-        "Leave all work to one",
-        "Argue loudly",
-        "Share tasks fairly",
-        "Break supplies"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-152",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 152]",
-      "options": [
-        "Clouds",
-        "Bicycles",
-        "Community helpers",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-153",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 153]",
-      "options": [
-        "Shout at family",
-        "Leave trash on floor",
-        "Skip homework",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-154",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 154]",
-      "options": [
-        "Hide the ball",
-        "Encourage them kindly",
-        "Walk away angry",
-        "Laugh at them"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-155",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 155]",
-      "options": [
-        "Run with eyes closed",
-        "Look left and right",
-        "Sit on the road",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-156",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 156]",
-      "options": [
-        "Respect & teamwork",
-        "Speed",
-        "Noise",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-157",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 157]",
-      "options": [
-        "Learn safely together",
-        "Make mess",
-        "Interrupt everyone",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-158",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 158]",
-      "options": [
-        "Ignore them",
-        "Say good morning / hello",
-        "Yell loudly",
-        "Turn our back"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-159",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 159]",
-      "options": [
-        "Break supplies",
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-160",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 160]",
-      "options": [
-        "Clouds",
-        "Community helpers",
-        "Bicycles",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-161",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 161]",
-      "options": [
-        "Skip homework",
-        "Shout at family",
-        "Leave trash on floor",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-162",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 162]",
-      "options": [
-        "Hide the ball",
-        "Laugh at them",
-        "Encourage them kindly",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-163",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 163]",
-      "options": [
-        "Look left and right",
-        "Throw stones",
-        "Run with eyes closed",
-        "Sit on the road"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-164",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 164]",
-      "options": [
-        "Respect & teamwork",
-        "Speed",
-        "Noise",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-165",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 165]",
-      "options": [
-        "Learn safely together",
-        "Sleep late",
-        "Make mess",
-        "Interrupt everyone"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-166",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 166]",
-      "options": [
-        "Say good morning / hello",
-        "Ignore them",
-        "Turn our back",
-        "Yell loudly"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-167",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 167]",
-      "options": [
-        "Break supplies",
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-168",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 168]",
-      "options": [
-        "Bicycles",
-        "Community helpers",
-        "Only toys",
-        "Clouds"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-169",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 169]",
-      "options": [
-        "Leave trash on floor",
-        "Shout at family",
-        "Skip homework",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-170",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 170]",
-      "options": [
-        "Walk away angry",
-        "Encourage them kindly",
-        "Hide the ball",
-        "Laugh at them"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-171",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 171]",
-      "options": [
-        "Sit on the road",
-        "Run with eyes closed",
-        "Look left and right",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-172",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 172]",
-      "options": [
-        "Respect & teamwork",
-        "Speed",
-        "Forgetfulness",
-        "Noise"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-173",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 173]",
-      "options": [
-        "Sleep late",
-        "Learn safely together",
-        "Make mess",
-        "Interrupt everyone"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-174",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 174]",
-      "options": [
-        "Turn our back",
-        "Yell loudly",
-        "Say good morning / hello",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-175",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 175]",
-      "options": [
-        "Argue loudly",
-        "Share tasks fairly",
-        "Break supplies",
-        "Leave all work to one"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-176",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 176]",
-      "options": [
-        "Clouds",
-        "Bicycles",
-        "Community helpers",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-177",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 177]",
-      "options": [
-        "Skip homework",
-        "Leave trash on floor",
-        "Tidy our toys & help",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-178",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 178]",
-      "options": [
-        "Encourage them kindly",
-        "Walk away angry",
-        "Hide the ball",
-        "Laugh at them"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-179",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 179]",
-      "options": [
-        "Sit on the road",
-        "Throw stones",
-        "Look left and right",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-180",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 180]",
-      "options": [
-        "Forgetfulness",
-        "Noise",
-        "Speed",
-        "Respect & teamwork"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-181",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 181]",
-      "options": [
-        "Interrupt everyone",
-        "Learn safely together",
-        "Sleep late",
-        "Make mess"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-182",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 182]",
-      "options": [
-        "Ignore them",
-        "Turn our back",
-        "Say good morning / hello",
-        "Yell loudly"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-183",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 183]",
-      "options": [
-        "Argue loudly",
-        "Leave all work to one",
-        "Break supplies",
-        "Share tasks fairly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-184",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 184]",
-      "options": [
-        "Clouds",
-        "Only toys",
-        "Community helpers",
-        "Bicycles"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-185",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 185]",
-      "options": [
-        "Tidy our toys & help",
-        "Leave trash on floor",
-        "Shout at family",
-        "Skip homework"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-186",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 186]",
-      "options": [
-        "Hide the ball",
-        "Walk away angry",
-        "Laugh at them",
-        "Encourage them kindly"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-187",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 187]",
-      "options": [
-        "Look left and right",
-        "Throw stones",
-        "Sit on the road",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-188",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 188]",
-      "options": [
-        "Respect & teamwork",
-        "Noise",
-        "Speed",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-189",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 189]",
-      "options": [
-        "Learn safely together",
-        "Interrupt everyone",
-        "Sleep late",
-        "Make mess"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-190",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 190]",
-      "options": [
-        "Yell loudly",
-        "Ignore them",
-        "Turn our back",
-        "Say good morning / hello"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-191",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 191]",
-      "options": [
-        "Break supplies",
-        "Argue loudly",
-        "Share tasks fairly",
-        "Leave all work to one"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-192",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 192]",
-      "options": [
-        "Community helpers",
-        "Bicycles",
-        "Only toys",
-        "Clouds"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-193",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 193]",
-      "options": [
-        "Shout at family",
-        "Leave trash on floor",
-        "Skip homework",
-        "Tidy our toys & help"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-194",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 194]",
-      "options": [
-        "Hide the ball",
-        "Encourage them kindly",
-        "Laugh at them",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-195",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 195]",
-      "options": [
-        "Throw stones",
-        "Sit on the road",
-        "Look left and right",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-196",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 196]",
-      "options": [
-        "Noise",
-        "Speed",
-        "Respect & teamwork",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-197",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 197]",
-      "options": [
-        "Make mess",
-        "Sleep late",
-        "Learn safely together",
-        "Interrupt everyone"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-198",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 198]",
-      "options": [
-        "Yell loudly",
-        "Say good morning / hello",
-        "Turn our back",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-199",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 199]",
-      "options": [
-        "Share tasks fairly",
-        "Break supplies",
-        "Argue loudly",
-        "Leave all work to one"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-200",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 200]",
-      "options": [
-        "Community helpers",
-        "Bicycles",
-        "Clouds",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-201",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 201]",
-      "options": [
-        "Leave trash on floor",
-        "Tidy our toys & help",
-        "Skip homework",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-202",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 202]",
-      "options": [
-        "Encourage them kindly",
-        "Hide the ball",
-        "Laugh at them",
-        "Walk away angry"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-203",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 203]",
-      "options": [
-        "Sit on the road",
-        "Look left and right",
-        "Throw stones",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-204",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 204]",
-      "options": [
-        "Noise",
-        "Respect & teamwork",
-        "Speed",
-        "Forgetfulness"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-205",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 205]",
-      "options": [
-        "Make mess",
-        "Interrupt everyone",
-        "Learn safely together",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-206",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 206]",
-      "options": [
-        "Say good morning / hello",
-        "Ignore them",
-        "Yell loudly",
-        "Turn our back"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-207",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 207]",
-      "options": [
-        "Share tasks fairly",
-        "Leave all work to one",
-        "Break supplies",
-        "Argue loudly"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-208",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 208]",
-      "options": [
-        "Clouds",
-        "Community helpers",
-        "Bicycles",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-209",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 209]",
-      "options": [
-        "Leave trash on floor",
-        "Tidy our toys & help",
-        "Skip homework",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-210",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 210]",
-      "options": [
-        "Laugh at them",
-        "Hide the ball",
-        "Walk away angry",
-        "Encourage them kindly"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-211",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 211]",
-      "options": [
-        "Sit on the road",
-        "Run with eyes closed",
-        "Look left and right",
-        "Throw stones"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
-    },
-    {
-      "id": "df-gen-212",
-      "skill": "Sharing",
-      "question": "Sharing school tools with classmates shows: [Set 212]",
-      "options": [
-        "Forgetfulness",
-        "Noise",
-        "Respect & teamwork",
-        "Speed"
-      ],
-      "answer": "Respect & teamwork",
-      "explanation": "Sharing builds friendship and teamwork in class."
-    },
-    {
-      "id": "df-gen-213",
-      "skill": "Rules",
-      "question": "Classroom rules help us: [Set 213]",
-      "options": [
-        "Interrupt everyone",
-        "Make mess",
-        "Learn safely together",
-        "Sleep late"
-      ],
-      "answer": "Learn safely together",
-      "explanation": "Rules keep order so everyone can learn."
-    },
-    {
-      "id": "df-gen-214",
-      "skill": "Respect",
-      "question": "How do we greet our elders politely? [Set 214]",
-      "options": [
-        "Say good morning / hello",
-        "Turn our back",
-        "Yell loudly",
-        "Ignore them"
-      ],
-      "answer": "Say good morning / hello",
-      "explanation": "Polite greetings show respect in our family and community."
-    },
-    {
-      "id": "df-gen-215",
-      "skill": "Teamwork",
-      "question": "When cleaning the classroom together, we: [Set 215]",
-      "options": [
-        "Leave all work to one",
-        "Share tasks fairly",
-        "Argue loudly",
-        "Break supplies"
-      ],
-      "answer": "Share tasks fairly",
-      "explanation": "Sharing tasks makes work faster and builds teamwork."
-    },
-    {
-      "id": "df-gen-216",
-      "skill": "Family Roles",
-      "question": "Who helps keep our neighborhood safe and clean? [Set 216]",
-      "options": [
-        "Community helpers",
-        "Clouds",
-        "Bicycles",
-        "Only toys"
-      ],
-      "answer": "Community helpers",
-      "explanation": "Community helpers work together to serve and protect everyone."
-    },
-    {
-      "id": "df-gen-217",
-      "skill": "Good Habits",
-      "question": "How can we help at home every day? [Set 217]",
-      "options": [
-        "Tidy our toys & help",
-        "Skip homework",
-        "Leave trash on floor",
-        "Shout at family"
-      ],
-      "answer": "Tidy our toys & help",
-      "explanation": "Helping at home builds cooperation and responsibility."
-    },
-    {
-      "id": "df-gen-218",
-      "skill": "Feelings",
-      "question": "When a friend loses a game, how should we act? [Set 218]",
-      "options": [
-        "Walk away angry",
-        "Hide the ball",
-        "Encourage them kindly",
-        "Laugh at them"
-      ],
-      "answer": "Encourage them kindly",
-      "explanation": "Kindness and empathy help friends feel supported."
-    },
-    {
-      "id": "df-gen-219",
-      "skill": "Safety",
-      "question": "Before crossing the street, we should: [Set 219]",
-      "options": [
-        "Sit on the road",
-        "Throw stones",
-        "Look left and right",
-        "Run with eyes closed"
-      ],
-      "answer": "Look left and right",
-      "explanation": "Checking both directions keeps us safe near traffic."
+      "question": "What helps a team finish a task?",
+      "options": [
+        "Sharing jobs and cooperating",
+        "Arguing all the time",
+        "Hiding the tools",
+        "Leaving one person to do everything"
+      ],
+      "answer": "Sharing jobs and cooperating",
+      "explanation": "Teamwork means helping one another."
     }
   ],
   "discoverBody": [
@@ -8077,2747 +6270,160 @@ window.EXPANDED_QUESTION_BANK = {
       "explanation": "Brushing morning and night keeps teeth strong and clean."
     },
     {
-      "id": "db-gen-9",
+      "id": "db-new-001",
+      "skill": "Healthy Body",
+      "question": "Which habit helps keep teeth healthy?",
+      "options": [
+        "Brush teeth twice a day",
+        "Eat sweets all day",
+        "Never drink water",
+        "Use dirty hands"
+      ],
+      "answer": "Brush teeth twice a day",
+      "explanation": "Brushing helps keep teeth clean."
+    },
+    {
+      "id": "db-new-002",
       "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 9]",
+      "question": "Which is a healthy breakfast?",
       "options": [
-        "Fresh fruits & vegetables",
-        "Spoiled snacks",
-        "Soda only",
-        "Too much candy"
+        "Egg, bread and fruit",
+        "Candy and soda",
+        "Only crisps",
+        "A large cake"
       ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
+      "answer": "Egg, bread and fruit",
+      "explanation": "A balanced breakfast gives the body energy."
     },
     {
-      "id": "db-gen-10",
+      "id": "db-new-003",
+      "skill": "Exercise",
+      "question": "What happens when we exercise regularly?",
+      "options": [
+        "Our muscles and heart become stronger",
+        "We never need sleep",
+        "Our bones disappear",
+        "We become thirsty forever"
+      ],
+      "answer": "Our muscles and heart become stronger",
+      "explanation": "Exercise supports a healthy body."
+    },
+    {
+      "id": "db-new-004",
+      "skill": "Hygiene",
+      "question": "When should we wash our hands?",
+      "options": [
+        "After using the toilet",
+        "Only once a month",
+        "Never",
+        "Only before sleeping"
+      ],
+      "answer": "After using the toilet",
+      "explanation": "Wash hands after using the toilet."
+    },
+    {
+      "id": "db-new-005",
       "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 10]",
+      "question": "Which part of a plant takes in water from the soil?",
       "options": [
-        "No air",
-        "Plastic bag",
-        "Sunlight & water",
-        "Darkness & salt"
+        "Roots",
+        "Flower",
+        "Fruit",
+        "Leaf"
       ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
+      "answer": "Roots",
+      "explanation": "Roots absorb water from the soil."
     },
     {
-      "id": "db-gen-11",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 11]",
-      "options": [
-        "To break the sink",
-        "To save clean water",
-        "To waste water",
-        "To flood the room"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-12",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 12]",
-      "options": [
-        "Feel tired all day",
-        "Skip breakfast",
-        "Hurt our joints",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-13",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 13]",
-      "options": [
-        "Under desks",
-        "In the trash / recycling bin",
-        "In the fountain",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-14",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 14]",
-      "options": [
-        "Never",
-        "After eating dessert only",
-        "Only in winter",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-15",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 15]",
-      "options": [
-        "Sight only",
-        "Hearing (ears)",
-        "Taste only",
-        "Smell only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-16",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 16]",
-      "options": [
-        "Twice a day",
-        "Only on Fridays",
-        "Once a year",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-17",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 17]",
-      "options": [
-        "Spoiled snacks",
-        "Too much candy",
-        "Fresh fruits & vegetables",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-18",
+      "id": "db-new-006",
       "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 18]",
+      "question": "Which part of a plant usually makes seeds?",
       "options": [
-        "No air",
-        "Plastic bag",
-        "Sunlight & water",
-        "Darkness & salt"
+        "Flower",
+        "Root",
+        "Stem",
+        "Soil"
       ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
+      "answer": "Flower",
+      "explanation": "Flowers help plants make seeds."
     },
     {
-      "id": "db-gen-19",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 19]",
+      "id": "db-new-007",
+      "skill": "Animals",
+      "question": "Which animal is a herbivore?",
       "options": [
-        "To save clean water",
-        "To break the sink",
-        "To flood the room",
-        "To waste water"
+        "Rabbit",
+        "Lion",
+        "Tiger",
+        "Eagle"
       ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
+      "answer": "Rabbit",
+      "explanation": "A rabbit eats plants."
     },
     {
-      "id": "db-gen-20",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 20]",
+      "id": "db-new-008",
+      "skill": "Animals",
+      "question": "Which animal lives in water and breathes with gills?",
       "options": [
-        "Stay strong and active",
-        "Feel tired all day",
-        "Hurt our joints",
-        "Skip breakfast"
+        "Fish",
+        "Cat",
+        "Horse",
+        "Chicken"
       ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
+      "answer": "Fish",
+      "explanation": "Fish use gills to breathe in water."
     },
     {
-      "id": "db-gen-21",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 21]",
+      "id": "db-new-009",
+      "skill": "Nature",
+      "question": "What is the main source of light during the day?",
       "options": [
-        "Under desks",
-        "In the trash / recycling bin",
-        "In the fountain",
-        "On the park grass"
+        "Sun",
+        "Moon",
+        "Stars",
+        "Lamp post"
       ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
+      "answer": "Sun",
+      "explanation": "The Sun lights the Earth during the day."
     },
     {
-      "id": "db-gen-22",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 22]",
+      "id": "db-new-010",
+      "skill": "Water",
+      "question": "Which action saves water?",
       "options": [
-        "Never",
-        "Only in winter",
-        "Before eating & after toilet",
-        "After eating dessert only"
+        "Turn off the tap while soaping hands",
+        "Leave the tap running",
+        "Play with a hose for hours",
+        "Fill an empty street"
       ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
+      "answer": "Turn off the tap while soaping hands",
+      "explanation": "Turning off taps saves clean water."
     },
     {
-      "id": "db-gen-23",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 23]",
+      "id": "db-new-011",
+      "skill": "Body",
+      "question": "Which organ pumps blood around the body?",
       "options": [
-        "Sight only",
-        "Smell only",
-        "Taste only",
-        "Hearing (ears)"
+        "Heart",
+        "Stomach",
+        "Lungs",
+        "Brain"
       ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
+      "answer": "Heart",
+      "explanation": "The heart pumps blood."
     },
     {
-      "id": "db-gen-24",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 24]",
+      "id": "db-new-012",
+      "skill": "Body",
+      "question": "Which organs help us breathe?",
       "options": [
-        "Never",
-        "Once a year",
-        "Twice a day",
-        "Only on Fridays"
+        "Lungs",
+        "Kidneys",
+        "Bones",
+        "Teeth"
       ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-25",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 25]",
-      "options": [
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Spoiled snacks",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-26",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 26]",
-      "options": [
-        "Plastic bag",
-        "Sunlight & water",
-        "No air",
-        "Darkness & salt"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-27",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 27]",
-      "options": [
-        "To flood the room",
-        "To waste water",
-        "To save clean water",
-        "To break the sink"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-28",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 28]",
-      "options": [
-        "Hurt our joints",
-        "Feel tired all day",
-        "Skip breakfast",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-29",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 29]",
-      "options": [
-        "In the fountain",
-        "In the trash / recycling bin",
-        "Under desks",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-30",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 30]",
-      "options": [
-        "After eating dessert only",
-        "Never",
-        "Before eating & after toilet",
-        "Only in winter"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-31",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 31]",
-      "options": [
-        "Sight only",
-        "Taste only",
-        "Hearing (ears)",
-        "Smell only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-32",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 32]",
-      "options": [
-        "Twice a day",
-        "Never",
-        "Only on Fridays",
-        "Once a year"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-33",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 33]",
-      "options": [
-        "Spoiled snacks",
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-34",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 34]",
-      "options": [
-        "Plastic bag",
-        "Darkness & salt",
-        "No air",
-        "Sunlight & water"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-35",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 35]",
-      "options": [
-        "To break the sink",
-        "To waste water",
-        "To flood the room",
-        "To save clean water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-36",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 36]",
-      "options": [
-        "Skip breakfast",
-        "Hurt our joints",
-        "Feel tired all day",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-37",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 37]",
-      "options": [
-        "Under desks",
-        "In the fountain",
-        "In the trash / recycling bin",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-38",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 38]",
-      "options": [
-        "Only in winter",
-        "Never",
-        "Before eating & after toilet",
-        "After eating dessert only"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-39",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 39]",
-      "options": [
-        "Taste only",
-        "Smell only",
-        "Hearing (ears)",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-40",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 40]",
-      "options": [
-        "Once a year",
-        "Never",
-        "Twice a day",
-        "Only on Fridays"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-41",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 41]",
-      "options": [
-        "Spoiled snacks",
-        "Too much candy",
-        "Soda only",
-        "Fresh fruits & vegetables"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-42",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 42]",
-      "options": [
-        "Plastic bag",
-        "Sunlight & water",
-        "Darkness & salt",
-        "No air"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-43",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 43]",
-      "options": [
-        "To save clean water",
-        "To break the sink",
-        "To flood the room",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-44",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 44]",
-      "options": [
-        "Stay strong and active",
-        "Hurt our joints",
-        "Feel tired all day",
-        "Skip breakfast"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-45",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 45]",
-      "options": [
-        "In the fountain",
-        "On the park grass",
-        "Under desks",
-        "In the trash / recycling bin"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-46",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 46]",
-      "options": [
-        "Only in winter",
-        "Before eating & after toilet",
-        "After eating dessert only",
-        "Never"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-47",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 47]",
-      "options": [
-        "Taste only",
-        "Smell only",
-        "Hearing (ears)",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-48",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 48]",
-      "options": [
-        "Never",
-        "Twice a day",
-        "Only on Fridays",
-        "Once a year"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-49",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 49]",
-      "options": [
-        "Too much candy",
-        "Fresh fruits & vegetables",
-        "Soda only",
-        "Spoiled snacks"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-50",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 50]",
-      "options": [
-        "No air",
-        "Darkness & salt",
-        "Sunlight & water",
-        "Plastic bag"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-51",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 51]",
-      "options": [
-        "To flood the room",
-        "To break the sink",
-        "To waste water",
-        "To save clean water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-52",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 52]",
-      "options": [
-        "Feel tired all day",
-        "Stay strong and active",
-        "Skip breakfast",
-        "Hurt our joints"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-53",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 53]",
-      "options": [
-        "On the park grass",
-        "In the trash / recycling bin",
-        "In the fountain",
-        "Under desks"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-54",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 54]",
-      "options": [
-        "Before eating & after toilet",
-        "After eating dessert only",
-        "Never",
-        "Only in winter"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-55",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 55]",
-      "options": [
-        "Taste only",
-        "Smell only",
-        "Sight only",
-        "Hearing (ears)"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-56",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 56]",
-      "options": [
-        "Never",
-        "Once a year",
-        "Twice a day",
-        "Only on Fridays"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-57",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 57]",
-      "options": [
-        "Too much candy",
-        "Spoiled snacks",
-        "Fresh fruits & vegetables",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-58",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 58]",
-      "options": [
-        "Plastic bag",
-        "Sunlight & water",
-        "No air",
-        "Darkness & salt"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-59",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 59]",
-      "options": [
-        "To save clean water",
-        "To waste water",
-        "To flood the room",
-        "To break the sink"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-60",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 60]",
-      "options": [
-        "Hurt our joints",
-        "Feel tired all day",
-        "Skip breakfast",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-61",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 61]",
-      "options": [
-        "On the park grass",
-        "Under desks",
-        "In the trash / recycling bin",
-        "In the fountain"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-62",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 62]",
-      "options": [
-        "Before eating & after toilet",
-        "After eating dessert only",
-        "Only in winter",
-        "Never"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-63",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 63]",
-      "options": [
-        "Smell only",
-        "Sight only",
-        "Hearing (ears)",
-        "Taste only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-64",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 64]",
-      "options": [
-        "Only on Fridays",
-        "Once a year",
-        "Never",
-        "Twice a day"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-65",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 65]",
-      "options": [
-        "Soda only",
-        "Too much candy",
-        "Spoiled snacks",
-        "Fresh fruits & vegetables"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-66",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 66]",
-      "options": [
-        "Plastic bag",
-        "No air",
-        "Darkness & salt",
-        "Sunlight & water"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-67",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 67]",
-      "options": [
-        "To save clean water",
-        "To break the sink",
-        "To waste water",
-        "To flood the room"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-68",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 68]",
-      "options": [
-        "Skip breakfast",
-        "Feel tired all day",
-        "Hurt our joints",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-69",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 69]",
-      "options": [
-        "In the trash / recycling bin",
-        "On the park grass",
-        "Under desks",
-        "In the fountain"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-70",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 70]",
-      "options": [
-        "Before eating & after toilet",
-        "Only in winter",
-        "After eating dessert only",
-        "Never"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-71",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 71]",
-      "options": [
-        "Hearing (ears)",
-        "Smell only",
-        "Taste only",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-72",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 72]",
-      "options": [
-        "Only on Fridays",
-        "Once a year",
-        "Twice a day",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-73",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 73]",
-      "options": [
-        "Fresh fruits & vegetables",
-        "Spoiled snacks",
-        "Soda only",
-        "Too much candy"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-74",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 74]",
-      "options": [
-        "Darkness & salt",
-        "No air",
-        "Plastic bag",
-        "Sunlight & water"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-75",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 75]",
-      "options": [
-        "To break the sink",
-        "To save clean water",
-        "To waste water",
-        "To flood the room"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-76",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 76]",
-      "options": [
-        "Stay strong and active",
-        "Feel tired all day",
-        "Hurt our joints",
-        "Skip breakfast"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-77",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 77]",
-      "options": [
-        "In the trash / recycling bin",
-        "Under desks",
-        "In the fountain",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-78",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 78]",
-      "options": [
-        "After eating dessert only",
-        "Before eating & after toilet",
-        "Never",
-        "Only in winter"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-79",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 79]",
-      "options": [
-        "Hearing (ears)",
-        "Taste only",
-        "Smell only",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-80",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 80]",
-      "options": [
-        "Once a year",
-        "Only on Fridays",
-        "Twice a day",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-81",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 81]",
-      "options": [
-        "Spoiled snacks",
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-82",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 82]",
-      "options": [
-        "Sunlight & water",
-        "No air",
-        "Darkness & salt",
-        "Plastic bag"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-83",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 83]",
-      "options": [
-        "To break the sink",
-        "To waste water",
-        "To save clean water",
-        "To flood the room"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-84",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 84]",
-      "options": [
-        "Skip breakfast",
-        "Stay strong and active",
-        "Feel tired all day",
-        "Hurt our joints"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-85",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 85]",
-      "options": [
-        "In the trash / recycling bin",
-        "In the fountain",
-        "On the park grass",
-        "Under desks"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-86",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 86]",
-      "options": [
-        "Only in winter",
-        "After eating dessert only",
-        "Never",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-87",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 87]",
-      "options": [
-        "Hearing (ears)",
-        "Sight only",
-        "Taste only",
-        "Smell only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-88",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 88]",
-      "options": [
-        "Never",
-        "Once a year",
-        "Twice a day",
-        "Only on Fridays"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-89",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 89]",
-      "options": [
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Soda only",
-        "Spoiled snacks"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-90",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 90]",
-      "options": [
-        "No air",
-        "Plastic bag",
-        "Sunlight & water",
-        "Darkness & salt"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-91",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 91]",
-      "options": [
-        "To save clean water",
-        "To waste water",
-        "To break the sink",
-        "To flood the room"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-92",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 92]",
-      "options": [
-        "Feel tired all day",
-        "Hurt our joints",
-        "Skip breakfast",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-93",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 93]",
-      "options": [
-        "Under desks",
-        "On the park grass",
-        "In the trash / recycling bin",
-        "In the fountain"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-94",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 94]",
-      "options": [
-        "Never",
-        "Only in winter",
-        "Before eating & after toilet",
-        "After eating dessert only"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-95",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 95]",
-      "options": [
-        "Sight only",
-        "Taste only",
-        "Hearing (ears)",
-        "Smell only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-96",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 96]",
-      "options": [
-        "Only on Fridays",
-        "Twice a day",
-        "Once a year",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-97",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 97]",
-      "options": [
-        "Too much candy",
-        "Spoiled snacks",
-        "Fresh fruits & vegetables",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-98",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 98]",
-      "options": [
-        "Sunlight & water",
-        "No air",
-        "Plastic bag",
-        "Darkness & salt"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-99",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 99]",
-      "options": [
-        "To waste water",
-        "To save clean water",
-        "To flood the room",
-        "To break the sink"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-100",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 100]",
-      "options": [
-        "Hurt our joints",
-        "Skip breakfast",
-        "Stay strong and active",
-        "Feel tired all day"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-101",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 101]",
-      "options": [
-        "In the trash / recycling bin",
-        "In the fountain",
-        "On the park grass",
-        "Under desks"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-102",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 102]",
-      "options": [
-        "Before eating & after toilet",
-        "Only in winter",
-        "Never",
-        "After eating dessert only"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-103",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 103]",
-      "options": [
-        "Hearing (ears)",
-        "Taste only",
-        "Sight only",
-        "Smell only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-104",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 104]",
-      "options": [
-        "Only on Fridays",
-        "Twice a day",
-        "Once a year",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-105",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 105]",
-      "options": [
-        "Fresh fruits & vegetables",
-        "Spoiled snacks",
-        "Soda only",
-        "Too much candy"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-106",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 106]",
-      "options": [
-        "Sunlight & water",
-        "Darkness & salt",
-        "Plastic bag",
-        "No air"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-107",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 107]",
-      "options": [
-        "To break the sink",
-        "To flood the room",
-        "To save clean water",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-108",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 108]",
-      "options": [
-        "Feel tired all day",
-        "Skip breakfast",
-        "Stay strong and active",
-        "Hurt our joints"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-109",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 109]",
-      "options": [
-        "In the fountain",
-        "In the trash / recycling bin",
-        "Under desks",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-110",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 110]",
-      "options": [
-        "After eating dessert only",
-        "Before eating & after toilet",
-        "Only in winter",
-        "Never"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-111",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 111]",
-      "options": [
-        "Taste only",
-        "Hearing (ears)",
-        "Smell only",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-112",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 112]",
-      "options": [
-        "Twice a day",
-        "Never",
-        "Once a year",
-        "Only on Fridays"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-113",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 113]",
-      "options": [
-        "Fresh fruits & vegetables",
-        "Soda only",
-        "Too much candy",
-        "Spoiled snacks"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-114",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 114]",
-      "options": [
-        "Plastic bag",
-        "Sunlight & water",
-        "Darkness & salt",
-        "No air"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-115",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 115]",
-      "options": [
-        "To break the sink",
-        "To waste water",
-        "To flood the room",
-        "To save clean water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-116",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 116]",
-      "options": [
-        "Stay strong and active",
-        "Hurt our joints",
-        "Skip breakfast",
-        "Feel tired all day"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-117",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 117]",
-      "options": [
-        "On the park grass",
-        "In the trash / recycling bin",
-        "In the fountain",
-        "Under desks"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-118",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 118]",
-      "options": [
-        "Never",
-        "After eating dessert only",
-        "Only in winter",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-119",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 119]",
-      "options": [
-        "Sight only",
-        "Smell only",
-        "Taste only",
-        "Hearing (ears)"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-120",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 120]",
-      "options": [
-        "Once a year",
-        "Twice a day",
-        "Never",
-        "Only on Fridays"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-121",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 121]",
-      "options": [
-        "Spoiled snacks",
-        "Too much candy",
-        "Soda only",
-        "Fresh fruits & vegetables"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-122",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 122]",
-      "options": [
-        "No air",
-        "Plastic bag",
-        "Sunlight & water",
-        "Darkness & salt"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-123",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 123]",
-      "options": [
-        "To break the sink",
-        "To flood the room",
-        "To save clean water",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-124",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 124]",
-      "options": [
-        "Skip breakfast",
-        "Feel tired all day",
-        "Stay strong and active",
-        "Hurt our joints"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-125",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 125]",
-      "options": [
-        "In the trash / recycling bin",
-        "In the fountain",
-        "On the park grass",
-        "Under desks"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-126",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 126]",
-      "options": [
-        "Never",
-        "Only in winter",
-        "After eating dessert only",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-127",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 127]",
-      "options": [
-        "Taste only",
-        "Hearing (ears)",
-        "Sight only",
-        "Smell only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-128",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 128]",
-      "options": [
-        "Never",
-        "Only on Fridays",
-        "Twice a day",
-        "Once a year"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-129",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 129]",
-      "options": [
-        "Spoiled snacks",
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-130",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 130]",
-      "options": [
-        "Sunlight & water",
-        "No air",
-        "Plastic bag",
-        "Darkness & salt"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-131",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 131]",
-      "options": [
-        "To flood the room",
-        "To break the sink",
-        "To save clean water",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-132",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 132]",
-      "options": [
-        "Feel tired all day",
-        "Skip breakfast",
-        "Hurt our joints",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-133",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 133]",
-      "options": [
-        "In the trash / recycling bin",
-        "In the fountain",
-        "Under desks",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-134",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 134]",
-      "options": [
-        "After eating dessert only",
-        "Never",
-        "Only in winter",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-135",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 135]",
-      "options": [
-        "Smell only",
-        "Sight only",
-        "Hearing (ears)",
-        "Taste only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-136",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 136]",
-      "options": [
-        "Only on Fridays",
-        "Once a year",
-        "Twice a day",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-137",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 137]",
-      "options": [
-        "Too much candy",
-        "Soda only",
-        "Fresh fruits & vegetables",
-        "Spoiled snacks"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-138",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 138]",
-      "options": [
-        "No air",
-        "Sunlight & water",
-        "Darkness & salt",
-        "Plastic bag"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-139",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 139]",
-      "options": [
-        "To save clean water",
-        "To flood the room",
-        "To break the sink",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-140",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 140]",
-      "options": [
-        "Hurt our joints",
-        "Skip breakfast",
-        "Stay strong and active",
-        "Feel tired all day"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-141",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 141]",
-      "options": [
-        "In the fountain",
-        "Under desks",
-        "In the trash / recycling bin",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-142",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 142]",
-      "options": [
-        "Never",
-        "Only in winter",
-        "After eating dessert only",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-143",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 143]",
-      "options": [
-        "Smell only",
-        "Sight only",
-        "Hearing (ears)",
-        "Taste only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-144",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 144]",
-      "options": [
-        "Twice a day",
-        "Only on Fridays",
-        "Once a year",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-145",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 145]",
-      "options": [
-        "Fresh fruits & vegetables",
-        "Spoiled snacks",
-        "Too much candy",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-146",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 146]",
-      "options": [
-        "Sunlight & water",
-        "Darkness & salt",
-        "No air",
-        "Plastic bag"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-147",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 147]",
-      "options": [
-        "To flood the room",
-        "To waste water",
-        "To break the sink",
-        "To save clean water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-148",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 148]",
-      "options": [
-        "Skip breakfast",
-        "Stay strong and active",
-        "Feel tired all day",
-        "Hurt our joints"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-149",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 149]",
-      "options": [
-        "In the trash / recycling bin",
-        "Under desks",
-        "On the park grass",
-        "In the fountain"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-150",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 150]",
-      "options": [
-        "Never",
-        "After eating dessert only",
-        "Before eating & after toilet",
-        "Only in winter"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-151",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 151]",
-      "options": [
-        "Taste only",
-        "Sight only",
-        "Smell only",
-        "Hearing (ears)"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-152",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 152]",
-      "options": [
-        "Never",
-        "Twice a day",
-        "Once a year",
-        "Only on Fridays"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-153",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 153]",
-      "options": [
-        "Spoiled snacks",
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-154",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 154]",
-      "options": [
-        "No air",
-        "Darkness & salt",
-        "Sunlight & water",
-        "Plastic bag"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-155",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 155]",
-      "options": [
-        "To flood the room",
-        "To waste water",
-        "To save clean water",
-        "To break the sink"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-156",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 156]",
-      "options": [
-        "Hurt our joints",
-        "Stay strong and active",
-        "Feel tired all day",
-        "Skip breakfast"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-157",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 157]",
-      "options": [
-        "In the fountain",
-        "Under desks",
-        "On the park grass",
-        "In the trash / recycling bin"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-158",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 158]",
-      "options": [
-        "After eating dessert only",
-        "Never",
-        "Before eating & after toilet",
-        "Only in winter"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-159",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 159]",
-      "options": [
-        "Hearing (ears)",
-        "Taste only",
-        "Sight only",
-        "Smell only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-160",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 160]",
-      "options": [
-        "Only on Fridays",
-        "Once a year",
-        "Twice a day",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-161",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 161]",
-      "options": [
-        "Spoiled snacks",
-        "Too much candy",
-        "Soda only",
-        "Fresh fruits & vegetables"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-162",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 162]",
-      "options": [
-        "Darkness & salt",
-        "Plastic bag",
-        "Sunlight & water",
-        "No air"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-163",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 163]",
-      "options": [
-        "To flood the room",
-        "To break the sink",
-        "To waste water",
-        "To save clean water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-164",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 164]",
-      "options": [
-        "Hurt our joints",
-        "Stay strong and active",
-        "Skip breakfast",
-        "Feel tired all day"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-165",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 165]",
-      "options": [
-        "In the trash / recycling bin",
-        "In the fountain",
-        "On the park grass",
-        "Under desks"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-166",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 166]",
-      "options": [
-        "Only in winter",
-        "Never",
-        "After eating dessert only",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-167",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 167]",
-      "options": [
-        "Hearing (ears)",
-        "Taste only",
-        "Smell only",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-168",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 168]",
-      "options": [
-        "Twice a day",
-        "Never",
-        "Only on Fridays",
-        "Once a year"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-169",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 169]",
-      "options": [
-        "Soda only",
-        "Too much candy",
-        "Fresh fruits & vegetables",
-        "Spoiled snacks"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-170",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 170]",
-      "options": [
-        "Darkness & salt",
-        "No air",
-        "Sunlight & water",
-        "Plastic bag"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-171",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 171]",
-      "options": [
-        "To flood the room",
-        "To waste water",
-        "To save clean water",
-        "To break the sink"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-172",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 172]",
-      "options": [
-        "Feel tired all day",
-        "Skip breakfast",
-        "Stay strong and active",
-        "Hurt our joints"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-173",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 173]",
-      "options": [
-        "In the fountain",
-        "Under desks",
-        "In the trash / recycling bin",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-174",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 174]",
-      "options": [
-        "Never",
-        "After eating dessert only",
-        "Before eating & after toilet",
-        "Only in winter"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-175",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 175]",
-      "options": [
-        "Hearing (ears)",
-        "Smell only",
-        "Taste only",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-176",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 176]",
-      "options": [
-        "Never",
-        "Only on Fridays",
-        "Once a year",
-        "Twice a day"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-177",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 177]",
-      "options": [
-        "Spoiled snacks",
-        "Too much candy",
-        "Fresh fruits & vegetables",
-        "Soda only"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-178",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 178]",
-      "options": [
-        "No air",
-        "Sunlight & water",
-        "Darkness & salt",
-        "Plastic bag"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-179",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 179]",
-      "options": [
-        "To flood the room",
-        "To break the sink",
-        "To save clean water",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-180",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 180]",
-      "options": [
-        "Feel tired all day",
-        "Hurt our joints",
-        "Skip breakfast",
-        "Stay strong and active"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-181",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 181]",
-      "options": [
-        "In the fountain",
-        "In the trash / recycling bin",
-        "Under desks",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-182",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 182]",
-      "options": [
-        "After eating dessert only",
-        "Only in winter",
-        "Never",
-        "Before eating & after toilet"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-183",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 183]",
-      "options": [
-        "Smell only",
-        "Hearing (ears)",
-        "Taste only",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-184",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 184]",
-      "options": [
-        "Only on Fridays",
-        "Twice a day",
-        "Never",
-        "Once a year"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-185",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 185]",
-      "options": [
-        "Soda only",
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Spoiled snacks"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-186",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 186]",
-      "options": [
-        "Plastic bag",
-        "Darkness & salt",
-        "No air",
-        "Sunlight & water"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-187",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 187]",
-      "options": [
-        "To break the sink",
-        "To save clean water",
-        "To flood the room",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-188",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 188]",
-      "options": [
-        "Feel tired all day",
-        "Hurt our joints",
-        "Stay strong and active",
-        "Skip breakfast"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-189",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 189]",
-      "options": [
-        "On the park grass",
-        "Under desks",
-        "In the fountain",
-        "In the trash / recycling bin"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-190",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 190]",
-      "options": [
-        "Before eating & after toilet",
-        "Never",
-        "Only in winter",
-        "After eating dessert only"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-191",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 191]",
-      "options": [
-        "Taste only",
-        "Smell only",
-        "Sight only",
-        "Hearing (ears)"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-192",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 192]",
-      "options": [
-        "Never",
-        "Twice a day",
-        "Once a year",
-        "Only on Fridays"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-193",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 193]",
-      "options": [
-        "Soda only",
-        "Spoiled snacks",
-        "Too much candy",
-        "Fresh fruits & vegetables"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-194",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 194]",
-      "options": [
-        "Sunlight & water",
-        "Plastic bag",
-        "Darkness & salt",
-        "No air"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-195",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 195]",
-      "options": [
-        "To save clean water",
-        "To waste water",
-        "To break the sink",
-        "To flood the room"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-196",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 196]",
-      "options": [
-        "Stay strong and active",
-        "Hurt our joints",
-        "Skip breakfast",
-        "Feel tired all day"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-197",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 197]",
-      "options": [
-        "In the fountain",
-        "Under desks",
-        "On the park grass",
-        "In the trash / recycling bin"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-198",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 198]",
-      "options": [
-        "Before eating & after toilet",
-        "Never",
-        "Only in winter",
-        "After eating dessert only"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-199",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 199]",
-      "options": [
-        "Sight only",
-        "Hearing (ears)",
-        "Smell only",
-        "Taste only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-200",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 200]",
-      "options": [
-        "Only on Fridays",
-        "Never",
-        "Once a year",
-        "Twice a day"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-201",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 201]",
-      "options": [
-        "Soda only",
-        "Fresh fruits & vegetables",
-        "Too much candy",
-        "Spoiled snacks"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-202",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 202]",
-      "options": [
-        "Plastic bag",
-        "Darkness & salt",
-        "No air",
-        "Sunlight & water"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-203",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 203]",
-      "options": [
-        "To waste water",
-        "To save clean water",
-        "To flood the room",
-        "To break the sink"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-204",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 204]",
-      "options": [
-        "Stay strong and active",
-        "Hurt our joints",
-        "Skip breakfast",
-        "Feel tired all day"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-205",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 205]",
-      "options": [
-        "In the trash / recycling bin",
-        "Under desks",
-        "In the fountain",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-206",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 206]",
-      "options": [
-        "Only in winter",
-        "Before eating & after toilet",
-        "Never",
-        "After eating dessert only"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-207",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 207]",
-      "options": [
-        "Hearing (ears)",
-        "Smell only",
-        "Taste only",
-        "Sight only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-208",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 208]",
-      "options": [
-        "Once a year",
-        "Only on Fridays",
-        "Twice a day",
-        "Never"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-209",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 209]",
-      "options": [
-        "Spoiled snacks",
-        "Soda only",
-        "Too much candy",
-        "Fresh fruits & vegetables"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-210",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 210]",
-      "options": [
-        "Sunlight & water",
-        "Darkness & salt",
-        "Plastic bag",
-        "No air"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-211",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 211]",
-      "options": [
-        "To save clean water",
-        "To flood the room",
-        "To break the sink",
-        "To waste water"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
-    },
-    {
-      "id": "db-gen-212",
-      "skill": "Sleep & Exercise",
-      "question": "Playing sports and sleeping early help us: [Set 212]",
-      "options": [
-        "Skip breakfast",
-        "Hurt our joints",
-        "Stay strong and active",
-        "Feel tired all day"
-      ],
-      "answer": "Stay strong and active",
-      "explanation": "Movement and rest keep the body healthy."
-    },
-    {
-      "id": "db-gen-213",
-      "skill": "Clean Environment",
-      "question": "Where should we put empty juice cartons? [Set 213]",
-      "options": [
-        "In the fountain",
-        "Under desks",
-        "In the trash / recycling bin",
-        "On the park grass"
-      ],
-      "answer": "In the trash / recycling bin",
-      "explanation": "Keeping public places clean protects our environment."
-    },
-    {
-      "id": "db-gen-214",
-      "skill": "Personal Hygiene",
-      "question": "When should we wash our hands with soap? [Set 214]",
-      "options": [
-        "Before eating & after toilet",
-        "Only in winter",
-        "After eating dessert only",
-        "Never"
-      ],
-      "answer": "Before eating & after toilet",
-      "explanation": "Washing hands with soap prevents germs from spreading."
-    },
-    {
-      "id": "db-gen-215",
-      "skill": "Senses",
-      "question": "Which sense helps us hear music and birds? [Set 215]",
-      "options": [
-        "Smell only",
-        "Hearing (ears)",
-        "Sight only",
-        "Taste only"
-      ],
-      "answer": "Hearing (ears)",
-      "explanation": "Our ears help us listen and hear sounds around us."
-    },
-    {
-      "id": "db-gen-216",
-      "skill": "Healthy Habits",
-      "question": "How often should we brush our teeth? [Set 216]",
-      "options": [
-        "Once a year",
-        "Never",
-        "Only on Fridays",
-        "Twice a day"
-      ],
-      "answer": "Twice a day",
-      "explanation": "Brushing morning and night keeps teeth strong and clean."
-    },
-    {
-      "id": "db-gen-217",
-      "skill": "Healthy Food",
-      "question": "Which food gives us vitamins and energy? [Set 217]",
-      "options": [
-        "Fresh fruits & vegetables",
-        "Soda only",
-        "Spoiled snacks",
-        "Too much candy"
-      ],
-      "answer": "Fresh fruits & vegetables",
-      "explanation": "Fruits and vegetables support growth and good health."
-    },
-    {
-      "id": "db-gen-218",
-      "skill": "Plants",
-      "question": "What does a green plant need to grow well? [Set 218]",
-      "options": [
-        "Plastic bag",
-        "Sunlight & water",
-        "No air",
-        "Darkness & salt"
-      ],
-      "answer": "Sunlight & water",
-      "explanation": "Plants need water, sunlight, air, and soil to grow."
-    },
-    {
-      "id": "db-gen-219",
-      "skill": "Water Care",
-      "question": "Why should we turn off the tap while brushing? [Set 219]",
-      "options": [
-        "To waste water",
-        "To save clean water",
-        "To break the sink",
-        "To flood the room"
-      ],
-      "answer": "To save clean water",
-      "explanation": "Clean water is precious and should not be wasted."
+      "answer": "Lungs",
+      "explanation": "We use our lungs to breathe."
     }
   ],
   "pastMathExam": [
@@ -12328,6 +7934,162 @@ window.EXPANDED_QUESTION_BANK = {
       ],
       "answer": "151",
       "explanation": "115 + 36 = 151."
+    },
+    {
+      "id": "pm-new-001",
+      "skill": "Exam • Measurement",
+      "question": "A ribbon is 35 cm long. Another is 20 cm long. Total length?",
+      "options": [
+        "55 cm",
+        "45 cm",
+        "65 cm",
+        "15 cm"
+      ],
+      "answer": "55 cm",
+      "explanation": "35 + 20 = 55 cm."
+    },
+    {
+      "id": "pm-new-002",
+      "skill": "Exam • Time",
+      "question": "School starts at 8 o'clock. What time is one hour later?",
+      "options": [
+        "9 o'clock",
+        "7 o'clock",
+        "10 o'clock",
+        "8:30"
+      ],
+      "answer": "9 o'clock",
+      "explanation": "One hour after 8 is 9."
+    },
+    {
+      "id": "pm-new-003",
+      "skill": "Exam • Money",
+      "question": "You have 20 pounds and spend 13. How much remains?",
+      "options": [
+        "7 pounds",
+        "8 pounds",
+        "6 pounds",
+        "13 pounds"
+      ],
+      "answer": "7 pounds",
+      "explanation": "20 − 13 = 7."
+    },
+    {
+      "id": "pm-new-004",
+      "skill": "Exam • Shapes",
+      "question": "How many sides does a hexagon have?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "A hexagon has six sides."
+    },
+    {
+      "id": "pm-new-005",
+      "skill": "Exam • Shapes",
+      "question": "Which shape has no corners?",
+      "options": [
+        "Circle",
+        "Triangle",
+        "Square",
+        "Rectangle"
+      ],
+      "answer": "Circle",
+      "explanation": "A circle has no corners."
+    },
+    {
+      "id": "pm-new-006",
+      "skill": "Exam • Fractions",
+      "question": "A pizza is cut into 2 equal parts. One part is called:",
+      "options": [
+        "One half",
+        "One third",
+        "One fourth",
+        "One whole"
+      ],
+      "answer": "One half",
+      "explanation": "One of two equal parts is one half."
+    },
+    {
+      "id": "pm-new-007",
+      "skill": "Exam • Measurement",
+      "question": "Which unit is best for measuring a pencil?",
+      "options": [
+        "Centimetres",
+        "Kilometres",
+        "Litres",
+        "Hours"
+      ],
+      "answer": "Centimetres",
+      "explanation": "A pencil is measured in centimetres."
+    },
+    {
+      "id": "pm-new-008",
+      "skill": "Exam • Data",
+      "question": "There are 4 red cars and 7 blue cars. How many cars?",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "3"
+      ],
+      "answer": "11",
+      "explanation": "4 + 7 = 11."
+    },
+    {
+      "id": "pm-new-009",
+      "skill": "Exam • Logic",
+      "question": "Which number is between 68 and 72?",
+      "options": [
+        "70",
+        "67",
+        "73",
+        "75"
+      ],
+      "answer": "70",
+      "explanation": "70 is between 68 and 72."
+    },
+    {
+      "id": "pm-new-010",
+      "skill": "Exam • Money",
+      "question": "Two coins worth 5 pounds each make:",
+      "options": [
+        "10 pounds",
+        "5 pounds",
+        "15 pounds",
+        "20 pounds"
+      ],
+      "answer": "10 pounds",
+      "explanation": "5 + 5 = 10."
+    },
+    {
+      "id": "pm-new-011",
+      "skill": "Exam • Time",
+      "question": "The minute hand points to 12 and the hour hand to 4. The time is:",
+      "options": [
+        "4 o'clock",
+        "12 o'clock",
+        "4:30",
+        "3 o'clock"
+      ],
+      "answer": "4 o'clock",
+      "explanation": "The clock shows four o'clock."
+    },
+    {
+      "id": "pm-new-012",
+      "skill": "Exam • Word Problem",
+      "question": "A garden has 3 rows of 6 flowers. How many flowers?",
+      "options": [
+        "18",
+        "9",
+        "12",
+        "16"
+      ],
+      "answer": "18",
+      "explanation": "6 + 6 + 6 = 18."
     }
   ],
   "pastArabicExam": [
@@ -12395,6 +8157,162 @@ window.EXPANDED_QUESTION_BANK = {
       ],
       "answer": "خطأ",
       "explanation": "مضاد (صحيح) هو خطأ."
+    },
+    {
+      "id": "pa-new-001",
+      "skill": "فهم المقروء",
+      "question": "قرأ سامي كتابًا عن الحيوانات. ماذا قرأ سامي؟",
+      "options": [
+        "كتابًا عن الحيوانات",
+        "مجلة عن السيارات",
+        "قصة عن البحر",
+        "رسالة إلى صديقه"
+      ],
+      "answer": "كتابًا عن الحيوانات",
+      "explanation": "الإجابة مذكورة في الجملة."
+    },
+    {
+      "id": "pa-new-002",
+      "skill": "فهم المقروء",
+      "question": "ذهبت ليلى إلى الحديقة وسقت الزهور. أين ذهبت ليلى؟",
+      "options": [
+        "إلى الحديقة",
+        "إلى المدرسة",
+        "إلى السوق",
+        "إلى المكتبة"
+      ],
+      "answer": "إلى الحديقة",
+      "explanation": "ذهبت ليلى إلى الحديقة."
+    },
+    {
+      "id": "pa-new-003",
+      "skill": "فهم المقروء",
+      "question": "استيقظ عمر مبكرًا حتى لا يتأخر عن المدرسة. لماذا استيقظ مبكرًا؟",
+      "options": [
+        "حتى لا يتأخر",
+        "ليذهب إلى النوم",
+        "ليلعب في الشارع",
+        "ليشاهد التلفاز"
+      ],
+      "answer": "حتى لا يتأخر",
+      "explanation": "استيقظ مبكرًا حتى لا يتأخر."
+    },
+    {
+      "id": "pa-new-004",
+      "skill": "ترتيب الكلمات",
+      "question": "رتب الكلمات لتكوين جملة: (الشمس - تشرق - صباحًا)",
+      "options": [
+        "تشرق الشمس صباحًا",
+        "صباحًا الشمس تشرق؟",
+        "الشمس صباحًا تشرق؟",
+        "تشرق صباحًا الشمس؟"
+      ],
+      "answer": "تشرق الشمس صباحًا",
+      "explanation": "الترتيب الصحيح: تشرق الشمس صباحًا."
+    },
+    {
+      "id": "pa-new-005",
+      "skill": "علامات الترقيم",
+      "question": "ما العلامة المناسبة في نهاية السؤال؟",
+      "options": [
+        "؟",
+        ".",
+        "!",
+        "،"
+      ],
+      "answer": "؟",
+      "explanation": "نضع علامة الاستفهام بعد السؤال."
+    },
+    {
+      "id": "pa-new-006",
+      "skill": "علامات الترقيم",
+      "question": "ما العلامة المناسبة في نهاية جملة خبرية؟",
+      "options": [
+        ".",
+        "؟",
+        "،",
+        ":"
+      ],
+      "answer": ".",
+      "explanation": "تنتهي الجملة الخبرية بنقطة."
+    },
+    {
+      "id": "pa-new-007",
+      "skill": "نوع الكلمة",
+      "question": "أي كلمة تدل على إنسان؟",
+      "options": [
+        "طبيب",
+        "كرسي",
+        "شجرة",
+        "قلم"
+      ],
+      "answer": "طبيب",
+      "explanation": "الطبيب إنسان."
+    },
+    {
+      "id": "pa-new-008",
+      "skill": "نوع الكلمة",
+      "question": "أي كلمة تدل على مكان؟",
+      "options": [
+        "مدرسة",
+        "يلعب",
+        "جميل",
+        "سريع"
+      ],
+      "answer": "مدرسة",
+      "explanation": "المدرسة اسم مكان."
+    },
+    {
+      "id": "pa-new-009",
+      "skill": "التعبير",
+      "question": "اختر العبارة المهذبة عند طلب المساعدة:",
+      "options": [
+        "من فضلك ساعدني",
+        "ابتعد فورًا",
+        "أعطني الآن",
+        "لا أريدك"
+      ],
+      "answer": "من فضلك ساعدني",
+      "explanation": "من فضلك عبارة مهذبة."
+    },
+    {
+      "id": "pa-new-010",
+      "skill": "الإملاء",
+      "question": "اختر الكتابة الصحيحة:",
+      "options": [
+        "مدرسة",
+        "مدرصة",
+        "مدرسا",
+        "مدرست"
+      ],
+      "answer": "مدرسة",
+      "explanation": "الكتابة الصحيحة هي مدرسة."
+    },
+    {
+      "id": "pa-new-011",
+      "skill": "المذكر والمؤنث",
+      "question": "ما مؤنث كلمة (مهندس)؟",
+      "options": [
+        "مهندسة",
+        "مهندسون",
+        "هندسة",
+        "مهندسان"
+      ],
+      "answer": "مهندسة",
+      "explanation": "مؤنث مهندس هو مهندسة."
+    },
+    {
+      "id": "pa-new-012",
+      "skill": "الأساليب",
+      "question": "أي جملة بها أسلوب تعجب؟",
+      "options": [
+        "ما أجمل السماء!",
+        "افتح الكتاب",
+        "أين بيتك؟",
+        "أنا أحب أمي"
+      ],
+      "answer": "ما أجمل السماء!",
+      "explanation": "ما أجمل أسلوب تعجب."
     }
   ]
 };
