@@ -59,21 +59,33 @@
     // Addition/subtraction with and without regrouping, plus short word problems.
     for (let i = 0; i < 120; i++) {
       const a = 120 + ((i * 29 + 67) % 780);
-      const b = 10 + ((i * 17 + 23) % Math.min(300, a - 1));
+      const maxB = Math.max(10, Math.min(250, 999 - a));
+      const b = 10 + ((i * 17 + 23) % Math.max(1, maxB - 9));
       const isAdd = i % 2 === 0;
       const answer = isAdd ? a + b : a - b;
       const wrong = isAdd
         ? [answer + 10, answer - 10, answer + 1]
         : [answer + 10, Math.max(0, answer - 10), answer + b];
-      const story = i % 4 === 0;
-      const question = story
-        ? (isAdd
+      const style = i % 6;
+      let question;
+      if (style === 0) {
+        question = isAdd
           ? 'A library has ' + a + ' storybooks and receives ' + b + ' more. How many storybooks are there now?'
-          : 'There are ' + a + ' stickers. ' + b + ' are given away. How many stickers remain?')
-        : (i % 3 === 0
-          ? 'Find the missing number: ' + a + ' ' + (isAdd ? '+' : '−') + ' ' + b + ' = ?'
-          : 'Calculate: ' + a + (isAdd ? ' + ' : ' − ') + b + ' = ?');
-      add('addSub', story ? 'Word Problems' : (isAdd ? 'Addition' : 'Subtraction'), question, answer, wrong,
+          : 'There are ' + a + ' stickers. ' + b + ' are given away. How many stickers remain?';
+      } else if (style === 1) {
+        question = isAdd ? 'Add ' + b + ' to ' + a + '.' : 'Take away ' + b + ' from ' + a + '.';
+      } else if (style === 2) {
+        question = isAdd ? 'What is the sum of ' + a + ' and ' + b + '?' : 'What is the difference between ' + a + ' and ' + b + '?';
+      } else if (style === 3) {
+        question = 'Complete the calculation: ' + a + (isAdd ? ' + ' : ' − ') + b + ' = ?';
+      } else if (style === 4) {
+        question = isAdd
+          ? 'A shop had ' + a + ' pencils and received ' + b + ' more. How many pencils does it have?'
+          : 'A bus had ' + a + ' passengers. ' + b + ' got off. How many passengers are still on the bus?';
+      } else {
+        question = 'Choose the correct result of ' + a + (isAdd ? ' plus ' : ' minus ') + b + '.';
+      }
+      add('addSub', (style === 0 || style === 4) ? 'Word Problems' : (isAdd ? 'Addition' : 'Subtraction'), question, answer, wrong,
         'The answer is ' + answer + '.');
     }
 
@@ -133,7 +145,7 @@
       ['مفرد كلمة «أشجار» هو...','شجرة',['شجرتان','شجرات','أشجار'],'مفرد أشجار هو شجرة.']
     ];
     [
-      ['المعلمتان ___ الفصل.','تشرحان',['يشرح','يشرحون','نشرح'],'المعلمتان مثنى مؤنث.'],
+      ['المعلمتان ___ الدرس.','تشرحان',['يشرح','يشرحون','نشرح'],'المعلمتان مثنى مؤنث.'],
       ['___ ولد مهذب.','هذا',['هذه','هؤلاء','هي'],'هذا للمفرد المذكر.'],
       ['___ بنات مجتهدات.','هؤلاء',['هذا','هذه','هو'],'هؤلاء للجمع.'],
       ['مفرد كلمة «حدائق» هو...','حديقة',['حديقتان','حديقةٌ','حدائق'],'مفرد حدائق هو حديقة.'],
