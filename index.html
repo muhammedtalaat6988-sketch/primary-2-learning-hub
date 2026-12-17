@@ -1651,7 +1651,12 @@
       qEl.dir = isArabicText(q.question) ? 'rtl' : 'ltr';
 
       const grid = document.getElementById('options-grid');
-      grid.innerHTML = q.options.map((opt) => {
+      // Shuffle answer choices once per question in this saved session.
+      // Keep the correct answer value unchanged so scoring remains accurate.
+      if (!Array.isArray(q._displayOptions) || q._displayOptions.length !== q.options.length) {
+        q._displayOptions = shuffleArray(q.options);
+      }
+      grid.innerHTML = q._displayOptions.map((opt) => {
         const safeOpt = String(opt).replace(/'/g, "\'");
         const dirAttr = isArabicText(opt) ? 'dir="rtl"' : '';
         return `<button type="button" ${dirAttr} onclick="submitAnswer('${safeOpt}', this)" class="opt-btn">${opt}</button>`;
