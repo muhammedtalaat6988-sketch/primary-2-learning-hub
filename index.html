@@ -1096,6 +1096,7 @@
       container.innerHTML = list.map((t) => {
         const saved = appState.activeSessions[getSessionKey(t.key, appState.mode)];
         const hasResume = saved && Array.isArray(saved.questions) && saved.currentIndex < saved.questions.length;
+        const questionCount = (QUESTION_BANK[t.key] || []).length;
         return `
           <button type="button" onclick="playTap(); startTopicSession('${t.key}')" class="topic-card ${hasResume ? 'resumable' : ''}">
             <div class="topic-left">
@@ -1105,7 +1106,7 @@
                 <div class="topic-desc">${hasResume ? `استكمال من سؤال ${saved.currentIndex + 1} لـ ${appState.studentName}` : t.desc}</div>
               </div>
             </div>
-            <span class="topic-pill ${hasResume ? 'resumable' : ''}">${hasResume ? `متابعة (${saved.currentIndex + 1}/${saved.questions.length})` : t.countLabel}</span>
+            <span class="topic-pill ${hasResume ? 'resumable' : ''}">${hasResume ? `متابعة (${saved.currentIndex + 1}/${saved.questions.length})` : `${questionCount} سؤال`}</span>
           </button>
         `;
       }).join('');
