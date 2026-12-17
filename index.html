@@ -467,6 +467,9 @@
     }
 
   
+    /* Diagnostic assessment v20 */
+    #diagnostic-test-btn{background:#fff7e6!important;color:#8a5700!important;border:1px solid #f2d28a!important}
+    .diagnostic-result{font-size:11px;color:#526078;background:#fff;border:1px solid #e8edf5;border-radius:10px;padding:7px 9px;margin-top:7px}
     /* Family progress dashboard v18 */
     .family-student{display:flex;flex-direction:column;gap:9px}
     .family-student-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
@@ -549,6 +552,7 @@
         <section class="upgrade-panel">
           <div class="upgrade-title">🚀 أدوات تطوير المستوى</div>
           <div class="upgrade-actions">
+            <button id="diagnostic-test-btn" type="button" onclick="playTap(); startDiagnosticSession()">🧭 اختبار تحديد المستوى</button>
             <button type="button" onclick="startAdaptiveSession()">🎯 تدريب ذكي حسب مستواك</button>
             <button id="daily-challenge-btn" type="button" onclick="startDailyChallenge()">🏅 تحدي اليوم (5 أسئلة)</button>
           </div>
