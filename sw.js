@@ -1,4 +1,4 @@
-const CACHE_NAME = 'p2-learning-hub-v7';
+const CACHE_NAME = 'p2-learning-hub-v8';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -7,7 +7,8 @@ const ASSETS_TO_CACHE = [
   './questions.js',
   './question-generator.js',
   './bank-version.json',
-  './question-pack.json'
+  './question-pack.json',
+  './enhancements.js'
 ];
 
 self.addEventListener('install', (event) => {
