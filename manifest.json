@@ -1,7 +1,7 @@
 {
   "name": "Primary 2 Learning Hub",
   "short_name": "Primary 2 Hub",
-  "description": "Interactive Primary 2 Learning Hub (Math, Arabic, Discover & Past Exams) by Mr.AboOmar",
+  "description": "Interactive Primary 2 Learning Hub (Math, Arabic, Discover, Islamic Education, English & Past Exams) by Mr.AboOmar",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
