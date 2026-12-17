@@ -8,6 +8,8 @@
   var originalRecordAnswerStats = window.recordAnswerStats;
   var originalRenderProgressBoard = window.renderProgressBoard;
   var originalFinishSession = window.finishSession;
+  var originalStartMistakesReview = window.startMistakesReview;
+
 
   function todayKey() {
     var d = new Date();
@@ -66,7 +68,8 @@
       } else {
         skillEl.innerHTML = rows.slice(0, 8).map(function (x) {
           var color = x.accuracy < 60 ? '#EF4444' : (x.accuracy < 80 ? '#F59E0B' : '#0D9488');
-          return '<div class="skill-row"><div class="skill-meta"><strong>' + esc(x.skill) + '</strong><span>' + x.correct + '/' + x.answered + ' • ' + x.accuracy + '%</span></div><div class="skill-track"><div class="skill-fill" style="width:' + x.accuracy + '%;background:' + color + '"></div></div></div>';
+          var status = x.answered < 3 ? 'بيانات أولية' : (x.accuracy >= 85 ? 'متقنة' : (x.accuracy >= 65 ? 'تحتاج مراجعة بسيطة' : 'أولوية للتدريب'));
+          return '<div class="skill-row"><div class="skill-meta"><strong>' + esc(x.skill) + '</strong><span>' + x.correct + '/' + x.answered + ' • ' + x.accuracy + '%</span></div><div class="skill-meta" style="margin-top:3px;color:' + color + ';font-size:10px"><span>' + status + '</span><span>' + (x.accuracy < 65 && x.answered >= 3 ? 'ابدأ بهذه المهارة' : '') + '</span></div><div class="skill-track"><div class="skill-fill" style="width:' + x.accuracy + '%;background:' + color + '"></div></div></div>';
         }).join('');
       }
     }
@@ -178,6 +181,33 @@
     appState.sessionKind = 'normal';
     return originalResumeLastSession();
   };
+  // Smart mistake review v19: weakest recorded skills appear first; question content is unchanged.
+  window.startMistakesReview = function () {
+    if (!appState.savedMistakes || !appState.savedMistakes.length) {
+      showToast('لا توجد أخطاء محفوظة حاليًا ⭐');
+      return;
+    }
+    var rows = getSkillRows();
+    var weakness = {};
+    rows.forEach(function (row) { weakness[row.skill] = row.accuracy; });
+    var ordered = appState.savedMistakes.slice().sort(function (a, b) {
+      var aa = Object.prototype.hasOwnProperty.call(weakness, a.skill || '') ? weakness[a.skill] : -1;
+      var bb = Object.prototype.hasOwnProperty.call(weakness, b.skill || '') ? weakness[b.skill] : -1;
+      return aa - bb;
+    });
+    appState.currentTopic = 'mistakes';
+    appState.questions = ordered;
+    appState.currentIndex = 0;
+    appState.attempt = 1;
+    appState.sessionScore = 0;
+    appState.sessionStarsEarned = 0;
+    appState.examMistakes = [];
+    appState.isAnswered = false;
+    showView('view-quiz');
+    renderQuestion();
+    showToast('رتبنا الأخطاء لنبدأ بالمهارات التي تحتاج إلى تقوية. 💡');
+  };
+
   window.recordAnswerStats = function (topic, correct, stars) {
     var q = appState.questions && appState.questions[appState.currentIndex];
     originalRecordAnswerStats(topic, correct, stars);
