@@ -1773,13 +1773,13 @@ window.EXPANDED_QUESTION_BANK = {
       "skill": "Ordering",
       "question": "Which is the greatest number?",
       "options": [
+        "870",
         "780",
         "708",
-        "870",
         "807"
       ],
-      "answer": "780",
-      "explanation": "780 is greater than 708, 870 and 807? Actually 870 is greater; the correct answer is 870."
+      "answer": "870",
+      "explanation": "870 is greater than 780, 708 and 807."
     },
     {
       "id": "pv-new-005",
