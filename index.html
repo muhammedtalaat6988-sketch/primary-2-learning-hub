@@ -1651,11 +1651,10 @@
       qEl.dir = isArabicText(q.question) ? 'rtl' : 'ltr';
 
       const grid = document.getElementById('options-grid');
-      // Shuffle answer choices once per question in this saved session.
-      // Keep the correct answer value unchanged so scoring remains accurate.
-      if (!Array.isArray(q._displayOptions) || q._displayOptions.length !== q.options.length) {
-        q._displayOptions = shuffleArray(q.options);
-      }
+      // Re-shuffle whenever a question is opened. Older saved sessions may
+      // contain a stale _displayOptions array that repeatedly puts the answer first.
+      // Scoring still compares the selected text with q.answer, which is unchanged.
+      q._displayOptions = shuffleArray(q.options);
       grid.innerHTML = q._displayOptions.map((opt) => {
         const safeOpt = String(opt).replace(/'/g, "\'");
         const dirAttr = isArabicText(opt) ? 'dir="rtl"' : '';
