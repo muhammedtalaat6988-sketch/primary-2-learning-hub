@@ -1425,34 +1425,56 @@
 
 
     // Give a thinking clue only. Never expose q.answer or q.explanation before the final attempt.
+    // Adaptive, answer-safe hints: use the question wording and skill to choose a useful next step.
     function buildLearningHint(q) {
       const skill = String((q && q.skill) || '').toLowerCase();
-      const question = String((q && q.question) || '').toLowerCase();
-      if (skill.includes('expanded form') || question.includes('expanded form')) {
-        return 'فكّر في منازل العدد: مئات وعشرات وآحاد. ما قيمة كل رقم حسب مكانه؟';
+      const question = String((q && q.question) || '');
+      const text = question.toLowerCase();
+      const nums = (question.match(/\\d+/g) || []).map(Number);
+      const isArabic = /[\\u0600-\\u06FF]/.test(question);
+      const say = (ar, en) => isArabic ? ar : en;
+
+      if (/expanded form|الصيغة التحليلية|الصورة التحليلية/i.test(skill + ' ' + question)) {
+        return say('قسّم العدد إلى منازل: مئات وعشرات وآحاد. انتبه إلى أن الصفر يعني عدم وجود وحدات في تلك المنزلة.', 'Split the number into hundreds, tens, and ones. A zero means that place has no value.');
       }
-      if (skill.includes('place value') || question.includes('place value') || question.includes('hundreds place') || question.includes('tens place')) {
-        return 'انظر إلى مكان الرقم أولًا: هل هو في المئات أم العشرات أم الآحاد؟';
+      if (/place value|number names|قيمة الرقم|منزلة/i.test(skill + ' ' + question)) {
+        return say('غطِّ باقي العدد بإصبعك، وحدد مكان الرقم المطلوب: مئات أم عشرات أم آحاد.', 'Cover the other digits and locate the requested digit: hundreds, tens, or ones.');
       }
-      if (skill.includes('compar') || question.includes('compare') || question.includes('greatest') || question.includes('smallest')) {
-        return 'ابدأ بمقارنة أكبر منزلة، وإذا تساوت انتقل إلى المنزلة التالية.';
+      if (/compar|greatest|smallest|greater|less|أكبر|أصغر|قارن/i.test(skill + ' ' + question)) {
+        return say('ابدأ من اليسار وقارن أكبر منزلة أولًا. لا تنتقل للمنزلة التالية إلا إذا تساوت.', 'Compare from the left, starting with the greatest place. Move right only when the digits are equal.');
       }
-      if (skill.includes('addition') || question.includes('+')) {
-        return 'اجمع بهدوء، ويمكنك تجميع العشرات أولًا ثم الآحاد.';
+      if (/addition|جمع|\\+/i.test(skill + ' ' + question)) {
+        if (nums.length >= 2) {
+          const a=nums[0], b=nums[1];
+          const ones=(a%10)+(b%10), tens=(Math.floor(a/10)%10)+(Math.floor(b/10)%10);
+          if (ones>=10 || tens>=10) return say('اجمع الآحاد أولًا. إذا وصل مجموعها إلى 10 أو أكثر، احتفظ بالعشرة وأضفها إلى العشرات.', 'Add the ones first. If they make 10 or more, regroup one ten into the tens column.');
+        }
+        return say('رتّب العددين تحت بعضهما: آحاد تحت آحاد وعشرات تحت عشرات، ثم اجمع من اليمين إلى اليسار.', 'Line up ones with ones and tens with tens, then add from right to left.');
       }
-      if (skill.includes('subtraction') || question.includes('−') || question.includes('subtract')) {
-        return 'اطرح منزلةً منزلة، وانتبه إذا احتجت إلى إعادة التجميع.';
+      if (/subtraction|طرح|take away|difference|minus|−|-/i.test(skill + ' ' + question)) {
+        if (nums.length >= 2) {
+          const a=nums[0], b=nums[1];
+          if ((a%10)<(b%10)) return say('ابدأ بالآحاد: هل الرقم العلوي يكفي للطرح؟ إذا لم يكفِ، أعد التجميع من العشرات.', 'Start with the ones. If the top digit is too small, regroup one ten before subtracting.');
+          if ((Math.floor(a/10)%10)<(Math.floor(b/10)%10)) return say('بعد الآحاد، افحص العشرات. إذا لم تكفِ العشرات، أعد التجميع من المئات.', 'After the ones, check the tens. If there are not enough tens, regroup from the hundreds.');
+        }
+        return say('اطرح منزلةً منزلة من اليمين إلى اليسار، وتأكد أنك تطرح العدد الأصغر من الأكبر في كل منزلة بعد إعادة التجميع عند الحاجة.', 'Subtract one place at a time from right to left, regrouping when a place does not have enough.');
       }
-      if (skill.includes('grammar')) {
-        return 'اقرأ الجملة كاملة، وابحث عن الكلمة التي تؤدي الوظيفة المطلوبة.';
+      if (/skip counting|number patterns|pattern|تتابع|نمط|العد القفزي/i.test(skill + ' ' + question)) {
+        return say('احسب الفرق بين أول عددين، ثم كرر نفس الخطوة للوصول إلى العدد الناقص.', 'Find the change between the first two numbers, then repeat that same step.');
       }
-      if (skill.includes('vocab') || skill.includes('word')) {
-        return 'فكّر في معنى الكلمة داخل الجملة، وليس شكلها فقط.';
+      if (/word problem|مسألة|storybooks|stickers|passengers|pencils/i.test(skill + ' ' + question)) {
+        return say('تخيّل القصة: هل الكمية تزيد أم تنقص؟ حدّد العملية المناسبة قبل أن تحسب.', 'Picture the story: is the amount increasing or decreasing? Choose the operation before calculating.');
       }
-      if (skill.includes('discover') || skill.includes('science')) {
-        return 'تذكّر المعلومة التي تعلمتها، ثم استبعد الاختيارات غير المنطقية.';
+      if (/grammar|قواعد|ضمائر|أسماء الإشارة/i.test(skill + ' ' + question)) {
+        return say('ابحث عن الاسم في الجملة: مفرد أم مثنى أم جمع؟ ومذكر أم مؤنث؟ ثم اختر ما يطابقه.', 'Find the noun in the sentence: singular, dual, or plural; masculine or feminine. Match your choice to it.');
       }
-      return 'اقرأ السؤال مرة أخرى، وحدد المطلوب، ثم فكّر خطوة خطوة قبل الاختيار.';
+      if (/vocab|المعاني|المضاد|المفرد|الجمع/i.test(skill + ' ' + question)) {
+        return say('استخدم معنى الكلمة في جملة بسيطة، ثم فكّر: هل المطلوب معناها أم عكسها أم جمعها؟', 'Use the word in a simple sentence. Check whether the question asks for its meaning, opposite, or plural.');
+      }
+      if (/discover|science|healthy|plants|safety|family/i.test(skill + ' ' + question)) {
+        return say('اربط السؤال بالمعلومة التي تعلمتها، وفكّر في الاختيار الذي يفسّر السبب أو يساعد على التصرف الصحيح.', 'Connect the question to what you learned. Look for the choice that explains why or describes the safe action.');
+      }
+      return say('اقرأ المطلوب مرة أخرى، وحدد الكلمات المهمة، ثم جرّب الحل خطوة خطوة.', 'Read what the question asks, spot the key words, and work through it one step at a time.');
     }
 
     function submitAnswer(chosen, btnEl) {
