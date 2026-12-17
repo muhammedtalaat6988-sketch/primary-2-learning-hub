@@ -743,7 +743,7 @@
       } else if (pending > 0) {
         badge.textContent = `بانتظار النت (${pending})`;
       } else {
-        badge.textContent = navigator.onLine ? 'متصل بالشيت ✓' : 'أوفلاين (محفوظ)';
+        badge.textContent = navigator.onLine ? 'الإنترنت متاح • تأكيد الشيت غير متاح' : 'أوفلاين (محفوظ)';
       }
     }
 
@@ -1970,5 +1970,6 @@
   </script>
   <script src="./enhancements.js"></script>
   <script src="./learning-plus.js"></script>
+  <script src="./visual-math.js"></script>
 </body>
 </html>
