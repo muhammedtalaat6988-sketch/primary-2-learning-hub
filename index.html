@@ -534,6 +534,7 @@
             <button id="subj-arabic-btn" type="button" onclick="playTap(); setSubject('arabic')" class="seg-btn">🌈 عربي</button>
             <button id="subj-discover-btn" type="button" onclick="playTap(); setSubject('discover')" class="seg-btn">🌍 Discover</button>
             <button id="subj-islamic-btn" type="button" onclick="playTap(); setSubject('islamic')" class="seg-btn">🕌 دين إسلامي</button>
+            <button id="subj-english-btn" type="button" onclick="playTap(); setSubject('english')" class="seg-btn">🔤 English</button>
             <button id="subj-exams-btn" type="button" onclick="playTap(); setSubject('pastExams')" class="seg-btn">📝 امتحانات</button>
           </div>
         </div>
@@ -1094,6 +1095,12 @@
       islamicTawakkul: 'islamic',
       islamicBlessings: 'islamic',
       islamicGratitude: 'islamic',
+      englishUnit1: 'english',
+      englishUnit2: 'english',
+      englishUnit3: 'english',
+      englishUnit4: 'english',
+      englishUnit5: 'english',
+      englishUnit6: 'english',
       pastMathExam: 'pastExams',
       pastArabicExam: 'pastExams'
     };
@@ -1120,6 +1127,14 @@
         { key: 'islamicTawakkul', badgeText: '🤲', title: '١. التوكل على الله تعالى', countLabel: '٨ أسئلة', desc: 'السميع، سورة القدر، الأذان، نزول الوحي وشعيب عليه السلام' },
         { key: 'islamicBlessings', badgeText: '🌿', title: '٢. من نعم الله تعالى', countLabel: '٨ أسئلة', desc: 'البصير، سورة التين، الإقامة، الدعوة السرية وموسى عليه السلام' },
         { key: 'islamicGratitude', badgeText: '💚', title: '٣. الشكر لله تعالى', countLabel: '٨ أسئلة', desc: 'الشكور، سورة الشرح والضحى، صلاة الجماعة وداود عليه السلام' }
+      ],
+      english: [
+        { key: 'englishUnit1', badgeText: '👋', title: 'Unit 1: Let’s Get Started!', countLabel: '8 Qs', desc: 'Greetings, classroom objects and short vowel sounds' },
+        { key: 'englishUnit2', badgeText: '🎨', title: 'Unit 2: Colors, Shapes, and Numbers', countLabel: '8 Qs', desc: 'Colors, shapes, counting and phonics' },
+        { key: 'englishUnit3', badgeText: '✏️', title: 'Unit 3: Classroom Actions & Routines', countLabel: '8 Qs', desc: 'Classroom verbs, instructions and routines' },
+        { key: 'englishUnit4', badgeText: '👨‍👩‍👧', title: 'Unit 4: Everyday Life', countLabel: '8 Qs', desc: 'Family members, kindness and phonics' },
+        { key: 'englishUnit5', badgeText: '🏡', title: 'Unit 5: My Home', countLabel: '8 Qs', desc: 'Home objects, daily routines and prepositions' },
+        { key: 'englishUnit6', badgeText: '🚪', title: 'Unit 6: Rooms at Home', countLabel: '8 Qs', desc: 'Rooms, simple sentences and phonics' }
       ],
       pastExams: [
         { key: 'pastMathExam', badgeText: '🏆', title: '1. Past Exams • Math', countLabel: '8 Qs', desc: 'Mixed Primary 2 Math exam questions' },
@@ -1422,12 +1437,13 @@
 
     function setSubject(subj) {
       appState.subject = subj;
-      ['math', 'arabic', 'discover', 'islamic', 'pastExams'].forEach((k) => {
+      ['math', 'arabic', 'discover', 'islamic', 'english', 'pastExams'].forEach((k) => {
         const idMap = {
           math: 'subj-math-btn',
           arabic: 'subj-arabic-btn',
           discover: 'subj-discover-btn',
           islamic: 'subj-islamic-btn',
+          english: 'subj-english-btn',
           pastExams: 'subj-exams-btn'
         };
         const btn = document.getElementById(idMap[k]);
@@ -1475,7 +1491,7 @@
       appState.subject = TOPIC_TO_SUBJECT[appState.currentTopic] || appState.subject;
       document.getElementById('mode-practice-btn').classList.toggle('active', appState.mode === 'practice');
       document.getElementById('mode-exam-btn').classList.toggle('active', appState.mode === 'exam');
-      const subjectButtons = { math: 'subj-math-btn', arabic: 'subj-arabic-btn', discover: 'subj-discover-btn', islamic: 'subj-islamic-btn', pastExams: 'subj-exams-btn' };
+      const subjectButtons = { math: 'subj-math-btn', arabic: 'subj-arabic-btn', discover: 'subj-discover-btn', islamic: 'subj-islamic-btn', english: 'subj-english-btn', pastExams: 'subj-exams-btn' };
       Object.entries(subjectButtons).forEach(([subject, id]) => {
         const el = document.getElementById(id);
         if (el) el.classList.toggle('active', subject === appState.subject);
