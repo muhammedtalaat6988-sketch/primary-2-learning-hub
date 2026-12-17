@@ -59,6 +59,13 @@
       return { key: key, topic: topic, skill: skill, answered: answered, correct: correct, accuracy: answered ? Math.round(correct * 100 / answered) : 0 };
     }).filter(function (x) { return x.answered > 0; }).sort(function (a, b) { return a.accuracy - b.accuracy || b.answered - a.answered; });
   }
+  function getNextStepHtml() {
+    var rows = getSkillRows();
+    if (!rows.length) return '<div class="next-step-card"><strong>💡 الخطوة المقترحة</strong><div>ابدأ باختبار تحديد المستوى حتى نعرف المهارات التي تحتاج إلى تدريب.</div><button type="button" onclick="startDiagnosticSession()">ابدأ الاختبار</button></div>';
+    var weakest = rows[0];
+    var advice = weakest.answered < 3 ? 'نحتاج إجابات أكثر قبل الحكم على هذه المهارة.' : (weakest.accuracy < 65 ? 'الأفضل التركيز عليها في التدريب القادم.' : (weakest.accuracy < 85 ? 'مراجعة قصيرة ستساعد على تثبيتها.' : 'الأداء جيد؛ جرّب تحديًا أعلى.'));
+    return '<div class="next-step-card"><strong>💡 الخطوة المقترحة</strong><div>المهارة التي تستحق الاهتمام: <b>' + esc(weakest.skill) + '</b> (' + weakest.accuracy + '%)</div><div>' + advice + '</div><button type="button" onclick="startAdaptiveSession()">ابدأ تدريبًا مناسبًا</button></div>';
+  }
   function updatePanels() {
     var skillEl = document.getElementById('skill-map-list');
     if (skillEl) {
@@ -85,7 +92,7 @@
         var accuracyLabel = answered < 5 ? 'نحتاج بيانات أكثر' : (accuracy >= 80 ? 'ممتاز' : (accuracy >= 60 ? 'يتقدم' : 'يحتاج تدريبًا'));
         var progressColor = answered < 5 ? '#94A3B8' : (accuracy >= 80 ? '#0D9488' : (accuracy >= 60 ? '#D97706' : '#DC2626'));
         return '<div class="family-student"><div class="family-student-head"><strong>' + esc(name) + (name === appState.studentName ? ' • الحالي' : '') + '</strong><span class="family-level" style="color:' + progressColor + '">' + accuracyLabel + '</span></div><div class="family-student-metrics"><span>🎯 الدقة <b>' + accuracy + '%</b></span><span>📝 إجابات <b>' + answered + '</b></span><span>📚 جلسات <b>' + (Number(stats.sessionsCompleted) || 0) + '</b></span><span>⭐ النجوم <b>' + (Number(profile.totalStars) || 0) + '</b></span></div><div class="family-progress-track"><div style="width:' + accuracy + '%;background:' + progressColor + '"></div></div></div>';
-      }).join('') + (function () { try { var last = JSON.parse(localStorage.getItem('p2hub_diagnostic_result_v1_' + encodeURIComponent(String(appState.studentName || 'Student'))) || 'null'); return last ? '<div class="diagnostic-result">🧭 آخر اختبار تحديد مستوى: ' + last.percent + '% • ' + last.score + '/' + last.total + ' • ' + esc(last.date) + '</div>' : ''; } catch (e) { return ''; } })() + '<div style="font-size:10px;color:#94A3B8;margin-top:5px">ملخص محلي لهذا الجهاز؛ لا يقارن بين الأطفال ولا يرسل بيانات جديدة.</div>';
+      }).join('') + (function () { try { var last = JSON.parse(localStorage.getItem('p2hub_diagnostic_result_v1_' + encodeURIComponent(String(appState.studentName || 'Student'))) || 'null'); return last ? '<div class="diagnostic-result">🧭 آخر اختبار تحديد مستوى: ' + last.percent + '% • ' + last.score + '/' + last.total + ' • ' + esc(last.date) + '</div>' : ''; } catch (e) { return ''; } })() + getNextStepHtml() + '<div style="font-size:10px;color:#94A3B8;margin-top:5px">التوصية مبنية على نتائج هذا الجهاز فقط؛ لا ترسل بيانات جديدة.</div>';
     }
     var dailyButton = document.getElementById('daily-challenge-btn');
     var dailyStatus = document.getElementById('daily-challenge-status');
