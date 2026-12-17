@@ -897,10 +897,10 @@
 
     function normalizeSavedQuestionText(value) {
       return String(value || '').normalize('NFKC').toLowerCase()
-        .replace(/\\(#\\s*\\d+\\)/g, '')
-        .replace(/\\[set\\s*\\d+\\]/gi, '')
+        .replace(/\(#\s*\d+\)/g, '')
+        .replace(/\[set\s*\d+\]/gi, '')
         .replace(/[؟?!.,:؛،ـ]/g, '')
-        .replace(/\\s+/g, ' ').trim();
+        .replace(/\s+/g, ' ').trim();
     }
 
     function sanitizeSavedSessions() {
