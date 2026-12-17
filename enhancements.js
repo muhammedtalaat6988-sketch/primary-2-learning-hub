@@ -174,7 +174,7 @@
       appState.subject = TOPIC_TO_SUBJECT[appState.currentTopic] || appState.subject;
       document.getElementById('mode-practice-btn').classList.toggle('active', appState.mode === 'practice');
       document.getElementById('mode-exam-btn').classList.toggle('active', appState.mode === 'exam');
-      var buttons = { math: 'subj-math-btn', arabic: 'subj-arabic-btn', discover: 'subj-discover-btn', pastExams: 'subj-exams-btn' };
+      var buttons = { math: 'subj-math-btn', arabic: 'subj-arabic-btn', discover: 'subj-discover-btn', islamic: 'subj-islamic-btn', english: 'subj-english-btn', pastExams: 'subj-exams-btn' };
       Object.keys(buttons).forEach(function (subj) {
         var el = document.getElementById(buttons[subj]);
         if (el) el.classList.toggle('active', subj === appState.subject);
