@@ -79,8 +79,10 @@
         var answered = Number(stats.totalAnswered) || 0;
         var correct = Number(stats.totalCorrect) || 0;
         var accuracy = answered ? Math.round(correct * 100 / answered) : 0;
-        return '<div class="family-student"><strong>' + esc(name) + (name === appState.studentName ? ' • الحالي' : '') + '</strong><div style="color:#475569;margin-top:3px">الدقة ' + accuracy + '% • ' + (Number(stats.sessionsCompleted) || 0) + ' جلسة • ⭐ ' + (Number(profile.totalStars) || 0) + '</div></div>';
-      }).join('') + '<div style="font-size:10px;color:#94A3B8;margin-top:5px">يعرض الطلاب المحفوظين على هذا الجهاز فقط.</div>';
+        var accuracyLabel = answered < 5 ? 'نحتاج بيانات أكثر' : (accuracy >= 80 ? 'ممتاز' : (accuracy >= 60 ? 'يتقدم' : 'يحتاج تدريبًا'));
+        var progressColor = answered < 5 ? '#94A3B8' : (accuracy >= 80 ? '#0D9488' : (accuracy >= 60 ? '#D97706' : '#DC2626'));
+        return '<div class="family-student"><div class="family-student-head"><strong>' + esc(name) + (name === appState.studentName ? ' • الحالي' : '') + '</strong><span class="family-level" style="color:' + progressColor + '">' + accuracyLabel + '</span></div><div class="family-student-metrics"><span>🎯 الدقة <b>' + accuracy + '%</b></span><span>📝 إجابات <b>' + answered + '</b></span><span>📚 جلسات <b>' + (Number(stats.sessionsCompleted) || 0) + '</b></span><span>⭐ النجوم <b>' + (Number(profile.totalStars) || 0) + '</b></span></div><div class="family-progress-track"><div style="width:' + accuracy + '%;background:' + progressColor + '"></div></div></div>';
+      }).join('') + '<div style="font-size:10px;color:#94A3B8;margin-top:5px">ملخص محلي لهذا الجهاز؛ لا يقارن بين الأطفال ولا يرسل بيانات جديدة.</div>';
     }
     var dailyButton = document.getElementById('daily-challenge-btn');
     var dailyStatus = document.getElementById('daily-challenge-status');
