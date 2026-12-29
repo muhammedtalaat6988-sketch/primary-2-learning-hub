@@ -9,7 +9,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Primary 2 Learning Hub" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="stylesheet" href="./adventure-ui.css?v=2" />
+  <link rel="stylesheet" href="./adventure-ui.css?v=3" />
   <title>Primary 2 Learning Hub - by Mr.AboOmar</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -545,6 +545,15 @@
           <button id="mode-exam-btn" type="button" onclick="playTap(); setMode('exam')" class="seg-btn">⏱️ تحدّي السرعة</button>
         </div>
 
+        <section class="arcade-home-card">
+          <div class="arcade-home-head"><div><span class="arcade-eyebrow">🎪 عالم اللعب والتحدي</span><h3>ركن ألعاب الأبطال</h3><p>اتعلم من خلال اللعب واجمع نجومًا جديدة!</p></div><span class="arcade-big-icon">🦊</span></div>
+          <div class="arcade-game-grid">
+            <button type="button" onclick="openArcadeHub()" class="arcade-game-tile"><span>🎯</span><b>اختار الصح</b><small>تحدي من أسئلة المادة</small></button>
+            <button type="button" onclick="startArcadeGame('truefalse')" class="arcade-game-tile"><span>⚖️</span><b>صح ولا غلط</b><small>اختبر معلوماتك بسرعة</small></button>
+            <button type="button" onclick="startArcadeGame('speed')" class="arcade-game-tile"><span>⏱️</span><b>سباق النجوم</b><small>30 ثانية من التركيز</small></button>
+          </div>
+          <div id="arcade-best-line" class="arcade-best-line">كل إجابة صحيحة تقربك من شارة جديدة ⭐</div>
+        </section>
         <button id="resume-last-session-btn" type="button" onclick="playTap(); resumeLastSession()" class="topic-card" style="display:none; width:100%; border:2px solid #4F46E5; background:#EEF2FF; text-align:right; cursor:pointer;">
           <div class="topic-left">
             <div class="topic-icon">▶️</div>
@@ -694,6 +703,14 @@
 
   <div id="toast-banner" class="hidden toast-box">Message</div>
 
+  <div id="arcade-modal" class="story-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="arcade-title">
+    <div class="story-book arcade-book">
+      <div class="story-topline"><span>🎪 ركن ألعاب الأبطال</span><button type="button" class="story-close" onclick="closeArcade()" aria-label="إغلاق">✕</button></div>
+      <div class="arcade-title-row"><span class="arcade-mascot">🦊</span><div><h2 id="arcade-title">اختار لعبتك</h2><p id="arcade-subtitle">كل إجابة صح تكسبك نجمة!</p></div></div>
+      <div id="arcade-game-content"></div>
+      <div class="story-controls"><button type="button" class="story-secondary" onclick="closeArcade()">إغلاق</button></div>
+    </div>
+  </div>
   <div id="install-modal" class="hidden modal-backdrop">
     <div class="modal-card">
       <div style="display:flex; justify-content:space-between; align-items:center;">
@@ -1552,6 +1569,126 @@
         `;
       }).join('');
       renderLastSessionButton();
+    }
+
+    // Offline mini-game room: draws from the selected subject's existing question bank.
+    let arcadeState = null;
+    let arcadeTimer = null;
+    function openArcadeHub() {
+      const modal = document.getElementById('arcade-modal');
+      modal.classList.remove('hidden');
+      document.getElementById('arcade-title').textContent = 'اختار لعبتك';
+      document.getElementById('arcade-subtitle').textContent = 'اختار التحدي اللي بتحبه، واجمع النجوم!';
+      document.getElementById('arcade-game-content').innerHTML =
+        '<div class="arcade-choice-list">' +
+        '<button type="button" onclick="startArcadeGame(\'quiz\')"><span>🎯</span><b>اختار الصح</b><small>5 أسئلة اختيار من متعدد</small></button>' +
+        '<button type="button" onclick="startArcadeGame(\'truefalse\')"><span>⚖️</span><b>صح ولا غلط</b><small>5 جمل سريعة من المنهج</small></button>' +
+        '<button type="button" onclick="startArcadeGame(\'speed\')"><span>⏱️</span><b>سباق النجوم</b><small>جاوب أكبر عدد في 30 ثانية</small></button></div>';
+    }
+    async function startArcadeGame(mode) {
+      const topics = SUBJECT_TOPICS[appState.subject] || [];
+      for (const topic of topics) {
+        if (!(QUESTION_BANK[topic.key] || []).length && (CURRICULUM_PACK_TOPICS[appState.subject] || []).includes(topic.key)) {
+          try { await ensureCurriculumPack(appState.subject); } catch (e) {}
+          break;
+        }
+      }
+      const pool = [];
+      topics.forEach(topic => (QUESTION_BANK[topic.key] || []).forEach(q => pool.push(Object.assign({}, q, {_arcadeTopic: topic.title}))));
+      if (!pool.length) { showToast('حمّل دروس المادة أولًا حتى نجهز الألعاب.'); return; }
+      if (arcadeTimer) { clearInterval(arcadeTimer); arcadeTimer = null; }
+      arcadeState = {mode, pool: shuffleArray(pool), index:0, score:0, answered:0, locked:false, time:30, current:null};
+      document.getElementById('arcade-modal').classList.remove('hidden');
+      document.getElementById('arcade-title').textContent = mode === 'speed' ? 'سباق النجوم' : (mode === 'truefalse' ? 'صح ولا غلط' : 'اختار الصح');
+      document.getElementById('arcade-subtitle').textContent = 'يلا يا بطل! ركّز وفكّر قبل ما تختار.';
+      renderArcadeQuestion();
+      if (mode === 'speed') {
+        arcadeTimer = setInterval(() => {
+          if (!arcadeState) return;
+          arcadeState.time--;
+          const timer = document.getElementById('arcade-timer');
+          if (timer) timer.textContent = arcadeState.time + ' ثانية';
+          if (arcadeState.time <= 0) finishArcadeGame();
+        }, 1000);
+      }
+    }
+    function renderArcadeQuestion() {
+      if (!arcadeState) return;
+      const s = arcadeState;
+      if (s.mode !== 'speed' && s.index >= 5) { finishArcadeGame(); return; }
+      if (s.mode === 'speed' && s.index >= s.pool.length) s.index = 0;
+      const q = s.pool[s.index % s.pool.length];
+      s.current = q; s.locked = false;
+      const falseAnswer = q.options.find(x => String(x) !== String(q.answer));
+      const isTrue = Math.random() >= 0.35;
+      const statementAnswer = isTrue ? q.answer : falseAnswer;
+      const shown = s.mode === 'truefalse' ? statementAnswer : null;
+      const questionText = s.mode === 'truefalse' ? ('السؤال: ' + q.question + '\nالإجابة المقترحة: ' + shown) : q.question;
+      const options = s.mode === 'truefalse' ? ['صح','غلط'] : shuffleArray(q.options);
+      s.expected = s.mode === 'truefalse' ? (isTrue ? 'صح' : 'غلط') : String(q.answer);
+      const content = document.getElementById('arcade-game-content');
+      content.innerHTML = '<div class="arcade-scoreline"><span>⭐ نقاطك: <b id="arcade-score">'+s.score+'</b></span><span id="arcade-timer">'+(s.mode==='speed'?s.time+' ثانية':(s.index+1)+' / 5')+'</span></div><div class="arcade-question-card"><small>'+String(q._arcadeTopic || 'تحدي المادة')+'</small><p id="arcade-question"></p></div><div id="arcade-answer-list" class="arcade-answer-list"></div><div id="arcade-feedback" class="arcade-feedback" aria-live="polite"></div><button type="button" id="arcade-next" class="story-primary arcade-next" disabled>التالي ←</button>';
+      document.getElementById('arcade-question').textContent = questionText;
+      const list = document.getElementById('arcade-answer-list');
+      options.forEach(option => {
+        const button = document.createElement('button');
+        button.type = 'button'; button.className = 'arcade-answer'; button.textContent = option;
+        button.addEventListener('click', () => chooseArcadeAnswer(String(option), button));
+        list.appendChild(button);
+      });
+      document.getElementById('arcade-next').addEventListener('click', () => {
+        if (!arcadeState) return;
+        arcadeState.index++;
+        if (arcadeState.mode === 'speed') {
+          if (arcadeState.index >= arcadeState.pool.length) arcadeState.index = 0;
+        }
+        renderArcadeQuestion();
+      });
+    }
+    function chooseArcadeAnswer(answer, button) {
+      const s = arcadeState;
+      if (!s || s.locked) return;
+      s.locked = true; s.answered++;
+      const correct = answer === s.expected;
+      if (correct) s.score++;
+      document.querySelectorAll('#arcade-answer-list button').forEach(b => {
+        b.disabled = true;
+        if (b.textContent === s.expected) b.classList.add('arcade-correct');
+      });
+      if (!correct) button.classList.add('arcade-wrong');
+      const q = s.current;
+      const feedback = document.getElementById('arcade-feedback');
+      feedback.textContent = (correct ? 'برافو! إجابة صحيحة ⭐ ' : 'ولا يهمك، نتعلم من المحاولة! ') + (q.explanation || '');
+      feedback.className = 'arcade-feedback ' + (correct ? 'good' : 'retry');
+      document.getElementById('arcade-score').textContent = s.score;
+      const next = document.getElementById('arcade-next');
+      next.disabled = false;
+      if (s.mode === 'speed') next.textContent = 'السؤال التالي ←';
+      else next.textContent = s.index === 4 ? 'عرض النتيجة 🏆' : 'التالي ←';
+    }
+    function finishArcadeGame() {
+      if (!arcadeState) return;
+      if (arcadeTimer) { clearInterval(arcadeTimer); arcadeTimer = null; }
+      const s = arcadeState;
+      const earned = s.score;
+      appState.totalStars += earned;
+      saveStudentProfile();
+      syncStudentUI();
+      const key = 'p2hub_arcade_best_v1_' + encodeURIComponent(appState.studentName);
+      let best = 0;
+      try { best = Number(localStorage.getItem(key)) || 0; } catch (e) {}
+      if (earned > best) localStorage.setItem(key, String(earned));
+      const line = document.getElementById('arcade-best-line');
+      if (line) line.textContent = '🏅 أفضل نتيجة محفوظة: ' + Math.max(best, earned) + ' نجوم • ' + appState.studentName;
+      document.getElementById('arcade-title').textContent = 'أحسنت يا بطل!';
+      document.getElementById('arcade-subtitle').textContent = 'انتهت اللعبة، وكل محاولة بتعلمك حاجة جديدة.';
+      document.getElementById('arcade-game-content').innerHTML = '<div class="arcade-finish"><div>🏆</div><h3>' + earned + ' نجوم من ' + s.answered + ' محاولة</h3><p>جمعت ' + earned + ' نجوم جديدة في رصيدك!</p><button type="button" class="story-primary" onclick="startArcadeGame(\'' + s.mode + '\')">العب مرة تانية</button></div>';
+      arcadeState = null;
+    }
+    function closeArcade() {
+      if (arcadeTimer) { clearInterval(arcadeTimer); arcadeTimer = null; }
+      arcadeState = null;
+      document.getElementById('arcade-modal').classList.add('hidden');
     }
 
     function showView(viewId) {
