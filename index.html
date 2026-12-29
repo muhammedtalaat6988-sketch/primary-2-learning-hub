@@ -551,6 +551,7 @@
             <button type="button" onclick="openArcadeHub()" class="arcade-game-tile"><span>🎯</span><b>اختار الصح</b><small>تحدي من أسئلة المادة</small></button>
             <button type="button" onclick="startArcadeGame('truefalse')" class="arcade-game-tile"><span>⚖️</span><b>صح ولا غلط</b><small>اختبر معلوماتك بسرعة</small></button>
             <button type="button" onclick="startArcadeGame('speed')" class="arcade-game-tile"><span>⏱️</span><b>سباق النجوم</b><small>30 ثانية من التركيز</small></button>
+            <button type="button" onclick="startArcadeGame('match')" class="arcade-game-tile"><span>🧩</span><b>وصل الإجابة</b><small>طابق السؤال بإجابته</small></button>
           </div>
           <div id="arcade-best-line" class="arcade-best-line">كل إجابة صحيحة تقربك من شارة جديدة ⭐</div>
         </section>
@@ -627,7 +628,7 @@
           <div class="story-topline"><span>📚 حكاية الدرس</span><button type="button" class="story-close" onclick="closeLessonStory()" aria-label="إغلاق">✕</button></div>
           <div class="story-guides"><span class="story-mascot">🦊</span><div><div class="story-kicker">مغامرة مع لولو وفلفل</div><h2 id="story-title">هيا نبدأ!</h2><p id="story-subtitle"></p></div></div>
           <div class="story-progress"><span id="story-progress-fill"></span></div>
-          <div id="story-scene" class="story-scene"></div>
+          <div id="story-scene" class="story-scene"></div><button type="button" class="story-read-btn" onclick="speakText(document.getElementById('story-scene').innerText)">🔊 اسمع المشهد</button>
           <div id="story-check" class="story-check hidden"></div>
           <div class="story-controls"><button type="button" id="story-back" class="story-secondary" onclick="storyPrevious()">السابق</button><button type="button" id="story-next" class="story-primary" onclick="storyNext()">التالي ←</button></div>
           <p class="story-footnote">نتعلم خطوة خطوة، ونجرب بنفسنا ⭐</p>
@@ -1597,9 +1598,16 @@
       topics.forEach(topic => (QUESTION_BANK[topic.key] || []).forEach(q => pool.push(Object.assign({}, q, {_arcadeTopic: topic.title}))));
       if (!pool.length) { showToast('حمّل دروس المادة أولًا حتى نجهز الألعاب.'); return; }
       if (arcadeTimer) { clearInterval(arcadeTimer); arcadeTimer = null; }
-      arcadeState = {mode, pool: shuffleArray(pool), index:0, score:0, answered:0, locked:false, time:30, current:null};
+      arcadeState = {mode, pool: shuffleArray(pool), index:0, score:0, answered:0, locked:false, time:30, current:null, pairs:[], questionOrder:[], answerOrder:[], matched:[], selectedQ:null, selectedA:null};
+      if (mode === 'match') {
+        const seen = new Set();
+        arcadeState.pairs = arcadeState.pool.filter(q => { const a=String(q.answer); if(seen.has(a)) return false; seen.add(a); return true; }).slice(0,4);
+        if (arcadeState.pairs.length < 4) { showToast('نحتاج أربعة أسئلة مختلفة لهذا النشاط.'); arcadeState=null; return; }
+        arcadeState.questionOrder = shuffleArray([0,1,2,3]);
+        arcadeState.answerOrder = shuffleArray([0,1,2,3]);
+      }
       document.getElementById('arcade-modal').classList.remove('hidden');
-      document.getElementById('arcade-title').textContent = mode === 'speed' ? 'سباق النجوم' : (mode === 'truefalse' ? 'صح ولا غلط' : 'اختار الصح');
+      document.getElementById('arcade-title').textContent = mode === 'speed' ? 'سباق النجوم' : (mode === 'truefalse' ? 'صح ولا غلط' : (mode === 'match' ? 'وصل السؤال بإجابته' : 'اختار الصح'));
       document.getElementById('arcade-subtitle').textContent = 'يلا يا بطل! ركّز وفكّر قبل ما تختار.';
       renderArcadeQuestion();
       if (mode === 'speed') {
@@ -1615,6 +1623,7 @@
     function renderArcadeQuestion() {
       if (!arcadeState) return;
       const s = arcadeState;
+      if (s.mode === 'match') { renderArcadePairs(); return; }
       if (s.mode !== 'speed' && s.index >= 5) { finishArcadeGame(); return; }
       if (s.mode === 'speed' && s.index >= s.pool.length) s.index = 0;
       const q = s.pool[s.index % s.pool.length];
@@ -1644,6 +1653,45 @@
         }
         renderArcadeQuestion();
       });
+    }
+    function renderArcadePairs() {
+      const s = arcadeState;
+      const content = document.getElementById('arcade-game-content');
+      content.innerHTML = '<div class="arcade-scoreline"><span>🧩 الأزواج الصحيحة: <b id="arcade-score">'+s.score+'</b> / 4</span><span>اختار سؤالًا ثم إجابته</span></div><div class="arcade-pair-board"><div><h4>الأسئلة</h4><div id="arcade-pair-questions"></div></div><div><h4>الإجابات</h4><div id="arcade-pair-answers"></div></div></div><div id="arcade-feedback" class="arcade-feedback" aria-live="polite">اضغط على بطاقة سؤال، ثم اختار الإجابة المناسبة.</div>';
+      const qWrap = document.getElementById('arcade-pair-questions');
+      const aWrap = document.getElementById('arcade-pair-answers');
+      s.questionOrder.forEach(i => {
+        const b=document.createElement('button'); b.type='button'; b.className='arcade-pair-card';
+        b.textContent=s.pairs[i].question; b.disabled=s.matched.includes(i); b.classList.toggle('is-matched',b.disabled);
+        b.addEventListener('click',()=>chooseArcadePair('q',i,b)); qWrap.appendChild(b);
+      });
+      s.answerOrder.forEach(i => {
+        const b=document.createElement('button'); b.type='button'; b.className='arcade-pair-card';
+        b.textContent=s.pairs[i].answer; b.disabled=s.matched.includes(i); b.classList.toggle('is-matched',b.disabled);
+        b.addEventListener('click',()=>chooseArcadePair('a',i,b)); aWrap.appendChild(b);
+      });
+    }
+    function chooseArcadePair(side,index,button) {
+      const s=arcadeState; if(!s || s.matched.includes(index)) return;
+      if(side==='q') { s.selectedQ=index; document.querySelectorAll('#arcade-pair-questions button').forEach(b=>b.classList.remove('is-selected')); button.classList.add('is-selected'); }
+      else { s.selectedA=index; document.querySelectorAll('#arcade-pair-answers button').forEach(b=>b.classList.remove('is-selected')); button.classList.add('is-selected'); }
+      if(s.selectedQ===null || s.selectedA===null) return;
+      const feedback=document.getElementById('arcade-feedback');
+      if(s.selectedQ===s.selectedA) {
+        const pair=s.pairs[index]; s.matched.push(index); s.score++; s.answered++;
+        feedback.textContent='أحسنت! وصلت السؤال بإجابته ⭐ ' + (pair.explanation || '');
+        feedback.className='arcade-feedback good';
+        document.getElementById('arcade-score').textContent=s.score;
+        if(s.matched.length===4) { finishArcadeGame(); return; }
+        s.selectedQ=null; s.selectedA=null;
+        document.querySelectorAll('#arcade-pair-questions button,#arcade-pair-answers button').forEach(b=>b.classList.remove('is-selected'));
+        document.querySelectorAll('#arcade-pair-questions button,#arcade-pair-answers button').forEach(b=>{ if(s.matched.some(i=>s.pairs[i].question===b.textContent || s.pairs[i].answer===b.textContent)) b.disabled=true; });
+      } else {
+        feedback.textContent='مش هما دول. جرّب توصيل السؤال بالإجابة المناسبة.';
+        feedback.className='arcade-feedback retry';
+        s.selectedQ=null; s.selectedA=null;
+        setTimeout(()=>{ if(!arcadeState) return; document.querySelectorAll('#arcade-pair-questions button,#arcade-pair-answers button').forEach(b=>b.classList.remove('is-selected')); },650);
+      }
     }
     function chooseArcadeAnswer(answer, button) {
       const s = arcadeState;
@@ -2157,7 +2205,8 @@
         scene.innerHTML = '<div class="story-illustration">' + copy[0] + '<span>✨</span></div><div class="story-scene-label">المشهد الأول • بداية الحكاية</div><h3>' + copy[1] + '</h3><p>' + copy[2] + '</p><div class="story-speech"><b>لولو:</b> يلا نكتشف الدرس مع بعض! <b>فلفل:</b> وأنا جاهز للتحدي! 🦊</div>';
         next.textContent = 'كمّل الحكاية ←';
       } else if (activeStoryStep === 1) {
-        scene.innerHTML = '<div class="story-illustration">💡<span>⭐</span></div><div class="story-scene-label">المشهد الثاني • نفهم الفكرة</div><h3>فكّر ولاحظ</h3><p>' + activeStoryTopic.desc + '</p><div class="story-speech">خد وقتك، اقرأ الوصف، وفكر: إيه أهم حاجة محتاج تتعلمها في الدرس ده؟</div>';
+        const example = activeStoryQuestion;
+        scene.innerHTML = '<div class="story-illustration">💡<span>⭐</span></div><div class="story-scene-label">المشهد الثاني • نفهم الفكرة</div><h3>سر الدرس</h3><p>' + activeStoryTopic.desc + '</p>' + (example ? '<div class="story-example"><b>مثال من الدرس</b><p>' + example.question + '</p><small>' + (example.explanation || 'فكّر في الخطوات واحدة واحدة.') + '</small></div>' : '') + '<div class="story-speech">لولو: فهمنا الفكرة! فلفل: دلوقتي جه دورك تجرب بنفسك.</div>';
         next.textContent = 'جرّب بنفسك ←';
       } else if (activeStoryStep === 2) {
         scene.innerHTML = '<div class="story-illustration">🎯<span>🧩</span></div><div class="story-scene-label">المشهد الثالث • سؤال البطل</div><h3>ورّينا فهمت إيه!</h3><p>اختار الإجابة، ولو احتجت مساعدة هنعرض لك تفسير الإجابة الصحيحة.</p>';
