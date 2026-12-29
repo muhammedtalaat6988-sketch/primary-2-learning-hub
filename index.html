@@ -1752,6 +1752,7 @@
       appState.totalStars += earned;
       saveStudentProfile();
       syncStudentUI();
+      renderAdventureBadges();
       const key = 'p2hub_arcade_best_v1_' + encodeURIComponent(appState.studentName);
       let best = 0;
       try { best = Number(localStorage.getItem(key)) || 0; } catch (e) {}
