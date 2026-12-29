@@ -219,3 +219,16 @@ body{
 .arcade-finish p{font-size:13px;color:#6b8292}
 .arcade-finish button{width:100%;min-height:45px}
 @media(max-width:370px){.arcade-game-grid{gap:5px}.arcade-game-tile{padding:8px 2px}.arcade-game-tile b{font-size:10px}.arcade-game-tile small{font-size:8px}}
+
+.arcade-game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.arcade-pair-board{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+.arcade-pair-board h4{font-size:12px;color:#52748a;margin:0 0 7px}
+.arcade-pair-board>div>div{display:grid;gap:7px}
+.arcade-pair-card{min-height:64px;padding:8px;border:1px solid #d6e5ef;border-radius:13px;background:#fff;color:#294e68;font-size:11px;line-height:1.5;font-weight:750}
+.arcade-pair-card.is-selected{border:2px solid #348fc2;background:#eaf6ff}
+.arcade-pair-card.is-matched{border-color:#80c8a5;background:#eaf8f0;color:#26704e;opacity:.8}
+.story-example{margin:12px 0;padding:12px;border:1px solid #d9eaf5;border-radius:15px;background:#f5fbff;text-align:right}
+.story-example>b{font-size:11px;color:#27729c}
+.story-example p{font-weight:800;color:#214d6a;margin:6px 0}
+.story-example small{display:block;font-size:11px;line-height:1.8;color:#587487}
+.story-read-btn{width:100%;border:1px solid #d8eaf4;background:#f1f8fc;color:#376987;border-radius:12px;padding:8px;font-weight:800;font-size:11px}
