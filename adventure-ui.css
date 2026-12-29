@@ -1,0 +1,136 @@
+/* Primary 2 Adventure UI refresh — presentation only; learning logic and saved data stay unchanged. */
+:root{
+  --adventure-ink:#18324b;
+  --adventure-blue:#2878c7;
+  --adventure-sky:#e9f6ff;
+  --adventure-gold:#ffc857;
+  --adventure-coral:#ff8a70;
+  --adventure-mint:#53c6a5;
+  --adventure-line:#dceaf4;
+}
+body{
+  background:
+    radial-gradient(circle at 8% 5%,rgba(255,200,87,.22),transparent 24%),
+    radial-gradient(circle at 92% 22%,rgba(83,198,165,.18),transparent 25%),
+    linear-gradient(145deg,#f2f9ff 0%,#f8fbff 52%,#fff9ed 100%);
+  color:var(--adventure-ink);
+}
+.app-shell{max-width:760px;background:#fbfdff}
+.top-bar{
+  background:linear-gradient(115deg,#174a78 0%,#2478b8 58%,#36a7c8 100%);
+  box-shadow:0 7px 22px rgba(25,83,128,.2);
+  padding:17px 18px;
+}
+.top-title{font-size:18px;letter-spacing:.1px}
+.top-sub{color:#e4f6ff;font-weight:650}
+.stars-pill{
+  background:linear-gradient(135deg,#ffe7a3,#ffc857);
+  color:#70490b;border:1px solid rgba(255,255,255,.55);
+  box-shadow:0 3px 0 rgba(139,91,14,.12);
+}
+.main-area{padding:16px;gap:16px}
+.hero-box{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#fff 0%,#eff8ff 55%,#fff7e5 100%);
+  border:1px solid #dcecf8;border-radius:26px;
+  box-shadow:0 9px 25px rgba(36,91,132,.08);
+  padding:18px;
+}
+.hero-box:after{
+  content:"⭐";position:absolute;left:16px;top:15px;
+  font-size:23px;opacity:.28;transform:rotate(13deg);pointer-events:none;
+}
+.hero-box h2{color:#174a78!important}
+.badge-pill{background:#dff2ff;color:#185b8b}
+.badge-amber{background:#fff0c8;color:#885b0b}
+.student-box{
+  border:1px solid #dfebf4;border-radius:19px;
+  box-shadow:0 4px 13px rgba(31,76,111,.045);
+}
+.student-top{color:#1d567f}
+.text-input{border-color:#d7e5ef}
+.save-btn{background:linear-gradient(135deg,#2478b8,#36a7c8);box-shadow:0 3px 0 rgba(24,83,128,.12)}
+.seg-4{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  background:transparent;border:0;padding:0;gap:9px;
+}
+.seg-4 .seg-btn{
+  min-height:66px;border:1px solid #dceaf4;border-radius:18px;
+  background:#fff;color:#24445e;font-size:13px;font-weight:850;
+  box-shadow:0 4px 12px rgba(28,77,112,.055);
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .16s ease,box-shadow .16s ease;
+}
+.seg-4 .seg-btn:active{transform:scale(.98)}
+.seg-4 .seg-btn.active{
+  color:#fff;background:linear-gradient(135deg,#2478b8,#35a6c7);
+  border-color:#2478b8;box-shadow:0 5px 13px rgba(36,120,184,.22);
+}
+#subj-arabic-btn{border-bottom:3px solid #ff9b82}
+#subj-discover-btn{border-bottom:3px solid #58c6a6}
+#subj-islamic-btn{border-bottom:3px solid #a995e8}
+#subj-english-btn{border-bottom:3px solid #f2bd4d}
+#subj-exams-btn{border-bottom:3px solid #6c9ce2}
+.seg-2{background:#e8f1f8;border-radius:17px;padding:5px}
+.seg-2 .seg-btn{min-height:44px}
+.seg-2 .seg-btn.active{background:#fff;color:#1d669c;box-shadow:0 3px 9px rgba(28,77,112,.1)}
+.topic-card{
+  border:1px solid #dceaf4;border-radius:20px;background:#fff;
+  box-shadow:0 4px 13px rgba(28,77,112,.05);
+  padding:14px;min-height:76px;
+  transition:transform .16s ease,box-shadow .16s ease;
+}
+.topic-card:active{transform:scale(.99)}
+.topic-card.resumable{background:#fff9e8;border:2px solid #f4ca68}
+.topic-icon{width:48px;height:48px;border-radius:16px;background:#e6f4ff;color:#1d70ad}
+.topic-title{color:#183b57}
+.topic-pill{background:#e7f4fc;color:#1d669c}
+.topics-list{gap:11px}
+.tracker-card,.upgrade-panel,.mistakes-card{
+  border-radius:22px;border:1px solid #deebf4;
+  box-shadow:0 5px 17px rgba(28,77,112,.055);
+}
+.tracker-card{background:linear-gradient(145deg,#fff,#f5fbff)}
+.tracker-title,.upgrade-title,.family-title,.skill-map-title{color:#1c5c87}
+.kpi-box{background:#fff;border-color:#e2edf5;border-radius:16px}
+.kpi-val{color:#2478b8}
+.progress-wrap{height:12px;background:#eaf2f8;border:0}
+.progress-fill{background:linear-gradient(90deg,#35b98e,#48a9df,#ffc857);border-radius:99px}
+.q-card{
+  background:linear-gradient(145deg,#fff,#f1f8ff);
+  border:1px solid #dceaf4;border-radius:23px;
+  box-shadow:0 5px 16px rgba(28,77,112,.05);
+}
+.q-skill{background:#e3f4ff;color:#1e6799}
+.q-text{color:#173c59;line-height:1.7}
+.opt-btn{
+  border:2px solid #dfebf3;border-radius:17px;
+  min-height:56px;background:#fff;
+  box-shadow:0 3px 0 rgba(28,77,112,.035);
+}
+.opt-btn.correct{background:#e8fbf3;border-color:#59c99e;color:#126b4b}
+.opt-btn.wrong{background:#fff0ed;border-color:#ff9a85;color:#a63f2c}
+.fb-card{border-radius:22px}
+.feedback-explanation{background:#eef7ff;border-color:#d6eafa;color:#244d6b}
+.btn-indigo{background:linear-gradient(135deg,#2478b8,#36a7c8)}
+.btn-emerald{background:linear-gradient(135deg,#169b79,#43c39d)}
+.btn-secondary{background:#eaf2f8;color:#24445e}
+.upgrade-actions button{border-radius:16px;min-height:62px;box-shadow:0 3px 0 rgba(28,77,112,.04)}
+.mistakes-card{background:#fff8e9;border-color:#f1dfb7}
+.summary-score,.stat-box{border-radius:18px}
+.modal-card{border-radius:24px}
+@media(min-width:540px){
+  .seg-4{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .main-area{padding:20px}
+}
+@media(max-width:380px){
+  .top-bar{padding:13px 12px}
+  .top-title{font-size:15px}
+  .main-area{padding:12px}
+  .hero-box{padding:14px}
+  .seg-4{gap:7px}
+  .seg-4 .seg-btn{min-height:60px;font-size:12px;padding:8px 5px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;scroll-behavior:auto!important}
+}
