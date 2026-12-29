@@ -1584,7 +1584,8 @@
         '<div class="arcade-choice-list">' +
         '<button type="button" onclick="startArcadeGame(\'quiz\')"><span>🎯</span><b>اختار الصح</b><small>5 أسئلة اختيار من متعدد</small></button>' +
         '<button type="button" onclick="startArcadeGame(\'truefalse\')"><span>⚖️</span><b>صح ولا غلط</b><small>5 جمل سريعة من المنهج</small></button>' +
-        '<button type="button" onclick="startArcadeGame(\'speed\')"><span>⏱️</span><b>سباق النجوم</b><small>جاوب أكبر عدد في 30 ثانية</small></button></div>';
+        '<button type="button" onclick="startArcadeGame(\'speed\')"><span>⏱️</span><b>سباق النجوم</b><small>جاوب أكبر عدد في 30 ثانية</small></button>' +
+        '<button type="button" onclick="startArcadeGame(\'match\')"><span>🧩</span><b>وصل الإجابة</b><small>طابق السؤال بإجابته</small></button></div>';
     }
     async function startArcadeGame(mode) {
       const topics = SUBJECT_TOPICS[appState.subject] || [];
@@ -1636,7 +1637,7 @@
       const options = s.mode === 'truefalse' ? ['صح','غلط'] : shuffleArray(q.options);
       s.expected = s.mode === 'truefalse' ? (isTrue ? 'صح' : 'غلط') : String(q.answer);
       const content = document.getElementById('arcade-game-content');
-      content.innerHTML = '<div class="arcade-scoreline"><span>⭐ نقاطك: <b id="arcade-score">'+s.score+'</b></span><span id="arcade-timer">'+(s.mode==='speed'?s.time+' ثانية':(s.index+1)+' / 5')+'</span></div><div class="arcade-question-card"><small>'+String(q._arcadeTopic || 'تحدي المادة')+'</small><p id="arcade-question"></p></div><div id="arcade-answer-list" class="arcade-answer-list"></div><div id="arcade-feedback" class="arcade-feedback" aria-live="polite"></div><button type="button" id="arcade-next" class="story-primary arcade-next" disabled>التالي ←</button>';
+      content.innerHTML = '<div class="arcade-scoreline"><span>⭐ نقاطك: <b id="arcade-pair-score">'+s.score+'</b></span><span id="arcade-timer">'+(s.mode==='speed'?s.time+' ثانية':(s.index+1)+' / 5')+'</span></div><div class="arcade-question-card"><small>'+String(q._arcadeTopic || 'تحدي المادة')+'</small><p id="arcade-question"></p></div><div id="arcade-answer-list" class="arcade-answer-list"></div><div id="arcade-feedback" class="arcade-feedback" aria-live="polite"></div><button type="button" id="arcade-next" class="story-primary arcade-next" disabled>التالي ←</button>';
       document.getElementById('arcade-question').textContent = questionText;
       const list = document.getElementById('arcade-answer-list');
       options.forEach(option => {
@@ -1657,7 +1658,7 @@
     function renderArcadePairs() {
       const s = arcadeState;
       const content = document.getElementById('arcade-game-content');
-      content.innerHTML = '<div class="arcade-scoreline"><span>🧩 الأزواج الصحيحة: <b id="arcade-score">'+s.score+'</b> / 4</span><span>اختار سؤالًا ثم إجابته</span></div><div class="arcade-pair-board"><div><h4>الأسئلة</h4><div id="arcade-pair-questions"></div></div><div><h4>الإجابات</h4><div id="arcade-pair-answers"></div></div></div><div id="arcade-feedback" class="arcade-feedback" aria-live="polite">اضغط على بطاقة سؤال، ثم اختار الإجابة المناسبة.</div>';
+      content.innerHTML = '<div class="arcade-scoreline"><span>🧩 الأزواج الصحيحة: <b id="arcade-score">'+s.score+'</b> / 4</span><span>اختار سؤالًا ثم إجابته</span></div><div class="arcade-pair-board"><div><h4>الأسئلة</h4><div id="arcade-pair-questions"></div></div><div><h4>الإجابات</h4><div id="arcade-pair-answers"></div></div></div><div id="arcade-pair-feedback" class="arcade-feedback" aria-live="polite">اضغط على بطاقة سؤال، ثم اختار الإجابة المناسبة.</div>';
       const qWrap = document.getElementById('arcade-pair-questions');
       const aWrap = document.getElementById('arcade-pair-answers');
       s.questionOrder.forEach(i => {
@@ -1676,12 +1677,12 @@
       if(side==='q') { s.selectedQ=index; document.querySelectorAll('#arcade-pair-questions button').forEach(b=>b.classList.remove('is-selected')); button.classList.add('is-selected'); }
       else { s.selectedA=index; document.querySelectorAll('#arcade-pair-answers button').forEach(b=>b.classList.remove('is-selected')); button.classList.add('is-selected'); }
       if(s.selectedQ===null || s.selectedA===null) return;
-      const feedback=document.getElementById('arcade-feedback');
+      const feedback=document.getElementById('arcade-pair-feedback');
       if(s.selectedQ===s.selectedA) {
         const pair=s.pairs[index]; s.matched.push(index); s.score++; s.answered++;
         feedback.textContent='أحسنت! وصلت السؤال بإجابته ⭐ ' + (pair.explanation || '');
         feedback.className='arcade-feedback good';
-        document.getElementById('arcade-score').textContent=s.score;
+        document.getElementById('arcade-pair-score').textContent=s.score;
         if(s.matched.length===4) { finishArcadeGame(); return; }
         s.selectedQ=null; s.selectedA=null;
         document.querySelectorAll('#arcade-pair-questions button,#arcade-pair-answers button').forEach(b=>b.classList.remove('is-selected'));
