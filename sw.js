@@ -1,8 +1,8 @@
-const CACHE_NAME = 'p2-learning-hub-v32';
+const CACHE_NAME = 'p2-learning-hub-v33';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './adventure-ui.css?v=2',
+  './adventure-ui.css?v=3',
   './manifest.json',
   './sw.js',
   './questions.js',
