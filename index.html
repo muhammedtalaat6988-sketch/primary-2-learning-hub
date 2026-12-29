@@ -554,6 +554,7 @@
             <button type="button" onclick="startArcadeGame('match')" class="arcade-game-tile"><span>🧩</span><b>وصل الإجابة</b><small>طابق السؤال بإجابته</small></button>
           </div>
           <div id="arcade-best-line" class="arcade-best-line">كل إجابة صحيحة تقربك من شارة جديدة ⭐</div>
+          <div id="achievement-strip" class="achievement-strip" aria-live="polite"></div>
         </section>
         <button id="resume-last-session-btn" type="button" onclick="playTap(); resumeLastSession()" class="topic-card" style="display:none; width:100%; border:2px solid #4F46E5; background:#EEF2FF; text-align:right; cursor:pointer;">
           <div class="topic-left">
@@ -1529,6 +1530,7 @@
       if (!saved || !Array.isArray(saved.questions) || saved.currentIndex >= saved.questions.length) {
         showToast('لا توجد جلسة محفوظة للاستكمال حاليًا.');
         renderLastSessionButton();
+      renderAdventureBadges();
         return;
       }
       const parts = key.split(':');
@@ -1544,6 +1546,22 @@
       });
       renderTopics();
       startTopicSession(appState.currentTopic);
+    }
+
+    function renderAdventureBadges() {
+      const wrap = document.getElementById('achievement-strip');
+      if (!wrap) return;
+      const topics = Object.values(SUBJECT_TOPICS).flat();
+      const stories = topics.filter(t => localStorage.getItem('p2hub_story_done_v1_' + encodeURIComponent(appState.studentName) + '_' + t.key) === '1').length;
+      const practices = topics.filter(t => localStorage.getItem('p2hub_practice_done_v1_' + encodeURIComponent(appState.studentName) + '_' + t.key) === '1').length;
+      const badges = [
+        {icon:'🌱',name:'بداية الرحلة',earned:appState.totalStars>=1},
+        {icon:'📖',name:'محب الحكايات',earned:stories>=1},
+        {icon:'🎯',name:'بطل التدريب',earned:practices>=3},
+        {icon:'⭐',name:'جامع النجوم',earned:appState.totalStars>=25},
+        {icon:'🏆',name:'أسطورة التعلّم',earned:appState.totalStars>=100}
+      ];
+      wrap.innerHTML = '<div class="achievement-title">شاراتك وإنجازاتك</div><div class="achievement-list">' + badges.map(b => '<div class="achievement-item ' + (b.earned?'earned':'locked') + '"><span>' + b.icon + '</span><small>' + b.name + '</small></div>').join('') + '</div><div class="achievement-caption">الحكايات المكتملة: ' + stories + ' • التدريبات المتقنة: ' + practices + '</div>';
     }
 
     function renderTopics() {
