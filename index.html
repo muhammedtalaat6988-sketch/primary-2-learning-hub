@@ -1637,7 +1637,7 @@
       const options = s.mode === 'truefalse' ? ['صح','غلط'] : shuffleArray(q.options);
       s.expected = s.mode === 'truefalse' ? (isTrue ? 'صح' : 'غلط') : String(q.answer);
       const content = document.getElementById('arcade-game-content');
-      content.innerHTML = '<div class="arcade-scoreline"><span>⭐ نقاطك: <b id="arcade-pair-score">'+s.score+'</b></span><span id="arcade-timer">'+(s.mode==='speed'?s.time+' ثانية':(s.index+1)+' / 5')+'</span></div><div class="arcade-question-card"><small>'+String(q._arcadeTopic || 'تحدي المادة')+'</small><p id="arcade-question"></p></div><div id="arcade-answer-list" class="arcade-answer-list"></div><div id="arcade-feedback" class="arcade-feedback" aria-live="polite"></div><button type="button" id="arcade-next" class="story-primary arcade-next" disabled>التالي ←</button>';
+      content.innerHTML = '<div class="arcade-scoreline"><span>⭐ نقاطك: <b id="arcade-main-score">'+s.score+'</b></span><span id="arcade-timer">'+(s.mode==='speed'?s.time+' ثانية':(s.index+1)+' / 5')+'</span></div><div class="arcade-question-card"><small>'+String(q._arcadeTopic || 'تحدي المادة')+'</small><p id="arcade-question"></p></div><div id="arcade-answer-list" class="arcade-answer-list"></div><div id="arcade-feedback" class="arcade-feedback" aria-live="polite"></div><button type="button" id="arcade-next" class="story-primary arcade-next" disabled>التالي ←</button>';
       document.getElementById('arcade-question').textContent = questionText;
       const list = document.getElementById('arcade-answer-list');
       options.forEach(option => {
@@ -1658,7 +1658,7 @@
     function renderArcadePairs() {
       const s = arcadeState;
       const content = document.getElementById('arcade-game-content');
-      content.innerHTML = '<div class="arcade-scoreline"><span>🧩 الأزواج الصحيحة: <b id="arcade-score">'+s.score+'</b> / 4</span><span>اختار سؤالًا ثم إجابته</span></div><div class="arcade-pair-board"><div><h4>الأسئلة</h4><div id="arcade-pair-questions"></div></div><div><h4>الإجابات</h4><div id="arcade-pair-answers"></div></div></div><div id="arcade-pair-feedback" class="arcade-feedback" aria-live="polite">اضغط على بطاقة سؤال، ثم اختار الإجابة المناسبة.</div>';
+      content.innerHTML = '<div class="arcade-scoreline"><span>🧩 الأزواج الصحيحة: <b id="arcade-pair-score">'+s.score+'</b> / 4</span><span>اختار سؤالًا ثم إجابته</span></div><div class="arcade-pair-board"><div><h4>الأسئلة</h4><div id="arcade-pair-questions"></div></div><div><h4>الإجابات</h4><div id="arcade-pair-answers"></div></div></div><div id="arcade-pair-feedback" class="arcade-feedback" aria-live="polite">اضغط على بطاقة سؤال، ثم اختار الإجابة المناسبة.</div>';
       const qWrap = document.getElementById('arcade-pair-questions');
       const aWrap = document.getElementById('arcade-pair-answers');
       s.questionOrder.forEach(i => {
@@ -1709,7 +1709,7 @@
       const feedback = document.getElementById('arcade-feedback');
       feedback.textContent = (correct ? 'برافو! إجابة صحيحة ⭐ ' : 'ولا يهمك، نتعلم من المحاولة! ') + (q.explanation || '');
       feedback.className = 'arcade-feedback ' + (correct ? 'good' : 'retry');
-      document.getElementById('arcade-score').textContent = s.score;
+      document.getElementById('arcade-main-score').textContent = s.score;
       const next = document.getElementById('arcade-next');
       next.disabled = false;
       if (s.mode === 'speed') next.textContent = 'السؤال التالي ←';
