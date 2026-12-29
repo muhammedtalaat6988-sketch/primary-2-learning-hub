@@ -243,3 +243,13 @@ body{
 .journey-track span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#31b68b,#45a9d5);transition:width .25s}
 .journey-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:10px;color:#6d8798}
 .topic-progress-meta{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;padding:1px 4px 3px;font-size:10px;font-weight:750;color:#698295}
+
+.achievement-strip{margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.18)}
+.achievement-title{font-size:11px;font-weight:900;color:#ffedbd;margin-bottom:8px}
+.achievement-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.achievement-item{display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 3px;border-radius:12px;text-align:center}
+.achievement-item span{font-size:21px}
+.achievement-item small{font-size:8px;line-height:1.4}
+.achievement-item.earned{background:rgba(255,255,255,.17);color:#fff}
+.achievement-item.locked{background:rgba(0,0,0,.13);color:rgba(255,255,255,.48);filter:grayscale(1)}
+.achievement-caption{text-align:center;font-size:9px;color:#d8eaf2;margin-top:7px}
