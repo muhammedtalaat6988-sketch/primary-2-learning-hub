@@ -565,6 +565,7 @@
           </div>
           <span id="resume-last-session-count" class="topic-pill resumable">متابعة</span>
         </button>
+        <div id="journey-progress" class="journey-progress-card"></div>
         <div id="dynamic-topics-container" class="topics-list"></div>
         <section class="upgrade-panel">
           <div class="upgrade-title">🚀 أدوات تطوير المستوى</div>
@@ -1548,11 +1549,20 @@
     function renderTopics() {
       const container = document.getElementById('dynamic-topics-container');
       const list = SUBJECT_TOPICS[appState.subject] || [];
+      const journey = document.getElementById('journey-progress');
+      if (journey) {
+        const completedStories = list.filter(t => localStorage.getItem('p2hub_story_done_v1_' + encodeURIComponent(appState.studentName) + '_' + t.key) === '1').length;
+        const completedPractice = list.filter(t => localStorage.getItem('p2hub_practice_done_v1_' + encodeURIComponent(appState.studentName) + '_' + t.key) === '1').length;
+        const pct = list.length ? Math.round(completedStories * 100 / list.length) : 0;
+        const subjectNames = {math:'الرياضيات',arabic:'اللغة العربية',discover:'اكتشف',islamic:'التربية الدينية',english:'اللغة الإنجليزية',pastExams:'تحديات الامتحان'};
+        journey.innerHTML = '<div class="journey-head"><div><small>🗺️ خريطة رحلتك</small><b>' + (subjectNames[appState.subject] || 'رحلتك التعليمية') + '</b></div><span>⭐ ' + appState.totalStars + '</span></div><div class="journey-track"><span style="width:' + pct + '%"></span></div><div class="journey-foot"><span>الحكايات: ' + completedStories + ' من ' + list.length + '</span><span>التدريبات المكتملة: ' + completedPractice + '</span></div>';
+      }
       container.innerHTML = list.map((t) => {
         const saved = appState.activeSessions[getSessionKey(t.key, appState.mode)];
         const hasResume = saved && Array.isArray(saved.questions) && saved.currentIndex < saved.questions.length;
         const questionCount = (QUESTION_BANK[t.key] || []).length || t.countLabel || 0;
         const done = localStorage.getItem('p2hub_story_done_v1_' + encodeURIComponent(appState.studentName) + '_' + t.key) === '1';
+        const practiceDone = localStorage.getItem('p2hub_practice_done_v1_' + encodeURIComponent(appState.studentName) + '_' + t.key) === '1';
         return `
           <article class="adventure-topic ${hasResume ? 'resumable' : ''}">
             <button type="button" onclick="playTap(); startTopicSession('${t.key}')" class="topic-card adventure-practice">
@@ -1566,6 +1576,7 @@
               <span class="topic-pill ${hasResume ? 'resumable' : ''}">${hasResume ? `متابعة (${saved.currentIndex + 1}/${saved.questions.length})` : `${questionCount} سؤال`}</span>
             </button>
             <button type="button" class="story-launch ${done ? 'story-done' : ''}" onclick="playTap(); openLessonStory('${t.key}')">${done ? '⭐ راجع الحكاية' : '📖 افهم الدرس بالحكاية'}</button>
+            <div class="topic-progress-meta">${done ? '<span>📖 الحكاية تمت</span>' : '<span>📖 الحكاية لم تبدأ</span>'}${practiceDone ? '<span>✅ التدريب مكتمل</span>' : '<span>🎯 التدريب متاح</span>'}</div>
           </article>
         `;
       }).join('');
@@ -2091,6 +2102,9 @@
       // Guard against stale or corrupted session counters before displaying or syncing.
       appState.sessionScore = Math.max(0, Math.min(total, Number(appState.sessionScore) || 0));
       const pct = total ? Math.round((appState.sessionScore / total) * 100) : 0;
+      if (appState.currentTopic && appState.currentTopic !== 'mistakes' && pct >= 60) {
+        localStorage.setItem('p2hub_practice_done_v1_' + encodeURIComponent(appState.studentName) + '_' + appState.currentTopic, '1');
+      }
       document.getElementById('summary-title').textContent = `أحسنت يا ${appState.studentName}!`;
       document.getElementById('summary-score').textContent = `${appState.sessionScore}/${total}`;
       document.getElementById('summary-stars').textContent = `+${appState.sessionStarsEarned} ⭐`;
