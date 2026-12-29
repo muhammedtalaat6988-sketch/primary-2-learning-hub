@@ -9,6 +9,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Primary 2 Learning Hub" />
   <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./adventure-ui.css?v=1" />
   <title>Primary 2 Learning Hub - by Mr.AboOmar</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -492,8 +493,8 @@
       <div class="top-left">
         <button id="home-btn" type="button" onclick="playTap(); stopSpeech(); goHome()" class="icon-btn hidden" title="الرئيسية">🏠</button>
         <div>
-          <h1 class="top-title">Primary 2 • <span id="header-student-name">Student</span></h1>
-          <p class="top-sub">Math • عربي • Discover • by Mr.AboOmar</p>
+          <h1 class="top-title">رحلة التعلّم • <span id="header-student-name">Student</span></h1>
+          <p class="top-sub">نتعلّم ونلعب ونكسب نجومًا ⭐</p>
         </div>
       </div>
       <div class="top-actions">
@@ -509,11 +510,11 @@
           <div class="hero-head">
             <div>
               <div class="badge-row">
-                <span class="badge-pill">Offline Ready ⚡</span>
+                <span class="badge-pill">🎮 مغامرة تعليمية</span>
                 <span class="badge-pill badge-amber">by Mr.AboOmar</span>
               </div>
-              <h2 style="margin:0; font-size:24px; font-weight:800;">Primary 2</h2>
-              <p style="margin:3px 0 0; font-size:12px; color:#475569;">اختر الطالب والمادة، وتقدّمك محفوظ من حيث وقفت</p>
+              <h2 style="margin:0; font-size:24px; font-weight:800;">أبطال الصف الثاني</h2>
+              <p style="margin:3px 0 0; font-size:12px; color:#475569;">اختار مغامرتك، اجمع النجوم، وكمّل من آخر مرة!</p>
             </div>
             <div style="font-size:40px;">🧮</div>
           </div>
@@ -530,18 +531,18 @@
           </div>
 
           <div class="seg-4">
-            <button id="subj-math-btn" type="button" onclick="playTap(); setSubject('math')" class="seg-btn active">🧩 Math</button>
+            <button id="subj-math-btn" type="button" onclick="playTap(); setSubject('math')" class="seg-btn active">🧩 رياضيات</button>
             <button id="subj-arabic-btn" type="button" onclick="playTap(); setSubject('arabic')" class="seg-btn">🌈 عربي</button>
-            <button id="subj-discover-btn" type="button" onclick="playTap(); setSubject('discover')" class="seg-btn">🌍 Discover</button>
-            <button id="subj-islamic-btn" type="button" onclick="playTap(); setSubject('islamic')" class="seg-btn">🕌 دين إسلامي</button>
+            <button id="subj-discover-btn" type="button" onclick="playTap(); setSubject('discover')" class="seg-btn">🌍 اكتشف</button>
+            <button id="subj-islamic-btn" type="button" onclick="playTap(); setSubject('islamic')" class="seg-btn">🕌 التربية الدينية</button>
             <button id="subj-english-btn" type="button" onclick="playTap(); setSubject('english')" class="seg-btn">🔤 English</button>
-            <button id="subj-exams-btn" type="button" onclick="playTap(); setSubject('pastExams')" class="seg-btn">📝 امتحانات</button>
+            <button id="subj-exams-btn" type="button" onclick="playTap(); setSubject('pastExams')" class="seg-btn">📝 تحديات الامتحان</button>
           </div>
         </div>
 
         <div class="seg-2">
-          <button id="mode-practice-btn" type="button" onclick="playTap(); setMode('practice')" class="seg-btn active">💡 Practice Mode</button>
-          <button id="mode-exam-btn" type="button" onclick="playTap(); setMode('exam')" class="seg-btn">⏱️ Quick Exam</button>
+          <button id="mode-practice-btn" type="button" onclick="playTap(); setMode('practice')" class="seg-btn active">💡 مغامرة التعلّم</button>
+          <button id="mode-exam-btn" type="button" onclick="playTap(); setMode('exam')" class="seg-btn">⏱️ تحدّي السرعة</button>
         </div>
 
         <button id="resume-last-session-btn" type="button" onclick="playTap(); resumeLastSession()" class="topic-card" style="display:none; width:100%; border:2px solid #4F46E5; background:#EEF2FF; text-align:right; cursor:pointer;">
