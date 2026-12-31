@@ -1,4 +1,4 @@
-const CACHE_NAME="accounting-academy-v3";
+const CACHE_NAME="accounting-academy-v4";
 const SHELL=["./","./index.html","./manifest.json","./icon.svg"];
 const PREFIX="accounting-academy-";
 self.addEventListener("install",event=>{
