@@ -1,7 +1,7 @@
 {
   "id": "./index.html",
   "name": "الأكاديمية المحاسبية",
-  "short_name": "الأكاديمية",
+  "short_name": "أكاديمية المحاسب",
   "description": "منصة تدريب المحاسبين والتأهيل للمقابلات العملية",
   "lang": "ar",
   "dir": "rtl",
@@ -9,8 +9,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0b1220",
-  "theme_color": "#101827",
+  "background_color": "#0b1423",
+  "theme_color": "#0b1423",
   "icons": [
     {
       "src": "./icon.svg",
