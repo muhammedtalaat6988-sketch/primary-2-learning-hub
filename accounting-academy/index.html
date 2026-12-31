@@ -1,7 +1,61 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><meta name="description" content="منصة تدريب المحاسبين والتأهيل للمقابلات العملية"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="الأكاديمية المحاسبية"><link rel="manifest" href="./manifest.json"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icon.svg"><title>الأكاديمية المحاسبية</title><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0"></script><style>
 :root{--bg:#0b1220;--panel:#141f31;--panel2:#1b2a40;--line:#30415b;--gold:#dfbd70;--text:#f4f5f7;--muted:#a9b5c7;--green:#5bc69a;--red:#ef8585}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1b2b45 0,#0b1220 55%);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}.wrap{max-width:1180px;margin:auto;padding:18px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0 20px;border-bottom:1px solid var(--line)}h1{font-size:21px;margin:0;color:var(--gold)}h2{font-size:21px}p{color:var(--muted);line-height:1.8}.panel,.card,.item{background:linear-gradient(150deg,#17243a,#111c2d);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}.auth{max-width:440px;margin:7vh auto}.field{width:100%;padding:13px;border-radius:10px;border:1px solid #40516a;background:#0b1525;color:white;margin:7px 0 14px}label{color:var(--muted);font-size:13px}.btn{border:0;border-radius:10px;padding:11px 16px;background:linear-gradient(120deg,#e3c783,#b38d4b);color:#172033;font-weight:bold;cursor:pointer;margin:4px}.btn.alt{background:#253650;color:#fff;border:1px solid #40516a}.btn:disabled{opacity:.5}.nav{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.nav button{background:#17243a;color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:10px 14px}.nav button.active{color:var(--gold);border-color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.kpi{font-size:28px;color:var(--gold);font-weight:bold}.muted{color:var(--muted)}.pill{color:var(--gold);border:1px solid #695a3b;border-radius:30px;padding:4px 9px;font-size:11px}.item h3,.item h4{margin:5px 0 10px}.item p{margin:6px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.hidden{display:none!important}.options{display:grid;gap:8px;margin:12px 0}.option{background:#1a2a42;border:1px solid #3a4c68;border-radius:10px;padding:12px;text-align:right;color:white;cursor:pointer}.option.correct{border-color:var(--green);background:#163b32}.option.wrong{border-color:var(--red);background:#49252d}textarea{min-height:100px;resize:vertical}.status{font-size:12px;color:var(--green)}.solution{white-space:pre-wrap;direction:rtl;text-align:right;background:#0b1525;border:1px solid var(--line);padding:12px;border-radius:10px;overflow:auto;color:#e9edf4}.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 12px}.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.result{color:var(--gold);font-weight:bold;font-size:20px;margin-top:10px}details{margin-top:8px}summary{cursor:pointer;color:var(--gold)}@media(max-width:600px){.wrap{padding:12px}.top{align-items:flex-start}.top h1{font-size:17px}}
-.lesson-details{margin:12px 0;border:1px solid var(--line,#d8dce5);border-radius:12px;overflow:hidden}.lesson-details>summary{cursor:pointer;list-style:none;padding:13px 15px;font-weight:700;color:var(--gold,#b89552);background:rgba(127,127,127,.06)}.lesson-details>summary::-webkit-details-marker{display:none}.lesson-details>summary:after{content:"＋";float:left}.lesson-details>summary{display:flex;align-items:center;justify-content:space-between;gap:10px}.lesson-details>summary .lesson-title{flex:1;color:var(--text);font-weight:700}.lesson-details[open]>summary:after{content:"－"}.lesson-body{padding:4px 12px 12px}.lesson-section{margin:12px 0;padding:12px;border:1px solid var(--line,#d8dce5);border-radius:12px;background:rgba(127,127,127,.04)}.lesson-section h4{margin:0 0 8px;color:var(--gold,#b89552)}.lesson-section p,.lesson-section li{line-height:1.9}.lesson-section ul{padding-right:22px;margin:6px 0}.lesson-card{margin-top:14px}.track-inline-detail{margin-top:16px}.track-inline-detail:empty{display:none}.track-card{min-width:0}</style></head><body><main class="wrap">
-<header class="top"><div><h1>الأكاديمية المحاسبية</h1><p style="margin:5px 0">منصة تدريب المحاسبين والتأهيل للمقابلات</p></div><div class="row"><button id="installApp" class="btn hidden" type="button">تثبيت التطبيق</button><span id="sync" class="status">● غير متصل</span></div></header>
+.lesson-details{margin:12px 0;border:1px solid var(--line,#d8dce5);border-radius:12px;overflow:hidden}.lesson-details>summary{cursor:pointer;list-style:none;padding:13px 15px;font-weight:700;color:var(--gold,#b89552);background:rgba(127,127,127,.06)}.lesson-details>summary::-webkit-details-marker{display:none}.lesson-details>summary:after{content:"＋";float:left}.lesson-details>summary{display:flex;align-items:center;justify-content:space-between;gap:10px}.lesson-details>summary .lesson-title{flex:1;color:var(--text);font-weight:700}.lesson-details[open]>summary:after{content:"－"}.lesson-body{padding:4px 12px 12px}.lesson-section{margin:12px 0;padding:12px;border:1px solid var(--line,#d8dce5);border-radius:12px;background:rgba(127,127,127,.04)}.lesson-section h4{margin:0 0 8px;color:var(--gold,#b89552)}.lesson-section p,.lesson-section li{line-height:1.9}.lesson-section ul{padding-right:22px;margin:6px 0}.lesson-card{margin-top:14px}.track-inline-detail{margin-top:16px}.track-inline-detail:empty{display:none}.track-card{min-width:0}
+/* Professional Academy UI refresh */
+:root{--bg:#080f1d;--panel:#111d30;--panel2:#192941;--line:#2b3d58;--gold:#e5c477;--gold-soft:#b89552;--text:#f6f3eb;--muted:#aebbd0;--green:#65d2a2;--red:#ef8585;--shadow:0 18px 48px rgba(0,0,0,.22)}
+body{background:radial-gradient(ellipse at 50% -18%,#263a59 0,#111d30 34%,#080f1d 72%);background-attachment:fixed;letter-spacing:.05px}
+.wrap{max-width:1240px;padding:22px 20px 48px}
+.top{min-height:86px;padding:10px 0 18px;border-bottom:1px solid rgba(229,196,119,.2)}
+.brand{display:flex;align-items:center;gap:14px}.brand-icon{width:58px;height:58px;border-radius:17px;box-shadow:0 8px 24px #0005;border:1px solid #d9b96e55}
+.brand h1{font-size:22px;letter-spacing:.1px}.brand-subtitle{margin:5px 0 0;font-size:12px;color:#aebbd0}
+.top-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.panel,.card,.item{background:linear-gradient(145deg,rgba(25,41,65,.96),rgba(15,27,45,.98));border:1px solid rgba(153,174,205,.16);border-radius:19px;padding:20px;box-shadow:var(--shadow)}
+.auth{margin:6vh auto;padding:26px;position:relative;overflow:hidden}
+.auth:before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,transparent,#e5c477,transparent)}
+.auth h2{font-size:25px;margin:16px 0 7px}.auth>p{font-size:14px}
+.field{background:#0a1424;border:1px solid #344963;border-radius:12px;padding:14px 15px;transition:border-color .2s,box-shadow .2s}
+.field:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px #e5c47720}
+.btn{border-radius:12px;padding:12px 18px;transition:transform .18s,filter .18s,box-shadow .18s}
+.btn:hover{filter:brightness(1.07);transform:translateY(-1px);box-shadow:0 7px 18px #0003}
+.btn.alt{background:linear-gradient(145deg,#263b59,#1b2c44);border:1px solid #526783}
+.nav{position:sticky;top:8px;z-index:5;padding:8px;margin:16px 0 20px;border:1px solid #344761;background:#0d1929ed;backdrop-filter:blur(14px);border-radius:15px;box-shadow:0 12px 30px #0003}
+.nav button{flex:1 1 auto;min-height:42px;padding:10px 15px;border-radius:10px;font-weight:700;transition:all .18s}
+.nav button.active{background:linear-gradient(135deg,#e5c477,#b48e4d);color:#101a2a;border-color:transparent;box-shadow:0 5px 15px #d4ad5b30}
+.grid{gap:15px}
+.kpi{font-size:32px;letter-spacing:-.5px}
+#home>.panel:first-child{background:linear-gradient(125deg,#1a2d48,#111d30 62%,#182840);border-color:#b8955244}
+#home .grid .card{margin:0;background:linear-gradient(145deg,#20334f,#142238);border-color:#ffffff12;min-height:112px}
+#home .grid .card .muted{font-size:13px;margin-top:5px}
+.section-title{margin:22px 0 14px}
+.section-title h2,h2{letter-spacing:.1px}
+.item{transition:border-color .2s,transform .2s}.item:hover{border-color:#d7b76b55}
+.option{transition:all .16s}.option:hover:not(:disabled){border-color:var(--gold);background:#243753}
+.pill{background:#d8b86c12;border-color:#b8955266;color:#e8cc8b;font-weight:700}
+.status{font-size:12px;white-space:nowrap}
+.lesson-details{background:#101c2d;border-color:#344761}.lesson-details>summary{padding:15px 16px}.lesson-body{padding:8px 14px 15px}
+.lesson-section{background:#0d1929;border-color:#30435f}
+.solution{line-height:1.85}
+textarea.field{min-height:125px}
+.result{padding-top:8px}
+#trackList .item{display:flex;flex-direction:column;align-items:flex-start}
+#trackList .item .btn{margin-top:auto}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:650px){
+ .wrap{padding:12px 12px 34px}.top{align-items:center;gap:10px;padding-bottom:14px}
+ .brand{gap:10px}.brand-icon{width:48px;height:48px;border-radius:14px}
+ .brand h1{font-size:17px}.brand-subtitle{font-size:10px}
+ .top-actions{gap:7px;justify-content:flex-end}.top-actions .btn{padding:9px 11px;font-size:12px}
+ .panel,.card,.item{padding:15px;border-radius:15px}
+ .auth{margin:4vh auto;padding:22px 18px}
+ .nav{top:4px;gap:5px;padding:6px;overflow-x:auto;flex-wrap:nowrap}
+ .nav button{flex:0 0 auto;white-space:nowrap;padding:9px 12px;font-size:12px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #home .grid .card{min-height:98px;padding:13px}.kpi{font-size:26px}
+ .section-title{align-items:flex-start}
+}
+@media(max-width:390px){.grid{grid-template-columns:1fr}.top-actions{flex-direction:column;align-items:flex-end}}
+</style></head><body><main class="wrap">
+<header class="top"><div class="brand"><img class="brand-icon" src="./icon.svg" alt="شعار الأكاديمية"><div><h1>الأكاديمية المحاسبية</h1><p class="brand-subtitle">منصة التطوير المهني والتأهيل المحاسبي</p></div></div><div class="top-actions"><button id="installApp" class="btn hidden" type="button">تثبيت التطبيق</button><span id="sync" class="status">● غير متصل</span></div></header>
 <section id="auth" class="panel auth"><span class="pill">حسابك التدريبي</span><h2>ابدأ رحلتك المهنية</h2><p>سجّل دخولك لمتابعة الدروس والاختبارات وحفظ تقدمك ومزامنته.</p><label>الاسم (للحساب الجديد)</label><input id="name" class="field" placeholder="اسم المتدرب"><label>البريد الإلكتروني</label><input id="email" type="email" class="field" placeholder="name@example.com"><label>كلمة المرور</label><input id="pass" type="password" class="field" placeholder="6 أحرف على الأقل"><div class="row"><button id="signInBtn" class="btn" type="button">تسجيل الدخول</button><button id="signUpBtn" class="btn alt" type="button">إنشاء حساب</button></div><p id="authMsg"></p></section>
 <section id="app" class="hidden"><div class="row panel"><div><b id="welcome">مرحباً</b><div class="muted">بياناتك محفوظة على حسابك وتتزامن بين أجهزتك.</div></div><button class="btn alt" onclick="signOut()">خروج</button></div>
 <nav class="nav"><button class="active" data-page="home" onclick="page('home',this)">الرئيسية</button><button data-page="tracks" onclick="page('tracks',this)">المسارات والدروس</button><button data-page="quiz" onclick="page('quiz',this)">الاختبارات</button><button data-page="interviews" onclick="page('interviews',this)">أسئلة الانترفيو</button><button data-page="cases" onclick="page('cases',this)">الحالات العملية</button><button data-page="tools" onclick="page('tools',this)">الحاسبات</button></nav>
